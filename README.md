@@ -29,7 +29,7 @@ LINE Smart Queue Assistantは、日本の店舗、サロン、クリニック、
 
 ### 解決方法と提供価値
 
-1つのBranch QRからLINE/LIFFを開き、確認済みLINEアカウントでQueueと商品・サービスを選びます。発行されたTicketには受付番号、注文番号、前方人数、ETA、明細、支払状況が表示されます。Staffは自動呼出しされたTicketを対応開始・完了し、必要に応じて不在後退、取消、残金回収、領収書発行を行います。
+1つのBranch QRからLINE/LIFFを開き、確認済みLINEアカウントで受付（受付番号）と商品・サービスを選びます。発行されたTicketには受付番号、注文番号、前方人数、ETA、明細、支払状況が表示されます。Staffは自動呼出しされたTicketを対応開始・完了し、必要に応じて不在後退、取消、残金回収、領収書発行を行います。
 
 主な価値は次のとおりです。
 
@@ -42,7 +42,7 @@ LINE Smart Queue Assistantは、日本の店舗、サロン、クリニック、
 
 > **図版プレースホルダー — コンセプト**
 >
-> TODO: 「Branch QR → LINE Login → Queue選択 → Booking → Ticket → Staff対応 → LINE通知」の1枚図を追加します。
+> TODO: 「Branch QR → LINE Login → 受付（受付番号）選択 → Booking → Ticket → Staff対応 → LINE通知」の1枚図を追加します。
 
 <!-- TODO: Add a production-approved Japanese concept illustration. Keep the placeholder visible until the asset exists. -->
 
@@ -55,7 +55,7 @@ LINE Smart Queue Assistantは、日本の店舗、サロン、クリニック、
 | Organization Owner | Organization設定、商品・サービス、Branch、Branch Manager、操作ログ、分析 |
 | Branch Manager     | 割当Branchの営業時間、Queue、商品割当、在庫、Staff、固定QR               |
 | Staff              | Ticket自動呼出し、対応開始・完了、取消、不在処理、残金、領収書           |
-| Customer           | LINE/LIFF認証、Queue・商品選択、Booking、決済、Ticket・履歴・設定        |
+| Customer           | LINE/LIFF認証、受付（受付番号）・商品選択、Booking、決済、Ticket・履歴・設定 |
 
 ### 全体フロー
 
@@ -66,7 +66,7 @@ LINE Smart Queue Assistantは、日本の店舗、サロン、クリニック、
 → Organizationカタログ
 → Branch作成・Branch Manager招待
 → Queue・商品割当・Branch在庫・Staff・QR
-→ LINE Login・Queue選択・Booking・必要時の決済
+→ LINE Login・受付（受付番号）選択・Booking・必要時の決済
 → Ticket・Staff対応・完了・領収書・LINE通知
 ```
 
@@ -84,7 +84,7 @@ _OwnerがOrganization共通の商品・サービスを管理します。_
 
 ![Branch固定QR](./docs/images/guide/28-branch-qr.png)
 
-_1つのBranchに1つの固定QRがあり、読み取り後にQueueを選択します。_
+_1つのBranchに1つの固定QRがあり、読み取り後に受付（受付番号）を選択します。_
 
 ![Customer Ticket](./docs/images/guide/36-customer-ticket-mobile.png)
 

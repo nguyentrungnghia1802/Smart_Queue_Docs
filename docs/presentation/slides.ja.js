@@ -151,7 +151,7 @@ window.PRESENTATION_CONFIG_JA = {
             <span style="color: #4ade80;">→</span>
             <span>💬 LINE/LIFF</span>
             <span style="color: #4ade80;">→</span>
-            <span>📋 キュー選択</span>
+            <span>📋 受付番号選択</span>
             <span style="color: #4ade80;">→</span>
             <span>🛍️ 注文</span>
             <span style="color: #4ade80;">→</span>
@@ -226,7 +226,7 @@ window.PRESENTATION_CONFIG_JA = {
       `,
       notes: `
         カスタマージャーニーは徹底的に無駄を省き、4ステップで完結します。<br><br>
-        <strong>1. QR読取・商品選択:</strong> 店頭のQRをスキャンするとLINE内でLIFFが瞬時に起動し、稼働中のキューと商品メニューが表示されます。<br>
+        <strong>1. QR読取・商品選択:</strong> 店頭のQRをスキャンするとLINE内でLIFFが瞬時に起動し、稼働中の受付（受付番号発行）と商品メニューが表示されます。<br>
         <strong>2. 受付・予約確定:</strong> 選択して確定すると、デジタルチケットが即座に発行されます。<br>
         <strong>3. LINE呼出通知:</strong> お客様は画面を閉じても問題なく、前方待ち人数とETAをいつでも確認でき、順番が来るとLINE公式アカウントから呼出メッセージが届きます。<br>
         <strong>4. 注文・対応完了:</strong> スタッフが接客を完了すると、完了通知とお礼メッセージが配信されます。<br><br>
@@ -506,7 +506,7 @@ window.PRESENTATION_CONFIG_JA = {
             </div>
             <div class="feature-card" style="padding: 8px 12px; gap: 2px;">
               <div style="font-weight: 750; font-size: 12px; color: var(--brand-deep);">📬 LINE通信障害の隔離</div>
-              <p style="font-size: 11px; color: var(--ink-soft); line-height: 1.35;">外部APIエラーでキュー受付を止めない設計</p>
+              <p style="font-size: 11px; color: var(--ink-soft); line-height: 1.35;">外部APIエラーで店頭の受付・発券を止めない設計</p>
             </div>
             <div class="feature-card" style="padding: 8px 12px; gap: 2px;">
               <div style="font-weight: 750; font-size: 12px; color: var(--brand-deep);">🔒 サーバー決済検証</div>
@@ -532,7 +532,7 @@ window.PRESENTATION_CONFIG_JA = {
       notes: `
         本システムは正常系（Happy Path）だけでなく、<strong>障害発生時の振る舞い（Graceful Degradation）</strong>を重視して設計しています。<br><br>
         ・<strong>リアルタイム更新:</strong> SSEを無効化トリガーとしてのみ使い、最新状態はRESTで安全に再取得します。万が一SSEが切断されても短周期ポーリングへ自動移行して復旧します。<br>
-        ・<strong>外部連携の隔離:</strong> LINE APIが一時的にダウンしても、店頭のキュー受付やスタッフ操作は通常通り継続できます。<br>
+        ・<strong>外部連携の隔離:</strong> LINE APIが一時的にダウンしても、店頭の受付（発券）やスタッフ操作は通常通り継続できます。<br>
         ・<strong>運用の信頼性:</strong> CIパイプライン、ブラウザE2Eテスト、マイグレーション整合性検証、バックアップ復旧演習を整備しています。<br><br>
         <strong>それではアーキテクチャの解説はここまでとし、実際に皆様にスマートフォンでシステムを体験していただくライブデモに移ります！</strong>
       `
@@ -571,7 +571,7 @@ window.PRESENTATION_CONFIG_JA = {
             <ol style="margin: 0; padding-left: 18px; display: flex; flex-direction: column; gap: 4px; font-size: 13px; color: var(--ink-soft); line-height: 1.4;">
               <li><strong>1. QRスキャン:</strong> スマホカメラまたはLINEのQRリーダーで読取</li>
               <li><strong>2. LINEで開く:</strong> LIFFアプリを開き、LINEログイン</li>
-              <li><strong>3. キュー選択:</strong> キューおよび体験用メニューを選択</li>
+              <li><strong>3. 受付番号選択:</strong> 受付（窓口）および体験用メニューを選択</li>
               <li><strong>4. 受付確定:</strong> 受付を確定し、デジタルチケットを発行</li>
               <li><strong>5. 呼出通知待機:</strong> LINEで呼出メッセージを受信</li>
             </ol>
@@ -592,7 +592,7 @@ window.PRESENTATION_CONFIG_JA = {
         ここからはスライドを離れ、<strong>8分間の参加型実機ライブデモ</strong>を実施します！<br><br>
         会場の皆様、スマートフォンをお手元にご用意いただき、画面上のQRコードをカメラまたはLINEで読み取ってください。（※QRコードをクリックすると全画面に最大化表示できます）<br><br>
         これは現在実際に本番同等環境にデプロイされているシステムです。LINE LIFF認証、Express API、PostgreSQL、非同期ワーカーを経由して完全にリアルタイム稼働しています。<br><br>
-        体験用のキューとメニューを1つ選択して受付を行ってください。（金銭の請求は一切発生しません）<br><br>
+        体験用の受付（受付番号）とメニューを1つ選択して受付を行ってください。（金銭の請求は一切発生しません）<br><br>
         デジタルチケットが発行されたら、画面を閉じても大丈夫です。今から発表者がスタッフ画面に切り替え、皆様が作成されたチケットを順次「呼出」「対応」「完了」していきます。皆様のLINEにリアルタイムで届く呼出プッシュ通知をぜひご確認ください！
       `
     }

@@ -36,13 +36,12 @@ Branch QRは店舗ごとに異なります。正しいBranch名を確認して�
 
 ## 4. システム概要
 
-LINE Smart Queue Assistant は、「受付に並んでいるが、いつ自分の番になるか分からない」という課題を解決します。お客様は店舗の固定QRを読み取り、LINEで本人確認を行い、受付キューと商品・サービスを選択します。その後、前方人数と待ち時間目安を含む受付番号を受け取ります。
+LINE Smart Queue Assistant は、「受付に並んでいるが、いつ自分の番になるか分からない」という課題を解決します。お客様は店舗の固定QRを読み取り、LINEで本人確認を行い、受付窓口（受付種別）と商品・サービスを選択します。その後、前方人数と待ち時間目安を含む受付番号を受け取ります。
 
-主な利用者は次のとおりです。
+また、店舗運営に必要な機能を1つのシステムに統合しています。
 
-- **Business Applicant**：法人利用を申請します。
-- **Platform Admin**：申請を審査し、承認または却下します。
-- **Organization Owner**：組織共通の商品・サービスと支店を管理します。
+- **Platform Admin**：組織の審査と承認を行います。
+- **Organization Owner**：共通の商品・サービス定義や支店を管理します。
 - **Branch Manager**：割り当てられた1支店のキュー、在庫、Staff、QRを管理します。
 - **Staff**：有効な受付番号を呼び出し、対応し、完了します。
 - **Customer**：メール／パスワードではなく、LINE/LIFF を利用します。
@@ -58,7 +57,7 @@ LINE Smart Queue Assistant は、「受付に並んでいるが、いつ自分�
 | Organization Owner | 組織設定、商品・サービス、支店、Branch Manager、操作ログ、分析   | 支店のキュー、Staff、在庫、QRの直接運用 |
 | Branch Manager     | 割当支店の営業時間、キュー、商品割当、在庫、Staff、QR            | 組織カタログ、別支店の編集              |
 | Staff              | 顧客・注文確認、呼出し、対応、完了、取消、No-show、領収書        | 組織・キュー設定、権限管理              |
-| Customer           | キュー・商品選択、予約、必要時の決済、受付番号・履歴・設定の確認 | ビジネス管理画面へのアクセス            |
+| Customer           | 受付（受付番号）・商品選択、予約、必要時の決済、受付番号・履歴・設定の確認 | ビジネス管理画面へのアクセス            |
 
 ```mermaid
 flowchart LR
@@ -450,17 +449,17 @@ Branch QRを読み取り、LINEで認証し、Queueと商品・サービスを�
 _図29 — LINE/LIFFのCustomerホーム。_
 
 4. **予約する**を選ぶか、Branch QRをもう一度開きます。
-5. Branch名と住所を確認し、**受付キューを選択**を開きます。
+5. Branch名と住所を確認し、**受付（受付番号・種別）を選択**を開きます。
 
-![Queue選択（モバイル）](../images/guide/30-customer-queue-selection-mobile.png)
+![受付選択（モバイル）](../images/guide/30-customer-queue-selection-mobile.png)
 
-_図30 — 1つのBranch QRから目的のQueueを選択。_
+_図30 — 1つのBranch QRから目的の受付（受付番号・窓口）を選択。_
 
-6. Queueを選び、前方人数、待ち時間目安、Queue専用カタログを確認します。
+6. 受付（Queue）を選び、前方人数、待ち時間目安、専用カタログを確認します。
 
-![Queue別カタログ](../images/guide/31-customer-catalog-mobile.png)
+![受付別カタログ](../images/guide/31-customer-catalog-mobile.png)
 
-_図31 — 選択Queueに割り当てられた商品・サービスだけを表示。_
+_図31 — 選択した受付種別に割り当てられた商品・サービスだけを表示。_
 
 7. 商品名、画像、詳細ボタンを選び、説明、価格、種類、時間、前払い要否、在庫を確認します。
 
