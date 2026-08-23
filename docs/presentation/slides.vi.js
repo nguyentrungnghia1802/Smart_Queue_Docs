@@ -22,10 +22,10 @@ window.PRESENTATION_CONFIG_VI = {
     title: "📱 Luồng trải nghiệm LINE LIFF (1 - 4 bước)",
     closeBtn: "✕ Đóng (Esc)",
     steps: [
-      { title: "Bước 1: Quét QR chọn sản phẩm", img: "../images/slide/Quet-QR-Chon-San-Pham.png" },
-      { title: "Bước 2: Xác nhận đặt chỗ", img: "../images/slide/Xac-Nhan-Dat-Cho.png" },
-      { title: "Bước 3: Nhận thông báo qua LINE", img: "../images/slide/Nhan-thong-bao-tren-line.png" },
-      { title: "Bước 4: Hoàn thành đơn hàng", img: "../images/slide/Hoan-thanh.png" }
+      { title: "Bước 1: Quét QR chọn sản phẩm", img: "../images/slide/slide-03/Quet-QR-Chon-San-Pham.png" },
+      { title: "Bước 2: Xác nhận đặt chỗ", img: "../images/slide/slide-03/Xac-Nhan-Dat-Cho.png" },
+      { title: "Bước 3: Nhận thông báo qua LINE", img: "../images/slide/slide-03/slide-03/Nhan-thong-bao-tren-line.png" },
+      { title: "Bước 4: Hoàn thành đơn hàng", img: "../images/slide/slide-03/Hoan-thanh.png" }
     ]
   },
   problemGallery: {
@@ -229,7 +229,7 @@ window.PRESENTATION_CONFIG_VI = {
           <div class="phone-mockup interactive-trigger" id="journey-phone-trigger" title="Bấm để phóng to luồng ảnh">
             <div class="phone-header-notch"></div>
             <div class="phone-screen">
-              <img src="../images/slide/Quet-QR-Chon-San-Pham.png" alt="Màn hình quét QR chọn sản phẩm trên LINE">
+              <img src="../images/slide/slide-03/Quet-QR-Chon-San-Pham.png" alt="Màn hình quét QR chọn sản phẩm trên LINE">
             </div>
           </div>
         </div>
