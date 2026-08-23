@@ -263,7 +263,7 @@ document.addEventListener('DOMContentLoaded', () => {
 
     const notesEl = currentSlide.querySelector('.speaker-notes-data');
     const defaultEmpty = currentConfig?.meta?.notesEmpty || 'このスライドには発表者ノートがありません。';
-    const notesText = notesEl ? notesEl.innerHTML.trim() : defaultEmpty;
+    const notesText = (notesEl && notesEl.innerHTML.trim().length > 0) ? notesEl.innerHTML.trim() : defaultEmpty;
 
     if (notesContent) {
       notesContent.innerHTML = notesText;
