@@ -275,7 +275,7 @@ _Figure 12 — Organization-level dashboard._
 2. Open **Settings** to update organization identity, contact, address, and default hours. New Branches inherit these hours initially; their Branch Manager owns later branch-specific changes.
 3. Open **Products**. These definitions belong to the Organization, not an individual Branch.
 
-![Product and Service catalog](../images/guide/13-owner-product-catalog.png)
+![Product and Service catalog](../images/guide/slide-04/13-owner-product-catalog.png)
 
 _Figure 13 — Shared Organization catalog with generated DV/SP codes._
 
@@ -345,7 +345,7 @@ Prepare and operate one assigned Branch: identity, calendar, Queues, Queue catal
 
 1. Open **Dashboard** and confirm the Branch name. When data exists, it shows revenue, orders, cancellation rate, active work, waiting customers, and average ETA.
 
-![Branch Manager dashboard](../images/guide/19-branch-manager-dashboard.png)
+![Branch Manager dashboard](../images/guide/slide-04/19-branch-manager-dashboard.png)
 
 _Figure 19 — Branch operations overview._
 
@@ -389,7 +389,7 @@ _Figure 24 — Queue assignment references the Organization catalog without copy
 
 11. Open Branch **Products** to manage stock. Services are unlimited; a Product may be unlimited or finite.
 
-![Branch stock](../images/guide/25-branch-stock.png)
+![Branch stock](../images/guide/slide-04/QR-Code.png)
 
 _Figure 25 — Organization item codes with stock owned by the current Branch._
 
@@ -572,7 +572,7 @@ _Figure 39 — Shared business login routes an authenticated Staff member to the
 3. Select a Ticket to view the Booking name, phone, authenticated LINE display name, order code, items, quantities, paid amount, and remaining balance.
 4. The first Waiting Ticket is auto-called when no suitable Called/Serving Ticket exists. There is no separate manual **Call Next** workflow.
 
-![Staff workspace desktop](../images/guide/40-staff-workspace-desktop.png)
+![Staff workspace desktop](../images/guide/slide-04/40-staff-workspace-desktop.png)
 
 _Figure 40 — Desktop Ticket list, customer/order details, and actions._
 

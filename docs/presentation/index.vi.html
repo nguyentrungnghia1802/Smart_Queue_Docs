@@ -1,5 +1,6 @@
 <!DOCTYPE html>
 <html lang="vi">
+
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -7,8 +8,11 @@
   <link rel="stylesheet" href="./styles.css">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@500;700&family=Noto+Sans+JP:wght@400;500;700;800&display=swap" rel="stylesheet">
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@500;700&family=Noto+Sans+JP:wght@400;500;700;800&display=swap"
+    rel="stylesheet">
 </head>
+
 <body>
   <div id="deck-container">
     <!-- Viewport for dynamic slide rendering -->
@@ -19,20 +23,24 @@
 
     <!-- Fixed Controls Overlay -->
     <div id="deck-controls">
-      <a href="../../index.html" class="control-btn" id="dashboard-btn" style="text-decoration:none; width:auto; padding:0 10px; font-size:12px; font-weight:700;" title="Dashboard">🏠 Dashboard</a>
+      <a href="../../index.html" class="control-btn" id="dashboard-btn"
+        style="text-decoration:none; width:auto; padding:0 10px; font-size:12px; font-weight:700;" title="Dashboard">🏠
+        Dashboard</a>
       <button class="control-btn" id="prev-btn" title="Slide trước (←)">←</button>
       <span class="slide-counter" id="slide-counter">01 / 08</span>
       <button class="control-btn" id="next-btn" title="Slide tiếp (→)">→</button>
       <button class="control-btn" id="notes-btn" title="Mở Speaker Notes (P)">📝</button>
       <button class="control-btn" id="fullscreen-btn" title="Toàn màn hình (F)">⛶</button>
-      <button class="control-btn" id="lang-btn" style="width:auto; padding:0 8px; font-size:13px; font-weight:700;" title="Chuyển ngôn ngữ">🇯🇵 JP</button>
+      <button class="control-btn" id="lang-btn" style="width:auto; padding:0 8px; font-size:13px; font-weight:700;"
+        title="Chuyển ngôn ngữ">🇯🇵 JP</button>
     </div>
 
     <!-- Presenter Notes Drawer -->
     <div id="presenter-notes-drawer">
       <div style="display: flex; justify-content: space-between; align-items: center;">
         <h3 id="notes-drawer-title">Speaker Notes</h3>
-        <button id="close-notes-btn" style="background: none; border: none; color: white; cursor: pointer; font-size: 18px;">✕</button>
+        <button id="close-notes-btn"
+          style="background: none; border: none; color: white; cursor: pointer; font-size: 18px;">✕</button>
       </div>
       <div id="presenter-notes-content"></div>
     </div>
@@ -81,7 +89,7 @@
         <button class="qr-zoom-close-btn" id="qr-zoom-close-btn">✕ Đóng (Esc)</button>
         <div class="qr-zoom-card">
           <div class="qr-zoom-header">
-            <span class="qr-zoom-branch" id="qr-zoom-branch">📍 Tokyo Flagship Branch</span>
+            <span class="qr-zoom-branch" id="qr-zoom-branch">📍 うどん慎</span>
             <span class="badge badge-green">Queue Open / LIVE DEMO</span>
           </div>
           <div class="qr-zoom-frame">
@@ -104,4 +112,5 @@
   <!-- Presentation Engine Script -->
   <script src="./script.js"></script>
 </body>
+
 </html>

@@ -274,7 +274,7 @@ _図12 — Organization単位のOwnerダッシュボード。_
 2. **設定**で組織名、連絡先、住所、既定営業時間を更新します。既定営業時間は新しいBranchの初期値であり、その後はBranch Managerが支店ごとに管理します。
 3. **商品**を開きます。ここにある定義はOrganization所有であり、特定Branchだけのものではありません。
 
-![商品・サービスカタログ](../images/guide/13-owner-product-catalog.png)
+![商品・サービスカタログ](../images/guide/slide-04/13-owner-product-catalog.png)
 
 _図13 — 自動生成されたDV/SPコードを持つOrganization共通カタログ。_
 
@@ -344,7 +344,7 @@ _図18 — Organization単位の操作ログ。_
 
 1. **ダッシュボード**を開き、正しいBranch名を確認します。データがあれば、売上、注文数、キャンセル率、処理中注文、待ち人数、平均ETAが表示されます。
 
-![Branch Managerダッシュボード](../images/guide/19-branch-manager-dashboard.png)
+![Branch Managerダッシュボード](../images/guide/slide-04/19-branch-manager-dashboard.png)
 
 _図19 — Branch Managerの運用概要。_
 
@@ -388,7 +388,7 @@ _図24 — 商品を複製せず、OrganizationカタログからQueueへ割り�
 
 11. Branch範囲の**商品**を開いて在庫を更新します。Serviceは無制限、Productは設定により無制限または有限です。
 
-![Branch別在庫](../images/guide/25-branch-stock.png)
+![Branch別在庫](../images/guide/slide-04/QR-Code.png)
 
 _図25 — 同じOrganization商品コードでも、在庫は現在のBranchが所有。_
 
@@ -571,7 +571,7 @@ _図39 — 共通ビジネスログインからStaff画面へ遷移。_
 3. Ticketを選択し、Booking名、電話番号、確認済みLINE表示名、注文番号、商品・サービス、数量、支払済み、残金を確認します。
 4. Queueに適切なCalled／Serving Ticketがない場合、先頭Waiting Ticketは自動で呼び出されます。独立した手動**Call Next**操作はありません。
 
-![Staffワークスペース（デスクトップ）](../images/guide/40-staff-workspace-desktop.png)
+![Staffワークスペース（デスクトップ）](../images/guide/slide-04/40-staff-workspace-desktop.png)
 
 _図40 — デスクトップのTicket一覧、顧客・注文詳細、操作。_
 

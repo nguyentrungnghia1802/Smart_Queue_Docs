@@ -366,8 +366,8 @@ document.addEventListener('DOMContentLoaded', () => {
     // QR Zoom modal
     if (qrZoomBranch) {
       qrZoomBranch.textContent = currentLang === 'ja'
-        ? '📍 東京本店 (Tokyo Flagship Branch)'
-        : '📍 Tokyo Flagship Branch';
+        ? '📍 東京本店 (うどん慎)'
+        : '📍 うどん慎';
     }
     if (qrZoomHint) {
       qrZoomHint.textContent = currentLang === 'ja'

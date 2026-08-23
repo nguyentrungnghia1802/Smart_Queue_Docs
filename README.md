@@ -78,7 +78,7 @@ LINE Smart Queue Assistantは、日本の店舗、サロン、クリニック、
 
 _公開サイトから法人導入と製品体験へ進みます。_
 
-![Organization商品カタログ](./docs/images/guide/13-owner-product-catalog.png)
+![Organization商品カタログ](./docs/images/guide/slide-04/13-owner-product-catalog.png)
 
 _OwnerがOrganization共通の商品・サービスを管理します。_
 
@@ -90,7 +90,7 @@ _1つのBranchに1つの固定QRがあり、読み取り後に受付（受付番
 
 _Customerは受付番号、前方人数、ETA、注文と支払をモバイルで確認します。_
 
-![Staffワークスペース](./docs/images/guide/40-staff-workspace-desktop.png)
+![Staffワークスペース](./docs/images/guide/slide-04/40-staff-workspace-desktop.png)
 
 _Staffは顧客、注文、Ticket状態、残金、対応操作を1画面で扱います。_
 
@@ -203,7 +203,7 @@ Approval creates only the Organization and invited Owner; it creates no Branch o
 
 _The public site introduces the product and business application._
 
-![Organization Product catalog](./docs/images/guide/13-owner-product-catalog.png)
+![Organization Product catalog](./docs/images/guide/slide-04/13-owner-product-catalog.png)
 
 _The Owner manages shared Organization-level Product and Service definitions._
 
@@ -215,7 +215,7 @@ _Each Branch has one stable QR; the Customer selects a Queue after scanning._
 
 _The mobile Ticket shows code, people ahead, ETA, order, and payment._
 
-![Staff workspace](./docs/images/guide/40-staff-workspace-desktop.png)
+![Staff workspace](./docs/images/guide/slide-04/40-staff-workspace-desktop.png)
 
 _Staff sees customer, order, Ticket state, balance, and service actions together._
 
@@ -328,7 +328,7 @@ Khi duyệt, hệ thống chỉ tạo Organization và Owner được mời; kh�
 
 _Trang công khai giới thiệu sản phẩm và luồng đăng ký doanh nghiệp._
 
-![Danh mục Product của Organization](./docs/images/guide/13-owner-product-catalog.png)
+![Danh mục Product của Organization](./docs/images/guide/slide-04/13-owner-product-catalog.png)
 
 _Owner quản lý Product/Service dùng chung ở cấp Organization._
 
@@ -340,7 +340,7 @@ _Mỗi Branch có một QR ổn định; khách chọn Queue sau khi quét._
 
 _Ticket mobile hiển thị mã lượt, số người phía trước, ETA, đơn và thanh toán._
 
-![Staff workspace](./docs/images/guide/40-staff-workspace-desktop.png)
+![Staff workspace](./docs/images/guide/slide-04/40-staff-workspace-desktop.png)
 
 _Staff xem khách, đơn, trạng thái Ticket, số dư và thao tác phục vụ trên một màn hình._
 

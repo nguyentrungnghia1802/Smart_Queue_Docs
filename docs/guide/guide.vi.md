@@ -277,7 +277,7 @@ _Hình 12 — Dashboard cấp Organization của Owner._
 2. Mở **Cài đặt** để cập nhật tên, thông tin liên hệ, địa chỉ và lịch mặc định của Organization. Lịch này là cơ sở khởi tạo cho Branch mới; Branch Manager vẫn quản lý lịch Branch của mình.
 3. Mở **Sản phẩm**. Danh sách ở đây thuộc Organization, không thuộc riêng một Branch.
 
-![Danh mục sản phẩm và dịch vụ](../images/guide/13-owner-product-catalog.png)
+![Danh mục sản phẩm và dịch vụ](../images/guide/slide-04/13-owner-product-catalog.png)
 
 _Hình 13 — Danh mục dùng chung của Organization với mã DV/SP tự sinh._
 
@@ -347,7 +347,7 @@ Chuẩn bị và vận hành một Branch được phân công: thông tin chi n
 
 1. Mở **Tổng quan** và xác nhận đúng tên Branch. Dashboard hiển thị doanh thu, tổng đơn, tỷ lệ hủy, số đơn đang xử lý, khách đang chờ và ETA trung bình nếu có dữ liệu.
 
-![Dashboard Branch Manager](../images/guide/19-branch-manager-dashboard.png)
+![Dashboard Branch Manager](../images/guide/slide-04/19-branch-manager-dashboard.png)
 
 _Hình 19 — Tổng quan vận hành của Branch Manager._
 
@@ -391,7 +391,7 @@ _Hình 24 — Queue chọn mục từ danh mục Organization, không tạo bả
 
 11. Mở **Sản phẩm** trong phạm vi Branch để cập nhật stock. Service có stock không giới hạn; Product có thể là không giới hạn hoặc số lượng hữu hạn tùy giá trị stock.
 
-![Quản lý stock theo Branch](../images/guide/25-branch-stock.png)
+![Quản lý stock theo Branch](../images/guide/slide-04/QR-Code.png)
 
 _Hình 25 — Cùng mã SP/DV của Organization nhưng stock thuộc Branch hiện tại._
 
@@ -574,7 +574,7 @@ _Hình 39 — Cùng trang đăng nhập doanh nghiệp nhưng điều hướng t
 3. Chọn một Ticket để xem tên Booking, số điện thoại, tên LINE đã xác thực, mã đơn, Product/Service, số lượng, tiền đã trả và còn lại.
 4. Hệ thống tự gọi Ticket Waiting đầu tiên khi Queue không có Ticket Called/Serving phù hợp; workspace không có quy trình **Call Next** thủ công riêng.
 
-![Workspace Staff desktop](../images/guide/40-staff-workspace-desktop.png)
+![Workspace Staff desktop](../images/guide/slide-04/40-staff-workspace-desktop.png)
 
 _Hình 40 — Danh sách Ticket, chi tiết khách/đơn và thao tác trên desktop._
 

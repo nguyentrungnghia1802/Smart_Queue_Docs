@@ -308,7 +308,7 @@ Branch Managerは割り当てられた支店のキューや在庫、スタッフ
 
 ### 画像
 
-![Owner Product Catalog](./docs/images/guide/13-owner-product-catalog.png)
+![Owner Product Catalog](./docs/images/guide/slide-04/13-owner-product-catalog.png)
 
 ### スピーカーノート
 
@@ -353,7 +353,7 @@ Branch Managerは割り当てられた支店のキューや在庫、スタッフ
 
 ### 画像
 
-![Branch Manager Dashboard](./docs/images/guide/19-branch-manager-dashboard.png)
+![Branch Manager Dashboard](./docs/images/guide/slide-04/19-branch-manager-dashboard.png)
 
 ### スピーカーノート
 
@@ -421,7 +421,7 @@ Branch Managerは割り当てられた支店のキューや在庫、スタッフ
 
 ### 画像
 
-![Branch Stock](./docs/images/guide/25-branch-stock.png)
+![Branch Stock](./docs/images/guide/slide-04/QR-Code.png)
 
 ### スピーカーノート
 
@@ -514,7 +514,7 @@ Messaging APIによる通知機能が、「いつ呼ばれるか分からない�
 
 ### 画像
 
-![Staff Workspace](./docs/images/guide/40-staff-workspace-desktop.png)
+![Staff Workspace](./docs/images/guide/slide-04/40-staff-workspace-desktop.png)
 
 ### スピーカーノート
 

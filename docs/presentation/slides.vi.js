@@ -42,10 +42,10 @@ window.PRESENTATION_CONFIG_VI = {
     closeBtn: "✕ Đóng (Esc)",
     images: [
       { title: "1. Trang chủ hệ thống (Landing Page)", img: "../images/slide/01-landing-page.png" },
-      { title: "2. Danh mục sản phẩm & Dịch vụ (Owner Catalog)", img: "../images/slide/13-owner-product-catalog.png" },
-      { title: "3. Quản lý Chi nhánh & Hàng đợi (Branch Manager)", img: "../images/slide/19-branch-manager-dashboard.png" },
-      { title: "4. Quản lý Tồn kho & Đặt trước (Stock Management)", img: "../images/slide/25-branch-stock.png" },
-      { title: "5. Không gian làm việc của nhân viên (Staff Workspace)", img: "../images/slide/40-staff-workspace-desktop.png" }
+      { title: "2. Danh mục sản phẩm & Dịch vụ (Owner Catalog)", img: "../images/slide/slide-04/13-owner-product-catalog.png" },
+      { title: "3. Quản lý Chi nhánh & Hàng đợi (Branch Manager)", img: "../images/slide/slide-04/19-branch-manager-dashboard.png" },
+      { title: "4. Quản lý Tồn kho & Đặt trước (Stock Management)", img: "../images/slide/slide-04/QR-Code.png" },
+      { title: "5. Không gian làm việc của nhân viên (Staff Workspace)", img: "../images/slide/slide-04/40-staff-workspace-desktop.png" }
     ]
   },
   slides: [
@@ -297,7 +297,7 @@ window.PRESENTATION_CONFIG_VI = {
         <div class="media-container">
           <div class="browser-frame interactive-trigger" id="scope-gallery-trigger" title="Bấm để xem 5 ảnh giao diện quản trị">
             <div class="browser-content">
-              <img src="../images/slide/owner-organization-dashboard.png" alt="Tổng quan hệ thống">
+              <img src="../images/slide/slide-04/owner-organization-dashboard.png" alt="Tổng quan hệ thống">
             </div>
           </div>
         </div>
@@ -557,7 +557,7 @@ window.PRESENTATION_CONFIG_VI = {
         <!-- Giant Clean QR Card (Left Side) -->
         <div class="interactive-trigger" id="qr-card-trigger" title="Bấm để phóng to mã QR toàn màn hình" style="display: flex; flex-direction: column; align-items: center; justify-content: center; background: #ffffff; border: 2px solid var(--line-green); border-radius: 22px; padding: 14px 20px; box-shadow: var(--shadow-md); cursor: pointer;">
           <div style="display: flex; align-items: center; justify-content: space-between; width: 100%; margin-bottom: 6px;">
-            <span style="font-weight: 800; font-size: 13px; color: #08713d; text-transform: uppercase; letter-spacing: 0.04em;">📍 Tokyo Flagship Branch</span>
+            <span style="font-weight: 800; font-size: 13px; color: #08713d; text-transform: uppercase; letter-spacing: 0.04em;">📍 うどん慎</span>
             <span class="badge badge-green" style="font-size: 10px;">🔍 Phóng to QR</span>
           </div>
           

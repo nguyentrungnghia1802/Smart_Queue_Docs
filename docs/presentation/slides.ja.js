@@ -41,11 +41,11 @@ window.PRESENTATION_CONFIG_JA = {
     title: "🖥️ 管理画面・運用UIギャラリー",
     closeBtn: "✕ 閉じる (Esc)",
     images: [
-      { title: "1. オーナー管理画面", img: "../images/slide/owner-organization-dashboard.png" },
-      { title: "2. 商品・メニューカタログ設定 (Owner Catalog)", img: "../images/slide/13-owner-product-catalog.png" },
-      { title: "3. 支店・キュー管理ダッシュボード (Branch Manager)", img: "../images/slide/19-branch-manager-dashboard.png" },
-      { title: "4. 在庫・引当管理 (Stock Management)", img: "../images/slide/25-branch-stock.png" },
-      { title: "5. 店舗スタッフ受付ワークスペース (Staff Workspace)", img: "../images/slide/40-staff-workspace-desktop.png" }
+      { title: "1. オーナー管理画面", img: "../images/slide/slide-04/owner-organization-dashboard.png" },
+      { title: "2. 商品・メニューカタログ設定 (Owner Catalog)", img: "../images/slide/slide-04/13-owner-product-catalog.png" },
+      { title: "3. 支店・キュー管理ダッシュボード (Branch Manager)", img: "../images/slide/slide-04/19-branch-manager-dashboard.png" },
+      { title: "4. 在庫・引当管理 (Stock Management)", img: "../images/slide/slide-04/QR-Code.png" },
+      { title: "5. 店舗スタッフ受付ワークスペース (Staff Workspace)", img: "../images/slide/slide-04/40-staff-workspace-desktop.png" }
     ]
   },
   slides: [
@@ -297,7 +297,7 @@ window.PRESENTATION_CONFIG_JA = {
         <div class="media-container">
           <div class="browser-frame interactive-trigger" id="scope-gallery-trigger" title="クリックで5枚の管理画面を拡大表示">
             <div class="browser-content">
-              <img src="../images/slide/owner-organization-dashboard.png" alt="プロダクト管理画面">
+              <img src="../images/slide/slide-04/owner-organization-dashboard.png" alt="プロダクト管理画面">
             </div>
           </div>
         </div>
@@ -557,7 +557,7 @@ window.PRESENTATION_CONFIG_JA = {
         <!-- Giant Clean QR Card (Left Side) -->
         <div class="interactive-trigger" id="qr-card-trigger" title="クリックでQRコードを最大化表示" style="display: flex; flex-direction: column; align-items: center; justify-content: center; background: #ffffff; border: 2px solid var(--line-green); border-radius: 22px; padding: 14px 20px; box-shadow: var(--shadow-md); cursor: pointer;">
           <div style="display: flex; align-items: center; justify-content: space-between; width: 100%; margin-bottom: 6px;">
-            <span style="font-weight: 800; font-size: 13px; color: #08713d; text-transform: uppercase; letter-spacing: 0.04em;">📍 東京本店 (Tokyo Flagship Branch)</span>
+            <span style="font-weight: 800; font-size: 13px; color: #08713d; text-transform: uppercase; letter-spacing: 0.04em;">📍 東京本店 (うどん慎)</span>
             <span class="badge badge-green" style="font-size: 10px;">🔍 拡大表示</span>
           </div>
           
