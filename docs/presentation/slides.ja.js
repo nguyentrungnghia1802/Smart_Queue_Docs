@@ -24,8 +24,8 @@ window.PRESENTATION_CONFIG_JA = {
     steps: [
       { title: "ステップ1: QR読取・商品選択", img: "../images/slide/slide-03/Quet-QR-Chon-San-Pham.png" },
       { title: "ステップ2: 受付・予約確定", img: "../images/slide/slide-03/Xac-Nhan-Dat-Cho.png" },
-      { title: "ステップ3: LINE呼出通知", img: "../images/slide/slide-03/slide-03/Nhan-thong-bao-tren-line.png" },
-      { title: "ステップ4: 注文・対応完了", img: "../images/slide/slide-03/slide-03/Hoan-thanh.png" }
+      { title: "ステップ3: LINE呼出通知", img: "../images/slide/slide-03/Nhan-thong-bao-tren-line.png" },
+      { title: "ステップ4: 注文・対応完了", img: "../images/slide/slide-03/Hoan-thanh.png" }
     ]
   },
   problemGallery: {

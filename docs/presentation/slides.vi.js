@@ -24,8 +24,8 @@ window.PRESENTATION_CONFIG_VI = {
     steps: [
       { title: "Bước 1: Quét QR chọn sản phẩm", img: "../images/slide/slide-03/Quet-QR-Chon-San-Pham.png" },
       { title: "Bước 2: Xác nhận đặt chỗ", img: "../images/slide/slide-03/Xac-Nhan-Dat-Cho.png" },
-      { title: "Bước 3: Nhận thông báo qua LINE", img: "../images/slide/slide-03/slide-03/Nhan-thong-bao-tren-line.png" },
-      { title: "Bước 4: Hoàn thành đơn hàng", img: "../images/slide/slide-03/slide-03/Hoan-thanh.png" }
+      { title: "Bước 3: Nhận thông báo qua LINE", img: "../images/slide/slide-03/Nhan-thong-bao-tren-line.png" },
+      { title: "Bước 4: Hoàn thành đơn hàng", img: "../images/slide/slide-03/Hoan-thanh.png" }
     ]
   },
   problemGallery: {
