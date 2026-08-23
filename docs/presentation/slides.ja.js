@@ -69,7 +69,7 @@ window.PRESENTATION_CONFIG_JA = {
               System Design &amp; Live Demo
             </div>
             <div style="font-weight: 750; font-size: 17px; color: var(--brand-deep); line-height: 1.4;">
-              “受付付近での待機から、LINEによる見える・離れられるデジタル順番待ちへ”
+              “待ち時間を、あなたの時間へ。”
             </div>
           </div>
           <div style="display: grid; grid-template-columns: repeat(3, 1fr); gap: 10px;">

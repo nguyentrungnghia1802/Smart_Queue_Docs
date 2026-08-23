@@ -69,7 +69,7 @@ window.PRESENTATION_CONFIG_VI = {
               System Design &amp; Live Demo
             </div>
             <div style="font-weight: 750; font-size: 17px; color: var(--brand-deep); line-height: 1.4;">
-              “Từ việc đứng chờ tại quầy → Trải nghiệm hàng đợi số hóa minh bạch, chính xác và tức thì.”
+              “Biến thời gian chờ thành thời gian của bạn.”
             </div>
           </div>
           <div style="display: grid; grid-template-columns: repeat(3, 1fr); gap: 10px;">
