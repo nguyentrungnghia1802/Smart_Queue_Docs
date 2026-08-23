@@ -47,7 +47,8 @@ document.addEventListener('DOMContentLoaded', () => {
   let currentIndex = 0;
   let presenterWindow = null;
   let journeyPhoneCount = 1; // 1 to 4 max
-  let scopeGalleryIndex = 0; // 0 to 4
+  let currentGalleryType = 'scopeGallery'; // 'problemGallery' or 'scopeGallery'
+  let galleryIndex = 0; // 0 to N
 
   // Determine initial language from query parameter, local storage, or html tag
   function detectInitialLanguage() {
@@ -291,15 +292,23 @@ document.addEventListener('DOMContentLoaded', () => {
       });
     }
 
-    // 2. Product Scope gallery trigger (Slide 4)
-    const scopeTrigger = document.getElementById('scope-gallery-trigger');
-    if (scopeTrigger) {
-      scopeTrigger.addEventListener('click', () => {
-        openScopeModal(0);
+    // 2. Problem Gallery trigger (Slide 2: 3 images)
+    const problemTrigger = document.getElementById('problem-gallery-trigger');
+    if (problemTrigger) {
+      problemTrigger.addEventListener('click', () => {
+        openGalleryModal('problemGallery', 0);
       });
     }
 
-    // 3. Live Demo QR Code trigger (Slide 8)
+    // 3. Product Scope gallery trigger (Slide 4: 5 images)
+    const scopeTrigger = document.getElementById('scope-gallery-trigger');
+    if (scopeTrigger) {
+      scopeTrigger.addEventListener('click', () => {
+        openGalleryModal('scopeGallery', 0);
+      });
+    }
+
+    // 4. Live Demo QR Code trigger (Slide 8)
     const qrCardTrigger = document.getElementById('qr-card-trigger');
     if (qrCardTrigger) {
       qrCardTrigger.addEventListener('click', () => {
@@ -307,9 +316,10 @@ document.addEventListener('DOMContentLoaded', () => {
       });
     }
 
-    // 4. Make all browser frames and media images on other slides (e.g. Slide 1, 2, 7) zoomable in single-image mode without arrows
+    // 5. Make all browser frames and media images on other slides (e.g. Slide 1, 7) zoomable in single-image mode without arrows
     document.querySelectorAll('.slide .browser-frame, .slide .media-container img').forEach(elem => {
       if (elem.id === 'journey-phone-trigger' || elem.closest('#journey-phone-trigger')) return;
+      if (elem.id === 'problem-gallery-trigger' || elem.closest('#problem-gallery-trigger')) return;
       if (elem.id === 'scope-gallery-trigger' || elem.closest('#scope-gallery-trigger')) return;
       if (elem.id === 'qr-card-trigger' || elem.closest('#qr-card-trigger')) return;
       elem.style.cursor = 'pointer';
@@ -437,50 +447,69 @@ document.addEventListener('DOMContentLoaded', () => {
   }
 
   // =========================================================================
-  // Scope Gallery Modal Logic (Slide 4: 5 images)
   // =========================================================================
-  function renderScopeImage(idx) {
-    if (!scopeModal || !currentConfig || !currentConfig.scopeGallery) return;
-    const gallery = currentConfig.scopeGallery;
+  // Gallery Modal Logic (Slide 2: problemGallery, Slide 4: scopeGallery)
+  // =========================================================================
+  function renderGalleryImage(idx) {
+    if (!scopeModal || !currentConfig) return;
+    const gallery = currentConfig[currentGalleryType] || currentConfig.scopeGallery;
+    if (!gallery || !gallery.images || gallery.images.length === 0) return;
     const totalImgs = gallery.images.length;
-    scopeGalleryIndex = (idx + totalImgs) % totalImgs;
+    galleryIndex = (idx + totalImgs) % totalImgs;
 
-    const curImgData = gallery.images[scopeGalleryIndex];
+    const curImgData = gallery.images[galleryIndex];
     if (scopeImg) {
       scopeImg.src = curImgData.img;
       scopeImg.alt = curImgData.title;
     }
     if (scopeName) scopeName.textContent = curImgData.title;
-    if (scopeCounter) scopeCounter.textContent = `${scopeGalleryIndex + 1} / ${totalImgs}`;
+    if (scopeCounter) scopeCounter.textContent = `${galleryIndex + 1} / ${totalImgs}`;
+  }
+
+  function openGalleryModal(galleryType = 'scopeGallery', idx = 0) {
+    if (!scopeModal) return;
+    currentGalleryType = galleryType;
+    scopeModal.classList.remove('single-mode');
+    scopeModal.classList.add('open');
+    renderGalleryImage(idx);
   }
 
   function openScopeModal(idx = 0) {
-    if (!scopeModal) return;
-    scopeModal.classList.remove('single-mode');
-    scopeModal.classList.add('open');
-    renderScopeImage(idx);
+    openGalleryModal('scopeGallery', idx);
   }
 
-  function closeScopeModal() {
+  function closeGalleryModal() {
     if (!scopeModal) return;
     scopeModal.classList.remove('open', 'single-mode');
   }
 
+  function closeScopeModal() {
+    closeGalleryModal();
+  }
+
+  function prevGalleryImg() {
+    renderGalleryImage(galleryIndex - 1);
+  }
+
+  function nextGalleryImg() {
+    renderGalleryImage(galleryIndex + 1);
+  }
+
   function prevScopeImg() {
-    renderScopeImage(scopeGalleryIndex - 1);
+    prevGalleryImg();
   }
 
   function nextScopeImg() {
-    renderScopeImage(scopeGalleryIndex + 1);
+    nextGalleryImg();
   }
 
-  if (scopeCloseBtn) scopeCloseBtn.addEventListener('click', closeScopeModal);
-  if (scopePrevBtn) scopePrevBtn.addEventListener('click', prevScopeImg);
-  if (scopeNextBtn) scopeNextBtn.addEventListener('click', nextScopeImg);
+  if (scopeCloseBtn) scopeCloseBtn.addEventListener('click', closeGalleryModal);
+  if (scopePrevBtn) scopePrevBtn.addEventListener('click', prevGalleryImg);
+  if (scopeNextBtn) scopeNextBtn.addEventListener('click', nextGalleryImg);
 
   if (scopeModal) {
     scopeModal.addEventListener('click', (e) => {
-      if (e.target === scopeModal) closeScopeModal();
+      if (e.target === scopeModal) closeGalleryModal();
     });
   }
 
@@ -554,29 +583,29 @@ document.addEventListener('DOMContentLoaded', () => {
       return;
     }
 
-    // 2. Scope Gallery Modal controls
+    // 2. Gallery Modal controls (Slide 2 Problem Gallery or Slide 4 Scope Gallery)
     if (scopeModal && scopeModal.classList.contains('open')) {
       if (scopeModal.classList.contains('single-mode')) {
         if (e.key === 'Escape') {
           e.preventDefault();
-          closeScopeModal();
+          closeGalleryModal();
           return;
         }
         return;
       }
       if (e.key === 'ArrowRight' || e.key === ' ') {
         e.preventDefault();
-        nextScopeImg();
+        nextGalleryImg();
         return;
       }
       if (e.key === 'ArrowLeft') {
         e.preventDefault();
-        prevScopeImg();
+        prevGalleryImg();
         return;
       }
       if (e.key === 'Escape') {
         e.preventDefault();
-        closeScopeModal();
+        closeGalleryModal();
         return;
       }
       return;

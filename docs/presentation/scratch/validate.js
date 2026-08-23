@@ -43,6 +43,13 @@ if (configVi.slides.length !== 8) throw new Error(`VI config has ${configVi.slid
     if (!exists) throw new Error(`Missing modal image: ${step.img}`);
   });
 
+  cfg.problemGallery.images.forEach((imgItem, idx) => {
+    const fullPath = path.resolve('docs/presentation', imgItem.img);
+    const exists = fs.existsSync(fullPath);
+    console.log(`  Problem Image ${idx + 1} (${imgItem.title}) -> ${imgItem.img} => ${exists ? 'EXISTS' : 'MISSING'}`);
+    if (!exists) throw new Error(`Missing problem gallery image: ${imgItem.img}`);
+  });
+
   cfg.scopeGallery.images.forEach((imgItem, idx) => {
     const fullPath = path.resolve('docs/presentation', imgItem.img);
     const exists = fs.existsSync(fullPath);

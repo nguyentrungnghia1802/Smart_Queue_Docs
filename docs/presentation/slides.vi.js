@@ -28,6 +28,15 @@ window.PRESENTATION_CONFIG_VI = {
       { title: "Bước 4: Hoàn thành đơn hàng", img: "../images/slide/Hoan-thanh.png" }
     ]
   },
+  problemGallery: {
+    title: "🚶‍♂️ Bộ ảnh thực tế: Bối cảnh & Nỗi đau khi chờ đợi",
+    closeBtn: "✕ Đóng (Esc)",
+    images: [
+      { title: "1. Bị giữ chân tại sảnh chờ (Chờ đợi thụ động)", img: "../images/slide/slide-02/waiting.jpg" },
+      { title: "2. Không rõ thời gian chờ & tiến độ (Ùn ứ, bất an)", img: "../images/slide/slide-02/waiting-2.jpg" },
+      { title: "3. Khó khăn khi gọi số & quản lý hàng dài (Áp lực vận hành)", img: "../images/slide/slide-02/waiting-3.jpg" }
+    ]
+  },
   scopeGallery: {
     title: "🖥️ Bộ ảnh giao diện & Quản trị hệ thống",
     closeBtn: "✕ Đóng (Esc)",
@@ -123,9 +132,9 @@ window.PRESENTATION_CONFIG_VI = {
           </div>
         </div>
         <div class="media-container">
-          <div class="browser-frame">
+          <div class="browser-frame interactive-trigger" id="problem-gallery-trigger" title="Bấm để xem bộ sưu tập 3 hình ảnh thực tế">
             <div class="browser-content">
-              <img src="../images/slide/02-japanese-waiting-context.png" alt="Bối cảnh hàng đợi">
+              <img src="../images/slide/slide-02/waiting.jpg" alt="Bối cảnh chờ đợi tại cửa hàng">
             </div>
           </div>
         </div>
@@ -134,7 +143,8 @@ window.PRESENTATION_CONFIG_VI = {
         Dự án bắt đầu từ một bài toán rất phổ biến trong cuộc sống: tại các quán ăn, salon, phòng khám hoặc quầy dịch vụ công, khách hàng thường bị buộc phải đứng hoặc ngồi tập trung gần quầy chỉ để chờ gọi tên.<br><br>
         Vấn đề ở đây không hẳn là thời gian chờ, mà là <strong>sự không chắc chắn</strong>: khách không biết còn bao lâu nữa thì tới lượt mình, và không dám rời đi vì sợ mất lượt.<br><br>
         Về phía cửa hàng, nhân viên phải vừa phục vụ vừa liên tục hô tên, quản lý phiếu giấy và giải quyết các trường hợp khách vắng mặt.<br><br>
-        Vì vậy, dự án được xây dựng dựa trên thông điệp cốt lõi: <strong>“Khách hàng không cần phải đứng chờ tại chỗ — họ chỉ cần nắm được tiến độ và nhận thông báo gọi số qua LINE để biết chính xác khi nào cần quay lại.”</strong>
+        Vì vậy, dự án được xây dựng dựa trên thông điệp cốt lõi: <strong>“Khách hàng không cần phải đứng chờ tại chỗ — họ chỉ cần nắm được tiến độ và nhận thông báo gọi số qua LINE để biết chính xác khi nào cần quay lại.”</strong><br><br>
+        ※ Bấm vào hình ảnh bên phải để mở bộ sưu tập 3 hình ảnh thực tế về bất cập khi xếp hàng.
       `
     },
     {

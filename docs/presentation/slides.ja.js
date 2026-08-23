@@ -28,6 +28,15 @@ window.PRESENTATION_CONFIG_JA = {
       { title: "ステップ4: 注文・対応完了", img: "../images/slide/Hoan-thanh.png" }
     ]
   },
+  problemGallery: {
+    title: "🚶‍♂️ 現場の順番待ち・待機課題ギャラリー",
+    closeBtn: "✕ 閉じる (Esc)",
+    images: [
+      { title: "1. 店頭・待合スペースでの拘束 (長時間待機)", img: "../images/slide/slide-02/waiting.jpg" },
+      { title: "2. 待ち時間・進捗の不透明さ (混雑と不安)", img: "../images/slide/slide-02/waiting-2.jpg" },
+      { title: "3. 呼出し待ち・周辺待機のストレス (機会損失)", img: "../images/slide/slide-02/waiting-3.jpg" }
+    ]
+  },
   scopeGallery: {
     title: "🖥️ 管理画面・運用UIギャラリー",
     closeBtn: "✕ 閉じる (Esc)",
@@ -123,9 +132,9 @@ window.PRESENTATION_CONFIG_JA = {
           </div>
         </div>
         <div class="media-container">
-          <div class="browser-frame">
+          <div class="browser-frame interactive-trigger" id="problem-gallery-trigger" title="クリックで3枚の現場写真を拡大表示">
             <div class="browser-content">
-              <img src="../images/slide/02-japanese-waiting-context.png" alt="店舗での順番待ち課題">
+              <img src="../images/slide/slide-02/waiting.jpg" alt="店舗での順番待ち課題">
             </div>
           </div>
         </div>
@@ -134,7 +143,8 @@ window.PRESENTATION_CONFIG_JA = {
         今回のプロジェクトは、身近な店舗やクリニック等で誰もが経験する「順番待ち」の課題から着想しました。<br><br>
         本質的な問題は、待ち時間の長さそのもの以上に<strong>「あとどれくらいで呼ばれるか分からない」という不透明さ</strong>と、<strong>「受付の前から離れられない拘束感」</strong>にあります。<br><br>
         店舗側にとっても、紙の発券機管理や大声での口頭呼出し、不在客の対応など大きな運用負荷がかかっています。<br><br>
-        そこで、<strong>「お客様は店頭で待つ必要はなく、自分の順番の進捗とLINE呼出通知さえ受け取れれば自由に行動できる」</strong>という発想でシステムを構築しました。
+        そこで、<strong>「お客様は店頭で待つ必要はなく、自分の順番の進捗とLINE呼出通知さえ受け取れれば自由に行動できる」</strong>という発想でシステムを構築しました。<br><br>
+        ※右側の画面をクリックすると、3枚の現場待機実態写真をギャラリー形式でご確認いただけます。
       `
     },
     {
