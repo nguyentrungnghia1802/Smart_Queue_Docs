@@ -117,8 +117,8 @@ window.PRESENTATION_CONFIG_JA = {
             <p style="font-size: 13px; color: var(--ink-soft); line-height: 1.45;">目安待ち時間（ETA）や前方人数の情報がなく、呼出し時期が読めない不安。</p>
           </div>
           <div class="feature-card" style="border-left: 4px solid #3B82F6; padding: 14px 18px;">
-            <h3 style="color: #2563EB; font-size: 15px; margin-bottom: 2px;">📢 手動・口頭呼出しの負荷</h3>
-            <p style="font-size: 13px; color: var(--ink-soft); line-height: 1.45;">スタッフの呼出し負担、聞き逃しリスク、受付エリアの混雑と運用ストレス。</p>
+            <h3 style="color: #2563EB; font-size: 15px; margin-bottom: 2px;">店舗が顧客を失うリスクが高まる</h3>
+            <p style="font-size: 13px; color: var(--ink-soft); line-height: 1.45;">待ちくたびれたお客様が、順番が来る前に帰ってしまう。</p>
           </div>
           <div style="background: linear-gradient(135deg, rgb(233 250 240 / 0.95), rgb(255 255 255 / 0.8)); border: 1.5px solid var(--line-green); border-radius: 14px; padding: 12px 18px; text-align: center; font-weight: 700; font-size: 15px; color: var(--brand-deep); box-shadow: var(--shadow-sm);">
             “お客様が知りたいのは「順番」ではなく「いつ戻ればいいか」”

@@ -117,8 +117,8 @@ window.PRESENTATION_CONFIG_VI = {
             <p style="font-size: 13px; color: var(--ink-soft); line-height: 1.45;">Thiếu thông tin dự báo thời gian chờ (ETA) và số lượng người đang xếp hàng phía trước.</p>
           </div>
           <div class="feature-card" style="border-left: 4px solid #3B82F6; padding: 14px 18px;">
-            <h3 style="color: #2563EB; font-size: 15px; margin-bottom: 2px;">📢 Staff phải liên tục gọi khách thủ công</h3>
-            <p style="font-size: 13px; color: var(--ink-soft); line-height: 1.45;">Tốn nhân lực hô tên/số thứ tự, dễ bỏ sót lượt và gây áp lực vận hành lớn cho cửa hàng.</p>
+            <h3 style="color: #2563EB; font-size: 15px; margin-bottom: 2px;">Cửa hàng tăng khả năng mất khách</h3>
+            <p style="font-size: 13px; color: var(--ink-soft); line-height: 1.45;">Khách hàng chán nản, bỏ giữa chừng</p>
           </div>
           <div style="background: linear-gradient(135deg, rgb(233 250 240 / 0.95), rgb(255 255 255 / 0.8)); border: 1.5px solid var(--line-green); border-radius: 14px; padding: 12px 18px; text-align: center; font-weight: 700; font-size: 15px; color: var(--brand-deep); box-shadow: var(--shadow-sm);">
             “Khách không cần đứng chờ — họ cần biết khi nào quay lại.”
