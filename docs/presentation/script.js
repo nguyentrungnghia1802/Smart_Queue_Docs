@@ -39,6 +39,8 @@ document.addEventListener('DOMContentLoaded', () => {
   const qrZoomCloseBtn = document.getElementById('qr-zoom-close-btn');
   const qrZoomBranch = document.getElementById('qr-zoom-branch');
   const qrZoomHint = document.getElementById('qr-zoom-hint');
+  const qrZoomCopyBtn = document.getElementById('qr-zoom-copy-btn');
+  const qrZoomCopyStatus = document.getElementById('qr-zoom-copy-status');
 
   let currentLang = 'ja'; // default or detected
   let currentConfig = null;
@@ -518,6 +520,7 @@ document.addEventListener('DOMContentLoaded', () => {
   // =========================================================================
   function openQrModal() {
     if (!qrZoomModal) return;
+    if (qrZoomCopyStatus) qrZoomCopyStatus.textContent = '';
     qrZoomModal.classList.add('open');
   }
 
@@ -527,6 +530,20 @@ document.addEventListener('DOMContentLoaded', () => {
   }
 
   if (qrZoomCloseBtn) qrZoomCloseBtn.addEventListener('click', closeQrModal);
+  if (qrZoomCopyBtn && qrZoomCopyStatus) {
+    qrZoomCopyBtn.addEventListener('click', async () => {
+      try {
+        await navigator.clipboard.writeText(qrZoomCopyBtn.dataset.copyUrl);
+        qrZoomCopyStatus.textContent = currentLang === 'ja'
+          ? 'リンクをコピーしました。'
+          : 'Đã sao chép liên kết.';
+      } catch {
+        qrZoomCopyStatus.textContent = currentLang === 'ja'
+          ? 'リンクをコピーできませんでした。'
+          : 'Không thể sao chép liên kết.';
+      }
+    });
+  }
   if (qrZoomModal) {
     qrZoomModal.addEventListener('click', (e) => {
       if (e.target === qrZoomModal || e.target.classList.contains('qr-zoom-container')) {

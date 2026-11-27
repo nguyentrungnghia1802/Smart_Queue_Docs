@@ -58,11 +58,19 @@ if (configVi.slides.length !== 8) throw new Error(`VI config has ${configVi.slid
   });
 });
 
-// Check Slide 8 link in both configs
+// Check the LIFF URL is only exposed as the zoom modal's copy target.
+const demoUrl = 'https://liff.line.me/2010516188-KAcYkLTh/qr/70f7e730ae944f1635b18a51c5408b563969';
 [configJa, configVi].forEach((cfg) => {
   const slide8 = cfg.slides[7];
-  if (!slide8.bodyHtml.includes('https://liff.line.me/2010516188-KAcYkLTh/qr/70f7e730ae944f1635b18a51c5408b563969')) {
-    throw new Error('Slide 8 does not contain updated LIFF URL');
+  if (slide8.bodyHtml.includes(demoUrl)) {
+    throw new Error('Slide 8 still contains the LIFF URL');
+  }
+});
+['index.html', 'index.vi.html'].forEach((file) => {
+  const html = fs.readFileSync(path.resolve('docs/presentation', file), 'utf8');
+  const withoutCopyTarget = html.replace(`data-copy-url="${demoUrl}"`, '');
+  if (withoutCopyTarget === html || withoutCopyTarget.includes(demoUrl)) {
+    throw new Error(`Expected the LIFF URL only in the copy target of ${file}`);
   }
 });
 
