@@ -537,11 +537,11 @@ window.PRESENTATION_CONFIG_VI = {
               5 Bước trải nghiệm Live Flow
             </div>
             <ol style="margin: 0; padding-left: 18px; display: flex; flex-direction: column; gap: 4px; font-size: 13px; color: var(--ink-soft); line-height: 1.4;">
-              <li><strong>1. Scan QR:</strong> Dùng Camera điện thoại hoặc Quét mã LINE</li>
-              <li><strong>2. Open in LINE:</strong> Mở ứng dụng LIFF và đăng nhập</li>
-              <li><strong>3. Select Queue:</strong> Chọn Hàng đợi và sản phẩm/dịch vụ demo</li>
-              <li><strong>4. Submit Booking:</strong> Xác nhận đặt lịch và nhận Ticket điện tử</li>
-              <li><strong>5. Chờ thông báo tới lượt:</strong> Nhận tin nhắn gọi số qua LINE</li>
+              <li><strong>Scan QR:</strong> Dùng Camera điện thoại hoặc Quét mã LINE</li>
+              <li><strong>Open in LINE:</strong> Mở ứng dụng LIFF và đăng nhập</li>
+              <li><strong>Select Queue:</strong> Chọn Hàng đợi và sản phẩm/dịch vụ demo</li>
+              <li><strong>Submit Booking:</strong> Xác nhận đặt lịch và nhận Ticket điện tử</li>
+              <li><strong>Chờ thông báo tới lượt:</strong> Nhận tin nhắn gọi số qua LINE</li>
             </ol>
           </div>
 

@@ -537,11 +537,11 @@ window.PRESENTATION_CONFIG_JA = {
               5ステップ体験フロー
             </div>
             <ol style="margin: 0; padding-left: 18px; display: flex; flex-direction: column; gap: 4px; font-size: 13px; color: var(--ink-soft); line-height: 1.4;">
-              <li><strong>1. QRスキャン:</strong> スマホカメラまたはLINEのQRリーダーで読取</li>
-              <li><strong>2. LINEで開く:</strong> LIFFアプリを開き、LINEログイン</li>
-              <li><strong>3. 受付番号選択:</strong> 受付（窓口）および体験用メニューを選択</li>
-              <li><strong>4. 受付確定:</strong> 受付を確定し、デジタルチケットを発行</li>
-              <li><strong>5. 呼出通知待機:</strong> LINEで呼出メッセージを受信</li>
+              <li><strong>QRスキャン:</strong> スマホカメラまたはLINEのQRリーダーで読取</li>
+              <li><strong>LINEで開く:</strong> LIFFアプリを開き、LINEログイン</li>
+              <li><strong>受付番号選択:</strong> 受付（窓口）および体験用メニューを選択</li>
+              <li><strong>受付確定:</strong> 受付を確定し、デジタルチケットを発行</li>
+              <li><strong>呼出通知待機:</strong> LINEで呼出メッセージを受信</li>
             </ol>
           </div>
 
