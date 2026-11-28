@@ -1,159 +1,161 @@
-# LINE Smart Queue Assistant <ruby>発表原稿<rp>（</rp><rt>はっぴょうげんこう</rt><rp>）</rp></ruby>
+# Kịch bản thuyết trình LINE Smart Queue Assistant
 
-*<ruby>日本語版<rp>（</rp><rt>にほんごばん</rt><rp>）</rp></ruby> · <ruby>約<rp>（</rp><rt>やく</rt><rp>）</rp></ruby>15<ruby>分<rp>（</rp><rt>ふん</rt><rp>）</rp></ruby>*
+*Bản tiếng Nhật · Khoảng 15 phút*
 
-<ruby>発表<rp>（</rp><rt>はっぴょう</rt><rp>）</rp></ruby>では、お<ruby>客様<rp>（</rp><rt>きゃくさま</rt><rp>）</rp></ruby>に<ruby>発行<rp>（</rp><rt>はっこう</rt><rp>）</rp></ruby>される<ruby>番号<rp>（</rp><rt>ばんごう</rt><rp>）</rp></ruby>を **<ruby>受付番号<rp>（</rp><rt>うけつけばんごう</rt><rp>）</rp></ruby>**、お<ruby>客様<rp>（</rp><rt>きゃくさま</rt><rp>）</rp></ruby>が<ruby>選<rp>（</rp><rt>えら</rt><rp>）</rp></ruby>ぶ<ruby>窓口<rp>（</rp><rt>まどぐち</rt><rp>）</rp></ruby>を **<ruby>受付窓口<rp>（</rp><rt>うけつけまどぐち</rt><rp>）</rp></ruby>** と<ruby>呼<rp>（</rp><rt>よ</rt><rp>）</rp></ruby>びます。<ruby>製品名<rp>（</rp><rt>せいひんめい</rt><rp>）</rp></ruby>は **LINE Smart Queue Assistant** です。
+Cách đọc được ghi bên cạnh từ tiếng Nhật bằng romaji, ví dụ **日本語 (nihongo)**. **受付番号 (uketsuke bangou)** là mã tiếp nhận. **受付窓口 (uketsuke madoguchi)** là quầy tiếp nhận.
 
-［ ］と<ruby>斜体<rp>（</rp><rt>しゃたい</rt><rp>）</rp></ruby>で<ruby>示<rp>（</rp><rt>しめ</rt><rp>）</rp></ruby>した<ruby>行<rp>（</rp><rt>ぎょう</rt><rp>）</rp></ruby>は、<ruby>発表中<rp>（</rp><rt>はっぴょうちゅう</rt><rp>）</rp></ruby>の<ruby>操作<rp>（</rp><rt>そうさ</rt><rp>）</rp></ruby>メモです。
+Các dòng in nghiêng trong ngoặc vuông là chỉ dẫn thao tác.
 
-## スライド1 · システムの<ruby>紹介<rp>（</rp><rt>しょうかい</rt><rp>）</rp></ruby>
+## Slide 1 · Giới thiệu hệ thống
 
 *00:00–01:30*
 
-> <ruby>皆<rp>（</rp><rt>みな</rt><rp>）</rp></ruby>さん、こんにちは。ギアです。こうして<ruby>皆<rp>（</rp><rt>みな</rt><rp>）</rp></ruby>さんにお<ruby>会<rp>（</rp><rt>あ</rt><rp>）</rp></ruby>いできてうれしいです。
+> 皆さん (minasan)、こんにちは。ギアです。こうして皆さん (minasan)にお会い (oai)できてうれしいです。
 >
-> <ruby>本日<rp>（</rp><rt>ほんじつ</rt><rp>）</rp></ruby>は、**LINE Smart Queue Assistant** というシステムをご<ruby>紹介<rp>（</rp><rt>しょうかい</rt><rp>）</rp></ruby>します。
+> 本日 (honjitsu)は、**LINE Smart Queue Assistant** というシステムをご紹介 (goshoukai)します。
 >
-> このシステムを<ruby>使<rp>（</rp><rt>つか</rt><rp>）</rp></ruby>うと、お<ruby>客様<rp>（</rp><rt>きゃくさま</rt><rp>）</rp></ruby>はオンラインで<ruby>受付<rp>（</rp><rt>うけつけ</rt><rp>）</rp></ruby>を<ruby>済<rp>（</rp><rt>す</rt><rp>）</rp></ruby>ませ、<ruby>店<rp>（</rp><rt>みせ</rt><rp>）</rp></ruby>の<ruby>前<rp>（</rp><rt>まえ</rt><rp>）</rp></ruby>で<ruby>待<rp>（</rp><rt>ま</rt><rp>）</rp></ruby>つ<ruby>時間<rp>（</rp><rt>じかん</rt><rp>）</rp></ruby>を<ruby>減<rp>（</rp><rt>へ</rt><rp>）</rp></ruby>らせます。お<ruby>店<rp>（</rp><rt>みせ</rt><rp>）</rp></ruby>にとっても、<ruby>待<rp>（</rp><rt>ま</rt><rp>）</rp></ruby>ち<ruby>時間<rp>（</rp><rt>じかん</rt><rp>）</rp></ruby>が<ruby>長<rp>（</rp><rt>なが</rt><rp>）</rp></ruby>くて<ruby>帰<rp>（</rp><rt>かえ</rt><rp>）</rp></ruby>ってしまうお<ruby>客様<rp>（</rp><rt>きゃくさま</rt><rp>）</rp></ruby>を<ruby>減<rp>（</rp><rt>へ</rt><rp>）</rp></ruby>らすことにつながります。この<ruby>製品<rp>（</rp><rt>せいひん</rt><rp>）</rp></ruby>のキャッチコピーは、<strong>「<ruby>待<rp>（</rp><rt>ま</rt><rp>）</rp></ruby>ち<ruby>時間<rp>（</rp><rt>じかん</rt><rp>）</rp></ruby>を、あなたの<ruby>時間<rp>（</rp><rt>じかん</rt><rp>）</rp></ruby>へ。」</strong>です。
+> このシステムを使う (tsukau)と、お客様 (okyakusama)はオンラインで受付 (uketsuke)を済ませ (sumase)、店 (mise)の前 (mae)で待つ (matsu)時間 (jikan)を減 (he)らせます。お店 (omise)にとっても、待ち時間 (machijikan)が長 (naga)くて帰 (kae)ってしまうお客様 (okyakusama)を減らす (herasu)ことにつながります。この製品 (seihin)のキャッチコピーは、<strong>「待ち時間 (machijikan)を、あなたの時間 (jikan)へ。」</strong>です。
 >
-> <ruby>手軽<rp>（</rp><rt>てがる</rt><rp>）</rp></ruby>に<ruby>使<rp>（</rp><rt>つか</rt><rp>）</rp></ruby>っていただけるよう、LIFFを<ruby>使<rp>（</rp><rt>つか</rt><rp>）</rp></ruby>ってLINEの<ruby>中<rp>（</rp><rt>なか</rt><rp>）</rp></ruby>でアプリを<ruby>開<rp>（</rp><rt>ひら</rt><rp>）</rp></ruby>けるようにしました。お<ruby>客様<rp>（</rp><rt>きゃくさま</rt><rp>）</rp></ruby>はQRコードを<ruby>読<rp>（</rp><rt>よ</rt><rp>）</rp></ruby>み<ruby>取<rp>（</rp><rt>と</rt><rp>）</rp></ruby>ると、LINEでそのまま<ruby>受付<rp>（</rp><rt>うけつけ</rt><rp>）</rp></ruby>を<ruby>始<rp>（</rp><rt>はじ</rt><rp>）</rp></ruby>められます。
+> 手軽 (tegaru)に使 (tsuka)っていただけるよう、LIFFを使 (tsuka)ってLINEの中 (naka)でアプリを開ける (hirakeru)ようにしました。お客様 (okyakusama)はQRコードを読み取る (yomitoru)と、LINEでそのまま受付 (uketsuke)を始め (hajime)られます。
 >
-> Webサイトのリンクはチャットにお<ruby>送<rp>（</rp><rt>おく</rt><rp>）</rp></ruby>りしました。よろしければ、ご<ruby>覧<rp>（</rp><rt>らん</rt><rp>）</rp></ruby>ください。
+> Webサイトのリンクはチャットにお送り (ookuri)しました。よろしければ、ご覧 (goran)ください。
 >
-> <ruby>次<rp>（</rp><rt>つぎ</rt><rp>）</rp></ruby>に、このシステムを<ruby>開発<rp>（</rp><rt>かいはつ</rt><rp>）</rp></ruby>しようと<ruby>思<rp>（</rp><rt>おも</rt><rp>）</rp></ruby>った<ruby>理由<rp>（</rp><rt>りゆう</rt><rp>）</rp></ruby>をお<ruby>話<rp>（</rp><rt>はな</rt><rp>）</rp></ruby>しします。
+> 次に (tsugini)、このシステムを開発 (kaihatsu)しようと思 (omo)った理由 (riyuu)をお話し (ohanashi)します。
 
-## スライド2 · お<ruby>店<rp>（</rp><rt>みせ</rt><rp>）</rp></ruby>の<ruby>前<rp>（</rp><rt>まえ</rt><rp>）</rp></ruby>で<ruby>待<rp>（</rp><rt>ま</rt><rp>）</rp></ruby>つときの<ruby>課題<rp>（</rp><rt>かだい</rt><rp>）</rp></ruby>
+## Slide 2 · Vấn đề khi chờ tại cửa hàng
 
-*<ruby>約1分30秒<rp>（</rp><rt>やくいっぷんさんじゅうびょう</rt><rp>）</rp></ruby>*
+*Khoảng 1 phút 30 giây*
 
-*［うどん<ruby>慎<rp>（</rp><rt>しん</rt><rp>）</rp></ruby>の<ruby>写真<rp>（</rp><rt>しゃしん</rt><rp>）</rp></ruby>を<ruby>指<rp>（</rp><rt>さ</rt><rp>）</rp></ruby>す。］*
+*[Chỉ vào ảnh quán udon Shin.]*
 
-> <ruby>日本<rp>（</rp><rt>にほん</rt><rp>）</rp></ruby>では、お<ruby>店<rp>（</rp><rt>みせ</rt><rp>）</rp></ruby>や<ruby>飲食店<rp>（</rp><rt>いんしょくてん</rt><rp>）</rp></ruby>、サービスの<ruby>窓口<rp>（</rp><rt>まどぐち</rt><rp>）</rp></ruby>の<ruby>前<rp>（</rp><rt>まえ</rt><rp>）</rp></ruby>で、<ruby>長<rp>（</rp><rt>なが</rt><rp>）</rp></ruby>い<ruby>行列<rp>（</rp><rt>ぎょうれつ</rt><rp>）</rp></ruby>をよく<ruby>見<rp>（</rp><rt>み</rt><rp>）</rp></ruby>かけます。この<ruby>写真<rp>（</rp><rt>しゃしん</rt><rp>）</rp></ruby>は、<ruby>東京<rp>（</rp><rt>とうきょう</rt><rp>）</rp></ruby>で<ruby>有名<rp>（</rp><rt>ゆうめい</rt><rp>）</rp></ruby>な「うどん<ruby>慎<rp>（</rp><rt>しん</rt><rp>）</rp></ruby>」というお<ruby>店<rp>（</rp><rt>みせ</rt><rp>）</rp></ruby>です。<ruby>雨<rp>（</rp><rt>あめ</rt><rp>）</rp></ruby>の<ruby>日<rp>（</rp><rt>ひ</rt><rp>）</rp></ruby>でも、お<ruby>客様<rp>（</rp><rt>きゃくさま</rt><rp>）</rp></ruby>はお<ruby>店<rp>（</rp><rt>みせ</rt><rp>）</rp></ruby>の<ruby>前<rp>（</rp><rt>まえ</rt><rp>）</rp></ruby>に<ruby>並<rp>（</rp><rt>なら</rt><rp>）</rp></ruby>びます。<ruby>雨<rp>（</rp><rt>あめ</rt><rp>）</rp></ruby>の<ruby>中<rp>（</rp><rt>なか</rt><rp>）</rp></ruby>で<ruby>待<rp>（</rp><rt>ま</rt><rp>）</rp></ruby>つのは、とても<ruby>大変<rp>（</rp><rt>たいへん</rt><rp>）</rp></ruby>ですよね。
+> 日本 (nihon)では、お店 (omise)や飲食店 (inshokuten)、サービスの窓口 (madoguchi)の前 (mae)で、長い (nagai)行列 (gyouretsu)をよく見かけ (mikake)ます。この写真 (shashin)は、東京 (toukyou)で有名 (yuumei)な「うどん慎 (shin)」というお店 (omise)です。雨 (ame)の日 (hi)でも、お客様 (okyakusama)はお店 (omise)の前 (mae)に並び (narabi)ます。雨 (ame)の中 (naka)で待つ (matsu)のは、とても大変 (taihen)ですよね。
 >
-> ぐるなびが<ruby>全国<rp>（</rp><rt>ぜんこく</rt><rp>）</rp></ruby>の<ruby>1,291人<rp>（</rp><rt>せんにひゃくきゅうじゅういちにん</rt><rp>）</rp></ruby>を<ruby>対象<rp>（</rp><rt>たいしょう</rt><rp>）</rp></ruby>に<ruby>行<rp>（</rp><rt>おこな</rt><rp>）</rp></ruby>った<ruby>調査<rp>（</rp><rt>ちょうさ</rt><rp>）</rp></ruby>では、<ruby>通常<rp>（</rp><rt>つうじょう</rt><rp>）</rp></ruby>の<ruby>天気<rp>（</rp><rt>てんき</rt><rp>）</rp></ruby>でも **<ruby>82.1％<rp>（</rp><rt>はちじゅうにてんいちパーセント</rt><rp>）</rp></ruby>** の<ruby>人<rp>（</rp><rt>ひと</rt><rp>）</rp></ruby>が「<ruby>30分<rp>（</rp><rt>さんじゅっぷん</rt><rp>）</rp></ruby>を<ruby>超<rp>（</rp><rt>こ</rt><rp>）</rp></ruby>えると<ruby>待<rp>（</rp><rt>ま</rt><rp>）</rp></ruby>てない」と<ruby>答<rp>（</rp><rt>こた</rt><rp>）</rp></ruby>え、<ruby>気温<rp>（</rp><rt>きおん</rt><rp>）</rp></ruby>が<ruby>30度以上<rp>（</rp><rt>さんじゅうどいじょう</rt><rp>）</rp></ruby>のときは **<ruby>50％<rp>（</rp><rt>ごじゅっパーセント</rt><rp>）</rp></ruby>** の<ruby>人<rp>（</rp><rt>ひと</rt><rp>）</rp></ruby>が「<ruby>行列<rp>（</rp><rt>ぎょうれつ</rt><rp>）</rp></ruby>のできる<ruby>飲食店<rp>（</rp><rt>いんしょくてん</rt><rp>）</rp></ruby>には<ruby>行<rp>（</rp><rt>い</rt><rp>）</rp></ruby>かない」と<ruby>答<rp>（</rp><rt>こた</rt><rp>）</rp></ruby>えました。
+> ぐるなびが全国 (zenkoku)の1,291人 (sen nihyaku kyuujuu ichi nin)を対象 (taishou)に行 (okona)った調査 (chousa)では、通常 (tsuujou)の天気 (tenki)でも **82.1％ (hachijuu ni ten ichi paasento)** の人 (hito)が「30分 (sanjuppun)を超える (koeru)と待 (ma)てない」と答え (kotae)、気温 (kion)が30度以上 (sanjuu do ijou)のときは **50％ (gojuppaasento)** の人 (hito)が「行列 (gyouretsu)のできる飲食店 (inshokuten)には行 (i)かない」と答え (kotae)ました。
 >
-> お<ruby>客様<rp>（</rp><rt>きゃくさま</rt><rp>）</rp></ruby>にとって<ruby>困<rp>（</rp><rt>こま</rt><rp>）</rp></ruby>るのは、あとどのくらいで<ruby>順番<rp>（</rp><rt>じゅんばん</rt><rp>）</rp></ruby>が<ruby>来<rp>（</rp><rt>く</rt><rp>）</rp></ruby>るか<ruby>分<rp>（</rp><rt>わ</rt><rp>）</rp></ruby>からないことです。<ruby>待<rp>（</rp><rt>ま</rt><rp>）</rp></ruby>つ<ruby>時間<rp>（</rp><rt>じかん</rt><rp>）</rp></ruby>が<ruby>長<rp>（</rp><rt>なが</rt><rp>）</rp></ruby>くなると、<ruby>途中<rp>（</rp><rt>とちゅう</rt><rp>）</rp></ruby>で<ruby>帰<rp>（</rp><rt>かえ</rt><rp>）</rp></ruby>ってしまう<ruby>方<rp>（</rp><rt>かた</rt><rp>）</rp></ruby>もいます。お<ruby>店<rp>（</rp><rt>みせ</rt><rp>）</rp></ruby>にとっては、せっかく<ruby>来<rp>（</rp><rt>き</rt><rp>）</rp></ruby>てくださったお<ruby>客様<rp>（</rp><rt>きゃくさま</rt><rp>）</rp></ruby>にサービスを<ruby>提供<rp>（</rp><rt>ていきょう</rt><rp>）</rp></ruby>する<ruby>機会<rp>（</rp><rt>きかい</rt><rp>）</rp></ruby>を<ruby>失<rp>（</rp><rt>うしな</rt><rp>）</rp></ruby>うことになります。
+> お客様 (okyakusama)にとって困る (komaru)のは、あとどのくらいで順番 (junban)が来る (kuru)か分 (wa)からないことです。待つ (matsu)時間 (jikan)が長 (naga)くなると、途中 (tochuu)で帰 (kae)ってしまう方 (kata)もいます。お店 (omise)にとっては、せっかく来 (ki)てくださったお客様 (okyakusama)にサービスを提供 (teikyou)する機会 (kikai)を失う (ushinau)ことになります。
 >
-> これが、**LINE Smart Queue Assistant** を<ruby>開発<rp>（</rp><rt>かいはつ</rt><rp>）</rp></ruby>した<ruby>理由<rp>（</rp><rt>りゆう</rt><rp>）</rp></ruby>です。お<ruby>客様<rp>（</rp><rt>きゃくさま</rt><rp>）</rp></ruby>が<ruby>受付<rp>（</rp><rt>うけつけ</rt><rp>）</rp></ruby>を<ruby>済<rp>（</rp><rt>す</rt><rp>）</rp></ruby>ませたあと、<ruby>待<rp>（</rp><rt>ま</rt><rp>）</rp></ruby>ち<ruby>時間<rp>（</rp><rt>じかん</rt><rp>）</rp></ruby>を<ruby>自由<rp>（</rp><rt>じゆう</rt><rp>）</rp></ruby>に<ruby>使<rp>（</rp><rt>つか</rt><rp>）</rp></ruby>い、いつ<ruby>戻<rp>（</rp><rt>もど</rt><rp>）</rp></ruby>ればいいかをスマートフォンで<ruby>確認<rp>（</rp><rt>かくにん</rt><rp>）</rp></ruby>できるようにしたいと<ruby>考<rp>（</rp><rt>かんが</rt><rp>）</rp></ruby>えました。**「<ruby>待<rp>（</rp><rt>ま</rt><rp>）</rp></ruby>つ<ruby>場所<rp>（</rp><rt>ばしょ</rt><rp>）</rp></ruby>にとらわれず、いつ<ruby>戻<rp>（</rp><rt>もど</rt><rp>）</rp></ruby>ればいいかが<ruby>分<rp>（</rp><rt>わ</rt><rp>）</rp></ruby>かる」**。それが、このシステムの<ruby>目標<rp>（</rp><rt>もくひょう</rt><rp>）</rp></ruby>です。
+> これが、**LINE Smart Queue Assistant** を開発 (kaihatsu)した理由 (riyuu)です。お客様 (okyakusama)が受付 (uketsuke)を済ませ (sumase)たあと、待ち時間 (machijikan)を自由 (jiyuu)に使い (tsukai)、いつ戻 (modo)ればいいかをスマートフォンで確認 (kakunin)できるようにしたいと考え (kangae)ました。**「待つ (matsu)場所 (basho)にとらわれず、いつ戻 (modo)ればいいかが分かる (wakaru)」**。それが、このシステムの目標 (mokuhyou)です。
 
-## スライド3 · 4つの<ruby>画面<rp>（</rp><rt>がめん</rt><rp>）</rp></ruby>で<ruby>見<rp>（</rp><rt>み</rt><rp>）</rp></ruby>るお<ruby>客様<rp>（</rp><rt>きゃくさま</rt><rp>）</rp></ruby>の<ruby>流<rp>（</rp><rt>なが</rt><rp>）</rp></ruby>れ
+## Slide 3 · Hành trình của khách qua bốn màn hình
 
-*<ruby>約<rp>（</rp><rt>やく</rt><rp>）</rp></ruby>2〜3<ruby>分<rp>（</rp><rt>ふん</rt><rp>）</rp></ruby>*
+*Khoảng 2–3 phút*
 
-*［4<ruby>枚<rp>（</rp><rt>まい</rt><rp>）</rp></ruby>の<ruby>画像<rp>（</rp><rt>がぞう</rt><rp>）</rp></ruby>を<ruby>開<rp>（</rp><rt>ひら</rt><rp>）</rp></ruby>き、<ruby>話<rp>（</rp><rt>はな</rt><rp>）</rp></ruby>している<ruby>画面<rp>（</rp><rt>がめん</rt><rp>）</rp></ruby>を<ruby>指<rp>（</rp><rt>さ</rt><rp>）</rp></ruby>す。］*
+*[Mở bộ bốn ảnh và chỉ vào từng màn hình khi nói.]*
 
-> <ruby>流<rp>（</rp><rt>なが</rt><rp>）</rp></ruby>れが<ruby>分<rp>（</rp><rt>わ</rt><rp>）</rp></ruby>かりやすいように、うどん<ruby>屋<rp>（</rp><rt>や</rt><rp>）</rp></ruby>に<ruby>来<rp>（</rp><rt>き</rt><rp>）</rp></ruby>て、<ruby>受付<rp>（</rp><rt>うけつけ</rt><rp>）</rp></ruby>をする<ruby>場面<rp>（</rp><rt>ばめん</rt><rp>）</rp></ruby>を<ruby>例<rp>（</rp><rt>れい</rt><rp>）</rp></ruby>にご<ruby>紹介<rp>（</rp><rt>しょうかい</rt><rp>）</rp></ruby>します。
+> 流れ (nagare)が分 (wa)かりやすいように、うどん屋 (ya)に来 (ki)て、受付 (uketsuke)をする場面 (bamen)を例 (rei)にご紹介 (goshoukai)します。
 
-### <ruby>画面<rp>（</rp><rt>がめん</rt><rp>）</rp></ruby>1 · QRコードを<ruby>読<rp>（</rp><rt>よ</rt><rp>）</rp></ruby>み<ruby>取<rp>（</rp><rt>と</rt><rp>）</rp></ruby>って<ruby>商品<rp>（</rp><rt>しょうひん</rt><rp>）</rp></ruby>を<ruby>選<rp>（</rp><rt>えら</rt><rp>）</rp></ruby>ぶ
+### Ảnh 1 · Quét QR và chọn món
 
-> まず、お<ruby>客様<rp>（</rp><rt>きゃくさま</rt><rp>）</rp></ruby>はQRコードを<ruby>読<rp>（</rp><rt>よ</rt><rp>）</rp></ruby>み<ruby>取<rp>（</rp><rt>と</rt><rp>）</rp></ruby>って、LINEで<ruby>受付画面<rp>（</rp><rt>うけつけがめん</rt><rp>）</rp></ruby>を<ruby>開<rp>（</rp><rt>ひら</rt><rp>）</rp></ruby>きます。そのあと、<ruby>利用<rp>（</rp><rt>りよう</rt><rp>）</rp></ruby>する<ruby>窓口<rp>（</rp><rt>まどぐち</rt><rp>）</rp></ruby>と、<ruby>注文<rp>（</rp><rt>ちゅうもん</rt><rp>）</rp></ruby>したい<ruby>商品<rp>（</rp><rt>しょうひん</rt><rp>）</rp></ruby>を<ruby>選<rp>（</rp><rt>えら</rt><rp>）</rp></ruby>びます。
+> まず、お客様 (okyakusama)はQRコードを読み取って (yomitotte)、LINEで受付画面 (uketsuke gamen)を開き (hiraki)ます。そのあと、利用 (riyou)する窓口 (madoguchi)と、注文 (chuumon)したい商品 (shouhin)を選び (erabi)ます。
 
-### <ruby>画面<rp>（</rp><rt>がめん</rt><rp>）</rp></ruby>2 · <ruby>受付<rp>（</rp><rt>うけつけ</rt><rp>）</rp></ruby>を<ruby>確定<rp>（</rp><rt>かくてい</rt><rp>）</rp></ruby>する
+### Ảnh 2 · Xác nhận đặt lượt
 
-> <ruby>受付<rp>（</rp><rt>うけつけ</rt><rp>）</rp></ruby>を<ruby>確定<rp>（</rp><rt>かくてい</rt><rp>）</rp></ruby>すると、お<ruby>客様<rp>（</rp><rt>きゃくさま</rt><rp>）</rp></ruby>に **<ruby>受付番号<rp>（</rp><rt>うけつけばんごう</rt><rp>）</rp></ruby>** が<ruby>発行<rp>（</rp><rt>はっこう</rt><rp>）</rp></ruby>されます。デジタルチケットでは、<ruby>自分<rp>（</rp><rt>じぶん</rt><rp>）</rp></ruby>の<ruby>前<rp>（</rp><rt>まえ</rt><rp>）</rp></ruby>にあと<ruby>何人<rp>（</rp><rt>なんにん</rt><rp>）</rp></ruby>いるか、どれくらい<ruby>待<rp>（</rp><rt>ま</rt><rp>）</rp></ruby>つかの<ruby>目安<rp>（</rp><rt>めやす</rt><rp>）</rp></ruby>が<ruby>分<rp>（</rp><rt>わ</rt><rp>）</rp></ruby>かります。
+> 受付 (uketsuke)を確定 (kakutei)すると、お客様 (okyakusama)に **受付番号 (uketsuke bangou)** が発行 (hakkou)されます。デジタルチケットでは、自分 (jibun)の前 (mae)にあと何人 (nannin)いるか、どれくらい待つ (matsu)かの目安 (meyasu)が分 (wa)かります。
 
-### <ruby>画面<rp>（</rp><rt>がめん</rt><rp>）</rp></ruby>3 · LINEでお<ruby>知<rp>（</rp><rt>し</rt><rp>）</rp></ruby>らせを<ruby>受<rp>（</rp><rt>う</rt><rp>）</rp></ruby>け<ruby>取<rp>（</rp><rt>と</rt><rp>）</rp></ruby>る
+### Ảnh 3 · Nhận thông báo qua LINE
 
-> <ruby>順番<rp>（</rp><rt>じゅんばん</rt><rp>）</rp></ruby>が<ruby>来<rp>（</rp><rt>く</rt><rp>）</rp></ruby>ると、お<ruby>客様<rp>（</rp><rt>きゃくさま</rt><rp>）</rp></ruby>のLINEに、お<ruby>店<rp>（</rp><rt>みせ</rt><rp>）</rp></ruby>に<ruby>戻<rp>（</rp><rt>もど</rt><rp>）</rp></ruby>るタイミングを<ruby>伝<rp>（</rp><rt>つた</rt><rp>）</rp></ruby>えるメッセージが<ruby>届<rp>（</rp><rt>とど</rt><rp>）</rp></ruby>きます。メッセージから、そのままチケットを<ruby>開<rp>（</rp><rt>ひら</rt><rp>）</rp></ruby>けます。
+> 順番 (junban)が来る (kuru)と、お客様 (okyakusama)のLINEに、お店 (omise)に戻る (modoru)タイミングを伝える (tsutaeru)メッセージが届 (todo)きます。メッセージから、そのままチケットを開 (hira)けます。
 
-### <ruby>画面<rp>（</rp><rt>がめん</rt><rp>）</rp></ruby>4 · <ruby>注文<rp>（</rp><rt>ちゅうもん</rt><rp>）</rp></ruby>の<ruby>完了<rp>（</rp><rt>かんりょう</rt><rp>）</rp></ruby>を<ruby>確認<rp>（</rp><rt>かくにん</rt><rp>）</rp></ruby>する
+### Ảnh 4 · Hoàn thành đơn
 
-> スタッフの<ruby>対応<rp>（</rp><rt>たいおう</rt><rp>）</rp></ruby>が<ruby>終<rp>（</rp><rt>お</rt><rp>）</rp></ruby>わると、チケットの<ruby>表示<rp>（</rp><rt>ひょうじ</rt><rp>）</rp></ruby>が **「<ruby>完了<rp>（</rp><rt>かんりょう</rt><rp>）</rp></ruby>」** に<ruby>変<rp>（</rp><rt>か</rt><rp>）</rp></ruby>わります。お<ruby>客様<rp>（</rp><rt>きゃくさま</rt><rp>）</rp></ruby>は、その<ruby>画面<rp>（</rp><rt>がめん</rt><rp>）</rp></ruby>で<ruby>注文<rp>（</rp><rt>ちゅうもん</rt><rp>）</rp></ruby>を<ruby>確認<rp>（</rp><rt>かくにん</rt><rp>）</rp></ruby>できます。
+> スタッフの対応 (taiou)が終わる (owaru)と、チケットの表示 (hyouji)が **「完了 (kanryou)」** に変わり (kawari)ます。お客様 (okyakusama)は、その画面 (gamen)で注文 (chuumon)を確認 (kakunin)できます。
 >
-> QRコードを<ruby>読<rp>（</rp><rt>よ</rt><rp>）</rp></ruby>み<ruby>取<rp>（</rp><rt>と</rt><rp>）</rp></ruby>ってから<ruby>対応<rp>（</rp><rt>たいおう</rt><rp>）</rp></ruby>が<ruby>終<rp>（</rp><rt>お</rt><rp>）</rp></ruby>わるまで、お<ruby>客様<rp>（</rp><rt>きゃくさま</rt><rp>）</rp></ruby>はLINEで<ruby>自分<rp>（</rp><rt>じぶん</rt><rp>）</rp></ruby>の<ruby>受付状況<rp>（</rp><rt>うけつけじょうきょう</rt><rp>）</rp></ruby>を<ruby>確認<rp>（</rp><rt>かくにん</rt><rp>）</rp></ruby>できます。お<ruby>店<rp>（</rp><rt>みせ</rt><rp>）</rp></ruby>でも、<ruby>受付<rp>（</rp><rt>うけつけ</rt><rp>）</rp></ruby>を<ruby>管理<rp>（</rp><rt>かんり</rt><rp>）</rp></ruby>し、お<ruby>客様<rp>（</rp><rt>きゃくさま</rt><rp>）</rp></ruby>に<ruby>対応<rp>（</rp><rt>たいおう</rt><rp>）</rp></ruby>しやすくなります。
+> QRコードを読み取って (yomitotte)から対応 (taiou)が終わる (owaru)まで、お客様 (okyakusama)はLINEで自分 (jibun)の受付状況 (uketsuke joukyou)を確認 (kakunin)できます。お店 (omise)でも、受付 (uketsuke)を管理 (kanri)し、お客様 (okyakusama)に対応 (taiou)しやすくなります。
 
-## スライド4 · <ruby>主<rp>（</rp><rt>おも</rt><rp>）</rp></ruby>な<ruby>機能<rp>（</rp><rt>きのう</rt><rp>）</rp></ruby>と<ruby>運用画面<rp>（</rp><rt>うんようがめん</rt><rp>）</rp></ruby>
+## Slide 4 · Các chức năng chính và giao diện vận hành
 
-*<ruby>約1分<rp>（</rp><rt>やくいっぷん</rt><rp>）</rp></ruby>*
+*Khoảng 1 phút*
 
-*［<ruby>左側<rp>（</rp><rt>ひだりがわ</rt><rp>）</rp></ruby>の<ruby>機能<rp>（</rp><rt>きのう</rt><rp>）</rp></ruby>を<ruby>指<rp>（</rp><rt>さ</rt><rp>）</rp></ruby>す。］*
+*[Chỉ vào các ô bên trái.]*
 
-> ここまで、LINEでの<ruby>受付<rp>（</rp><rt>うけつけ</rt><rp>）</rp></ruby>をお<ruby>客様<rp>（</rp><rt>きゃくさま</rt><rp>）</rp></ruby>の<ruby>視点<rp>（</rp><rt>してん</rt><rp>）</rp></ruby>からご<ruby>覧<rp>（</rp><rt>らん</rt><rp>）</rp></ruby>いただきました。<ruby>次<rp>（</rp><rt>つぎ</rt><rp>）</rp></ruby>に、お<ruby>店<rp>（</rp><rt>みせ</rt><rp>）</rp></ruby>がこの<ruby>流<rp>（</rp><rt>なが</rt><rp>）</rp></ruby>れを<ruby>運用<rp>（</rp><rt>うんよう</rt><rp>）</rp></ruby>するための<ruby>機能<rp>（</rp><rt>きのう</rt><rp>）</rp></ruby>をご<ruby>紹介<rp>（</rp><rt>しょうかい</rt><rp>）</rp></ruby>します。
+> ここまで、LINEでの受付 (uketsuke)をお客様 (okyakusama)の視点 (shiten)からご覧 (goran)いただきました。次に (tsugini)、お店 (omise)がこの流れ (nagare)を運用 (un’you)するための機能 (kinou)をご紹介 (goshoukai)します。
 >
-> お<ruby>客様<rp>（</rp><rt>きゃくさま</rt><rp>）</rp></ruby>が<ruby>受付<rp>（</rp><rt>うけつけ</rt><rp>）</rp></ruby>を<ruby>確定<rp>（</rp><rt>かくてい</rt><rp>）</rp></ruby>すると、システムは **<ruby>受付番号<rp>（</rp><rt>うけつけばんごう</rt><rp>）</rp></ruby>** と<ruby>注文<rp>（</rp><rt>ちゅうもん</rt><rp>）</rp></ruby>をつなぎ、<ruby>注文<rp>（</rp><rt>ちゅうもん</rt><rp>）</rp></ruby>された<ruby>分<rp>（</rp><rt>ぶん</rt><rp>）</rp></ruby>の<ruby>在庫<rp>（</rp><rt>ざいこ</rt><rp>）</rp></ruby>を<ruby>確保<rp>（</rp><rt>かくほ</rt><rp>）</rp></ruby>します。スタッフは<ruby>窓口<rp>（</rp><rt>まどぐち</rt><rp>）</rp></ruby>で<ruby>対応<rp>（</rp><rt>たいおう</rt><rp>）</rp></ruby>し、お<ruby>客様<rp>（</rp><rt>きゃくさま</rt><rp>）</rp></ruby>はスマートフォンで<ruby>状況<rp>（</rp><rt>じょうきょう</rt><rp>）</rp></ruby>を<ruby>見<rp>（</rp><rt>み</rt><rp>）</rp></ruby>たり、<ruby>順番<rp>（</rp><rt>じゅんばん</rt><rp>）</rp></ruby>が<ruby>来<rp>（</rp><rt>き</rt><rp>）</rp></ruby>たときにLINEでお<ruby>知<rp>（</rp><rt>し</rt><rp>）</rp></ruby>らせを<ruby>受<rp>（</rp><rt>う</rt><rp>）</rp></ruby>け<ruby>取<rp>（</rp><rt>と</rt><rp>）</rp></ruby>ったりできます。デモ<ruby>決済<rp>（</rp><rt>けっさい</rt><rp>）</rp></ruby>にも<ruby>対応<rp>（</rp><rt>たいおう</rt><rp>）</rp></ruby>しており、<ruby>画面<rp>（</rp><rt>がめん</rt><rp>）</rp></ruby>は<ruby>日本語<rp>（</rp><rt>にほんご</rt><rp>）</rp></ruby>、ベトナム<ruby>語<rp>（</rp><rt>ご</rt><rp>）</rp></ruby>、<ruby>英語<rp>（</rp><rt>えいご</rt><rp>）</rp></ruby>で<ruby>使<rp>（</rp><rt>つか</rt><rp>）</rp></ruby>えます。
+> お客様 (okyakusama)が受付 (uketsuke)を確定 (kakutei)すると、システムは **受付番号 (uketsuke bangou)** と注文 (chuumon)をつなぎ、注文 (chuumon)された分 (bun)の在庫 (zaiko)を確保 (kakuho)します。スタッフは窓口 (madoguchi)で対応 (taiou)し、お客様 (okyakusama)はスマートフォンで状況 (joukyou)を見 (mi)たり、順番 (junban)が来 (ki)たときにLINEでお知らせ (oshirase)を受け (uke)取 (to)ったりできます。デモ決済 (kessai)にも対応 (taiou)しており、画面 (gamen)は日本語 (nihongo)、ベトナム語 (go)、英語 (eigo)で使 (tsuka)えます。
 
-*［<ruby>右側<rp>（</rp><rt>みぎがわ</rt><rp>）</rp></ruby>の<ruby>画像<rp>（</rp><rt>がぞう</rt><rp>）</rp></ruby>をクリックし、<ruby>各画面<rp>（</rp><rt>かくがめん</rt><rp>）</rp></ruby>を<ruby>順<rp>（</rp><rt>じゅん</rt><rp>）</rp></ruby>に<ruby>見<rp>（</rp><rt>み</rt><rp>）</rp></ruby>せる。］*
+*[Bấm vào ảnh bên phải và lướt qua các trang.]*
 
-> こちらは<ruby>実際<rp>（</rp><rt>じっさい</rt><rp>）</rp></ruby>の<ruby>画面<rp>（</rp><rt>がめん</rt><rp>）</rp></ruby>です。オーナーは<ruby>店舗<rp>（</rp><rt>てんぽ</rt><rp>）</rp></ruby>ごとの<ruby>実績<rp>（</rp><rt>じっせき</rt><rp>）</rp></ruby>を<ruby>確認<rp>（</rp><rt>かくにん</rt><rp>）</rp></ruby>し、メニューを<ruby>管理<rp>（</rp><rt>かんり</rt><rp>）</rp></ruby>できます。<ruby>店舗<rp>（</rp><rt>てんぽ</rt><rp>）</rp></ruby>の<ruby>責任者<rp>（</rp><rt>せきにんしゃ</rt><rp>）</rp></ruby>は、お<ruby>店<rp>（</rp><rt>みせ</rt><rp>）</rp></ruby>の<ruby>状況<rp>（</rp><rt>じょうきょう</rt><rp>）</rp></ruby>を<ruby>確認<rp>（</rp><rt>かくにん</rt><rp>）</rp></ruby>し、お<ruby>客様<rp>（</rp><rt>きゃくさま</rt><rp>）</rp></ruby>が<ruby>受付<rp>（</rp><rt>うけつけ</rt><rp>）</rp></ruby>を<ruby>始<rp>（</rp><rt>はじ</rt><rp>）</rp></ruby>めるためのQRコードを<ruby>管理<rp>（</rp><rt>かんり</rt><rp>）</rp></ruby>します。スタッフは、<ruby>受付番号<rp>（</rp><rt>うけつけばんごう</rt><rp>）</rp></ruby>を<ruby>選<rp>（</rp><rt>えら</rt><rp>）</rp></ruby>ぶと、<ruby>注文内容<rp>（</rp><rt>ちゅうもんないよう</rt><rp>）</rp></ruby>と<ruby>現在<rp>（</rp><rt>げんざい</rt><rp>）</rp></ruby>の<ruby>状況<rp>（</rp><rt>じょうきょう</rt><rp>）</rp></ruby>をすぐに<ruby>確認<rp>（</rp><rt>かくにん</rt><rp>）</rp></ruby>できます。
+> こちらは実際 (jissai)の画面 (gamen)です。オーナーは店舗 (tenpo)ごとの実績 (jisseki)を確認 (kakunin)し、メニューを管理 (kanri)できます。店舗 (tenpo)の責任者 (sekininsha)は、お店 (omise)の状況 (joukyou)を確認 (kakunin)し、お客様 (okyakusama)が受付 (uketsuke)を始める (hajimeru)ためのQRコードを管理 (kanri)します。スタッフは、受付番号 (uketsuke bangou)を選ぶ (erabu)と、注文内容 (chuumonnaiyou)と現在 (genzai)の状況 (joukyou)をすぐに確認 (kakunin)できます。
 
-## スライド5 · システムの<ruby>構成<rp>（</rp><rt>こうせい</rt><rp>）</rp></ruby>
+## Slide 5 · Kiến trúc hệ thống
 
-*<ruby>約1分<rp>（</rp><rt>やくいっぷん</rt><rp>）</rp></ruby>*
+*Khoảng 1 phút*
 
-*［<ruby>図<rp>（</rp><rt>ず</rt><rp>）</rp></ruby>を<ruby>上<rp>（</rp><rt>うえ</rt><rp>）</rp></ruby>からたどり、<ruby>画面<rp>（</rp><rt>がめん</rt><rp>）</rp></ruby>、バックエンド、LINE<ruby>通知<rp>（</rp><rt>つうち</rt><rp>）</rp></ruby>の<ruby>順<rp>（</rp><rt>じゅん</rt><rp>）</rp></ruby>に<ruby>指<rp>（</rp><rt>さ</rt><rp>）</rp></ruby>す。］*
+*[Đi theo sơ đồ từ giao diện xuống backend, rồi sang nhánh gửi thông báo LINE.]*
 
-> システムは、<strong><ruby>利用者<rp>（</rp><rt>りようしゃ</rt><rp>）</rp></ruby>が<ruby>使<rp>（</rp><rt>つか</rt><rp>）</rp></ruby>う<ruby>画面<rp>（</rp><rt>がめん</rt><rp>）</rp></ruby>、<ruby>受付<rp>（</rp><rt>うけつけ</rt><rp>）</rp></ruby>や<ruby>注文<rp>（</rp><rt>ちゅうもん</rt><rp>）</rp></ruby>などの<ruby>処理<rp>（</rp><rt>しょり</rt><rp>）</rp></ruby>、<ruby>通知<rp>（</rp><rt>つうち</rt><rp>）</rp></ruby>の<ruby>送信<rp>（</rp><rt>そうしん</rt><rp>）</rp></ruby></strong>の<ruby>三<rp>（</rp><rt>みっ</rt><rp>）</rp></ruby>つに<ruby>分<rp>（</rp><rt>わ</rt><rp>）</rp></ruby>かれています。
+> システムは、<strong>利用者 (riyousha)が使う (tsukau)画面 (gamen)、受付 (uketsuke)や注文 (chuumon)などの処理 (shori)、通知 (tsuuchi)の送信 (soushin)</strong>の三つ (mittsu)に分かれ (wakare)ています。
 >
-> <ruby>画面<rp>（</rp><rt>がめん</rt><rp>）</rp></ruby>は **React** で<ruby>作<rp>（</rp><rt>つく</rt><rp>）</rp></ruby>っています。お<ruby>客様<rp>（</rp><rt>きゃくさま</rt><rp>）</rp></ruby>はLINE LIFFから<ruby>開<rp>（</rp><rt>ひら</rt><rp>）</rp></ruby>き、スタッフと<ruby>管理者<rp>（</rp><rt>かんりしゃ</rt><rp>）</rp></ruby>はブラウザーで<ruby>使<rp>（</rp><rt>つか</rt><rp>）</rp></ruby>います。どの<ruby>画面<rp>（</rp><rt>がめん</rt><rp>）</rp></ruby>も、**TypeScriptで<ruby>書<rp>（</rp><rt>か</rt><rp>）</rp></ruby>いたExpressのバックエンド**を<ruby>使<rp>（</rp><rt>つか</rt><rp>）</rp></ruby>います。バックエンドは、<ruby>受付<rp>（</rp><rt>うけつけ</rt><rp>）</rp></ruby>、<ruby>注文<rp>（</rp><rt>ちゅうもん</rt><rp>）</rp></ruby>、<ruby>在庫<rp>（</rp><rt>ざいこ</rt><rp>）</rp></ruby>、<ruby>決済<rp>（</rp><rt>けっさい</rt><rp>）</rp></ruby>などの<ruby>機能<rp>（</rp><rt>きのう</rt><rp>）</rp></ruby>ごとに<ruby>分<rp>（</rp><rt>わ</rt><rp>）</rp></ruby>けています。
+> 画面 (gamen)は **React** で作 (tsuku)っています。お客様 (okyakusama)はLINE LIFFから開き (hiraki)、スタッフと管理者 (kanrisha)はブラウザーで使い (tsukai)ます。どの画面 (gamen)も、**TypeScriptで書 (ka)いたExpressのバックエンド**を使い (tsukai)ます。バックエンドは、受付 (uketsuke)、注文 (chuumon)、在庫 (zaiko)、決済 (kessai)などの機能 (kinou)ごとに分け (wake)ています。
 >
-> <ruby>確定<rp>（</rp><rt>かくてい</rt><rp>）</rp></ruby>した<ruby>情報<rp>（</rp><rt>じょうほう</rt><rp>）</rp></ruby>は **PostgreSQL** に<ruby>保存<rp>（</rp><rt>ほぞん</rt><rp>）</rp></ruby>します。<ruby>受付<rp>（</rp><rt>うけつけ</rt><rp>）</rp></ruby>の<ruby>状況<rp>（</rp><rt>じょうきょう</rt><rp>）</rp></ruby>が<ruby>変<rp>（</rp><rt>か</rt><rp>）</rp></ruby>わると、<ruby>画面<rp>（</rp><rt>がめん</rt><rp>）</rp></ruby>は **SSE** で<ruby>合図<rp>（</rp><rt>あいず</rt><rp>）</rp></ruby>を<ruby>受<rp>（</rp><rt>う</rt><rp>）</rp></ruby>け<ruby>取<rp>（</rp><rt>と</rt><rp>）</rp></ruby>り、**REST API** を<ruby>使<rp>（</rp><rt>つか</rt><rp>）</rp></ruby>って<ruby>最新<rp>（</rp><rt>さいしん</rt><rp>）</rp></ruby>の<ruby>情報<rp>（</rp><rt>じょうほう</rt><rp>）</rp></ruby>を<ruby>取得<rp>（</rp><rt>しゅとく</rt><rp>）</rp></ruby>します。
+> 確定 (kakutei)した情報 (jouhou)は **PostgreSQL** に保存 (hozon)します。受付 (uketsuke)の状況 (joukyou)が変わる (kawaru)と、画面 (gamen)は **SSE** で合図 (aizu)を受 (u)け取り (tori)、**REST API** を使 (tsuka)って最新 (saishin)の情報 (jouhou)を取得 (shutoku)します。
 >
-> LINE<ruby>通知<rp>（</rp><rt>つうち</rt><rp>）</rp></ruby>を<ruby>送<rp>（</rp><rt>おく</rt><rp>）</rp></ruby>るための<ruby>情報<rp>（</rp><rt>じょうほう</rt><rp>）</rp></ruby>も、<ruby>受付<rp>（</rp><rt>うけつけ</rt><rp>）</rp></ruby>や<ruby>注文<rp>（</rp><rt>ちゅうもん</rt><rp>）</rp></ruby>の<ruby>変更<rp>（</rp><rt>へんこう</rt><rp>）</rp></ruby>と<ruby>一緒<rp>（</rp><rt>いっしょ</rt><rp>）</rp></ruby>にPostgreSQLに<ruby>保存<rp>（</rp><rt>ほぞん</rt><rp>）</rp></ruby>します。そのあと、**RedisとBullMQ** を<ruby>使<rp>（</rp><rt>つか</rt><rp>）</rp></ruby>って、<ruby>別<rp>（</rp><rt>べつ</rt><rp>）</rp></ruby>のプロセスに<ruby>送信<rp>（</rp><rt>そうしん</rt><rp>）</rp></ruby>の<ruby>仕事<rp>（</rp><rt>しごと</rt><rp>）</rp></ruby>を<ruby>渡<rp>（</rp><rt>わた</rt><rp>）</rp></ruby>します。こうすることで、お<ruby>店<rp>（</rp><rt>みせ</rt><rp>）</rp></ruby>ではLINE<ruby>通知<rp>（</rp><rt>つうち</rt><rp>）</rp></ruby>の<ruby>送信<rp>（</rp><rt>そうしん</rt><rp>）</rp></ruby>を<ruby>待<rp>（</rp><rt>ま</rt><rp>）</rp></ruby>たずに<ruby>対応<rp>（</rp><rt>たいおう</rt><rp>）</rp></ruby>を<ruby>続<rp>（</rp><rt>つづ</rt><rp>）</rp></ruby>けられます。
+> LINE通知 (tsuuchi)を送る (okuru)ための情報 (jouhou)も、受付 (uketsuke)や注文 (chuumon)の変更 (henkou)と一緒 (issho)にPostgreSQLに保存 (hozon)します。そのあと、**RedisとBullMQ** を使 (tsuka)って、別 (betsu)のプロセスに送信 (soushin)の仕事 (shigoto)を渡し (watashi)ます。こうすることで、お店 (omise)ではLINE通知 (tsuuchi)の送信 (soushin)を待 (ma)たずに対応 (taiou)を続 (tsuzu)けられます。
 >
-> <ruby>次<rp>（</rp><rt>つぎ</rt><rp>）</rp></ruby>に、この<ruby>構成<rp>（</rp><rt>こうせい</rt><rp>）</rp></ruby>の<ruby>中<rp>（</rp><rt>なか</rt><rp>）</rp></ruby>で<ruby>特<rp>（</rp><rt>とく</rt><rp>）</rp></ruby>に<ruby>力<rp>（</rp><rt>ちから</rt><rp>）</rp></ruby>を<ruby>入<rp>（</rp><rt>い</rt><rp>）</rp></ruby>れた、<ruby>三<rp>（</rp><rt>みっ</rt><rp>）</rp></ruby>つの<ruby>技術的<rp>（</rp><rt>ぎじゅつてき</rt><rp>）</rp></ruby>な<ruby>課題<rp>（</rp><rt>かだい</rt><rp>）</rp></ruby>についてお<ruby>話<rp>（</rp><rt>はな</rt><rp>）</rp></ruby>しします。
+> 次に (tsugini)、この構成 (kousei)の中 (naka)で特に (tokuni)力 (chikara)を入れ (ire)た、三つ (mittsu)の技術的 (gijutsuteki)な課題 (kadai)についてお話し (ohanashi)します。
 
-## スライド6 · <ruby>三<rp>（</rp><rt>みっ</rt><rp>）</rp></ruby>つの<ruby>技術的<rp>（</rp><rt>ぎじゅつてき</rt><rp>）</rp></ruby>な<ruby>課題<rp>（</rp><rt>かだい</rt><rp>）</rp></ruby>
+## Slide 6 · Ba bài toán kỹ thuật chính
 
-*<ruby>約1分30秒<rp>（</rp><rt>やくいっぷんさんじゅうびょう</rt><rp>）</rp></ruby>*
+*Khoảng 1 phút 30 giây*
 
-*［スライドの<ruby>三<rp>（</rp><rt>みっ</rt><rp>）</rp></ruby>つの<ruby>項目<rp>（</rp><rt>こうもく</rt><rp>）</rp></ruby>を<ruby>順<rp>（</rp><rt>じゅん</rt><rp>）</rp></ruby>に<ruby>指<rp>（</rp><rt>さ</rt><rp>）</rp></ruby>す。］*
+*[Chỉ lần lượt vào ba khối trên slide.]*
 
-> **<ruby>一<rp>（</rp><rt>ひと</rt><rp>）</rp></ruby>つ<ruby>目<rp>（</rp><rt>め</rt><rp>）</rp></ruby>は、データに<ruby>矛盾<rp>（</rp><rt>むじゅん</rt><rp>）</rp></ruby>が<ruby>出<rp>（</rp><rt>で</rt><rp>）</rp></ruby>ないようにすることです。** お<ruby>客様<rp>（</rp><rt>きゃくさま</rt><rp>）</rp></ruby>が<ruby>受付<rp>（</rp><rt>うけつけ</rt><rp>）</rp></ruby>を<ruby>確定<rp>（</rp><rt>かくてい</rt><rp>）</rp></ruby>すると、システムは **<ruby>受付番号<rp>（</rp><rt>うけつけばんごう</rt><rp>）</rp></ruby>** の<ruby>発行<rp>（</rp><rt>はっこう</rt><rp>）</rp></ruby>、<ruby>注文<rp>（</rp><rt>ちゅうもん</rt><rp>）</rp></ruby>の<ruby>作成<rp>（</rp><rt>さくせい</rt><rp>）</rp></ruby>、<ruby>在庫<rp>（</rp><rt>ざいこ</rt><rp>）</rp></ruby>の<ruby>確保<rp>（</rp><rt>かくほ</rt><rp>）</rp></ruby>を<ruby>一<rp>（</rp><rt>ひと</rt><rp>）</rp></ruby>つのトランザクションで<ruby>行<rp>（</rp><rt>おこな</rt><rp>）</rp></ruby>います。<ruby>例<rp>（</rp><rt>たと</rt><rp>）</rp></ruby>えば、<ruby>二人<rp>（</rp><rt>ふたり</rt><rp>）</rp></ruby>が<ruby>残<rp>（</rp><rt>のこ</rt><rp>）</rp></ruby>り<ruby>一食<rp>（</rp><rt>いっしょく</rt><rp>）</rp></ruby>を<ruby>同時<rp>（</rp><rt>どうじ</rt><rp>）</rp></ruby>に<ruby>注文<rp>（</rp><rt>ちゅうもん</rt><rp>）</rp></ruby>しても、システムが<ruby>在庫<rp>（</rp><rt>ざいこ</rt><rp>）</rp></ruby>を<ruby>確認<rp>（</rp><rt>かくにん</rt><rp>）</rp></ruby>し、<ruby>一人<rp>（</rp><rt>ひとり</rt><rp>）</rp></ruby>だけが<ruby>注文<rp>（</rp><rt>ちゅうもん</rt><rp>）</rp></ruby>できます。もう<ruby>一人<rp>（</rp><rt>ひとり</rt><rp>）</rp></ruby>の<ruby>受付番号<rp>（</rp><rt>うけつけばんごう</rt><rp>）</rp></ruby>や<ruby>注文<rp>（</rp><rt>ちゅうもん</rt><rp>）</rp></ruby>が<ruby>中途半端<rp>（</rp><rt>ちゅうとはんぱ</rt><rp>）</rp></ruby>な<ruby>状態<rp>（</rp><rt>じょうたい</rt><rp>）</rp></ruby>で<ruby>残<rp>（</rp><rt>のこ</rt><rp>）</rp></ruby>ることはありません。
+> **一つ (hitotsu)目 (me)は、データに矛盾 (mujun)が出 (de)ないようにすることです。** お客様 (okyakusama)が受付 (uketsuke)を確定 (kakutei)すると、システムは **受付番号 (uketsuke bangou)** の発行 (hakkou)、注文 (chuumon)の作成 (sakusei)、在庫 (zaiko)の確保 (kakuho)を一つ (hitotsu)のトランザクションで行い (okonai)ます。例えば (tatoeba)、二人 (futari)が残り (nokori)一食 (isshoku)を同時に (doujini)注文 (chuumon)しても、システムが在庫 (zaiko)を確認 (kakunin)し、一人 (hitori)だけが注文 (chuumon)できます。もう一人 (hitori)の受付番号 (uketsuke bangou)や注文 (chuumon)が中途半端 (chuutohanpa)な状態 (joutai)で残る (nokoru)ことはありません。
 >
-> **<ruby>二<rp>（</rp><rt>ふた</rt><rp>）</rp></ruby>つ<ruby>目<rp>（</rp><rt>め</rt><rp>）</rp></ruby>は、スタッフの<ruby>操作権限<rp>（</rp><rt>そうさけんげん</rt><rp>）</rp></ruby>です。** スタッフが<ruby>受付<rp>（</rp><rt>うけつけ</rt><rp>）</rp></ruby>を<ruby>操作<rp>（</rp><rt>そうさ</rt><rp>）</rp></ruby>するたびに、バックエンドが<ruby>所属<rp>（</rp><rt>しょぞく</rt><rp>）</rp></ruby>している<ruby>企業<rp>（</rp><rt>きぎょう</rt><rp>）</rp></ruby>、<ruby>店舗<rp>（</rp><rt>てんぽ</rt><rp>）</rp></ruby>、<ruby>担当<rp>（</rp><rt>たんとう</rt><rp>）</rp></ruby>する<ruby>受付窓口<rp>（</rp><rt>うけつけまどぐち</rt><rp>）</rp></ruby>を<ruby>確認<rp>（</rp><rt>かくにん</rt><rp>）</rp></ruby>します。スタッフが<ruby>操作<rp>（</rp><rt>そうさ</rt><rp>）</rp></ruby>できるのは、<ruby>担当<rp>（</rp><rt>たんとう</rt><rp>）</rp></ruby>の<ruby>範囲<rp>（</rp><rt>はんい</rt><rp>）</rp></ruby>にある<ruby>受付<rp>（</rp><rt>うけつけ</rt><rp>）</rp></ruby>だけです。
+> **二つ (futatsu)目 (me)は、スタッフの操作権限 (sousakengen)です。** スタッフが受付 (uketsuke)を操作 (sousa)するたびに、バックエンドが所属 (shozoku)している企業 (kigyou)、店舗 (tenpo)、担当 (tantou)する受付窓口 (uketsuke madoguchi)を確認 (kakunin)します。スタッフが操作 (sousa)できるのは、担当 (tantou)の範囲 (han’i)にある受付 (uketsuke)だけです。
 >
-> **<ruby>三<rp>（</rp><rt>みっ</rt><rp>）</rp></ruby>つ<ruby>目<rp>（</rp><rt>め</rt><rp>）</rp></ruby>は、<ruby>通知<rp>（</rp><rt>つうち</rt><rp>）</rp></ruby>を<ruby>確実<rp>（</rp><rt>かくじつ</rt><rp>）</rp></ruby>に<ruby>送<rp>（</rp><rt>おく</rt><rp>）</rp></ruby>るための<ruby>仕組<rp>（</rp><rt>しく</rt><rp>）</rp></ruby>みです。** LINEで<ruby>一時的<rp>（</rp><rt>いちじてき</rt><rp>）</rp></ruby>なエラーが<ruby>起<rp>（</rp><rt>お</rt><rp>）</rp></ruby>きても、<ruby>送信<rp>（</rp><rt>そうしん</rt><rp>）</rp></ruby>する<ruby>情報<rp>（</rp><rt>じょうほう</rt><rp>）</rp></ruby>は **アウトボックス** に<ruby>保存<rp>（</rp><rt>ほぞん</rt><rp>）</rp></ruby>されているので、<ruby>送<rp>（</rp><rt>おく</rt><rp>）</rp></ruby>り<ruby>直<rp>（</rp><rt>なお</rt><rp>）</rp></ruby>すことができます。それぞれのイベントに<ruby>別々<rp>（</rp><rt>べつべつ</rt><rp>）</rp></ruby>のIDを<ruby>付<rp>（</rp><rt>つ</rt><rp>）</rp></ruby>け、<ruby>同<rp>（</rp><rt>おな</rt><rp>）</rp></ruby>じ<ruby>通知<rp>（</rp><rt>つうち</rt><rp>）</rp></ruby>の<ruby>送信依頼<rp>（</rp><rt>そうしんいらい</rt><rp>）</rp></ruby>を<ruby>二重<rp>（</rp><rt>にじゅう</rt><rp>）</rp></ruby>に<ruby>作<rp>（</rp><rt>つく</rt><rp>）</rp></ruby>らないようにしています。その<ruby>間<rp>（</rp><rt>あいだ</rt><rp>）</rp></ruby>も、スタッフは<ruby>窓口<rp>（</rp><rt>まどぐち</rt><rp>）</rp></ruby>での<ruby>対応<rp>（</rp><rt>たいおう</rt><rp>）</rp></ruby>を<ruby>続<rp>（</rp><rt>つづ</rt><rp>）</rp></ruby>けられます。
+> **三つ (mittsu)目 (me)は、通知 (tsuuchi)を確実 (kakujitsu)に送る (okuru)ための仕組み (shikumi)です。** LINEで一時的 (ichijiteki)なエラーが起 (o)きても、送信 (soushin)する情報 (jouhou)は **アウトボックス** に保存 (hozon)されているので、送り (okuri)直す (naosu)ことができます。それぞれのイベントに別々 (betsubetsu)のIDを付け (tsuke)、同じ (onaji)通知 (tsuuchi)の送信依頼 (soushin’irai)を二重 (nijuu)に作 (tsuku)らないようにしています。その間 (sonoaida)も、スタッフは窓口 (madoguchi)での対応 (taiou)を続 (tsuzu)けられます。
 
-## スライド7 · トラブルが<ruby>起<rp>（</rp><rt>お</rt><rp>）</rp></ruby>きたときの<ruby>動<rp>（</rp><rt>うご</rt><rp>）</rp></ruby>き
+## Slide 7 · Hệ thống vận hành thế nào khi có sự cố?
 
-*<ruby>約1分<rp>（</rp><rt>やくいっぷん</rt><rp>）</rp></ruby>*
+*Khoảng 1 phút*
 
-> このスライドでは、トラブルが<ruby>起<rp>（</rp><rt>お</rt><rp>）</rp></ruby>きたときに、お<ruby>客様<rp>（</rp><rt>きゃくさま</rt><rp>）</rp></ruby>とスタッフが<ruby>何<rp>（</rp><rt>なに</rt><rp>）</rp></ruby>を<ruby>確認<rp>（</rp><rt>かくにん</rt><rp>）</rp></ruby>できるかについて<ruby>簡単<rp>（</rp><rt>かんたん</rt><rp>）</rp></ruby>にお<ruby>話<rp>（</rp><rt>はな</rt><rp>）</rp></ruby>しします。
+> このスライドでは、トラブルが起 (o)きたときに、お客様 (okyakusama)とスタッフが何 (nani)を確認 (kakunin)できるかについて簡単 (kantan)にお話し (ohanashi)します。
 >
-> リアルタイムの<ruby>更新<rp>（</rp><rt>こうしん</rt><rp>）</rp></ruby>が<ruby>止<rp>（</rp><rt>と</rt><rp>）</rp></ruby>まった<ruby>場合<rp>（</rp><rt>ばあい</rt><rp>）</rp></ruby>は、アプリが<ruby>一定<rp>（</rp><rt>いってい</rt><rp>）</rp></ruby>の<ruby>間隔<rp>（</rp><rt>かんかく</rt><rp>）</rp></ruby>でサーバーに<ruby>最新<rp>（</rp><rt>さいしん</rt><rp>）</rp></ruby>の<ruby>情報<rp>（</rp><rt>じょうほう</rt><rp>）</rp></ruby>を<ruby>取<rp>（</rp><rt>と</rt><rp>）</rp></ruby>りに<ruby>行<rp>（</rp><rt>い</rt><rp>）</rp></ruby>きます。お<ruby>客様<rp>（</rp><rt>きゃくさま</rt><rp>）</rp></ruby>はデジタルチケットを<ruby>開<rp>（</rp><rt>ひら</rt><rp>）</rp></ruby>いて、<ruby>自分<rp>（</rp><rt>じぶん</rt><rp>）</rp></ruby>の<ruby>順番<rp>（</rp><rt>じゅんばん</rt><rp>）</rp></ruby>を<ruby>確認<rp>（</rp><rt>かくにん</rt><rp>）</rp></ruby>できます。
+> リアルタイムの更新 (koushin)が止 (to)まった場合 (baai)は、アプリが一定 (ittei)の間隔 (kankaku)でサーバーに最新 (saishin)の情報 (jouhou)を取り (tori)に行き (iki)ます。お客様 (okyakusama)はデジタルチケットを開 (hira)いて、自分 (jibun)の順番 (junban)を確認 (kakunin)できます。
 >
-> LINEのメッセージが<ruby>遅<rp>（</rp><rt>おく</rt><rp>）</rp></ruby>れても、スタッフは<ruby>窓口<rp>（</rp><rt>まどぐち</rt><rp>）</rp></ruby>で<ruby>対応<rp>（</rp><rt>たいおう</rt><rp>）</rp></ruby>を<ruby>続<rp>（</rp><rt>つづ</rt><rp>）</rp></ruby>けられます。<ruby>受付<rp>（</rp><rt>うけつけ</rt><rp>）</rp></ruby>の<ruby>状況<rp>（</rp><rt>じょうきょう</rt><rp>）</rp></ruby>は<ruby>保存<rp>（</rp><rt>ほぞん</rt><rp>）</rp></ruby>されているので、お<ruby>客様<rp>（</rp><rt>きゃくさま</rt><rp>）</rp></ruby>もデジタルチケットで<ruby>確認<rp>（</rp><rt>かくにん</rt><rp>）</rp></ruby>できます。また、お<ruby>支払<rp>（</rp><rt>しはら</rt><rp>）</rp></ruby>いは、サーバーが<ruby>結果<rp>（</rp><rt>けっか</rt><rp>）</rp></ruby>を<ruby>確認<rp>（</rp><rt>かくにん</rt><rp>）</rp></ruby>してから、<ruby>支払<rp>（</rp><rt>しはら</rt><rp>）</rp></ruby>い<ruby>済<rp>（</rp><rt>ず</rt><rp>）</rp></ruby>みとして<ruby>記録<rp>（</rp><rt>きろく</rt><rp>）</rp></ruby>します。
+> LINEのメッセージが遅れ (okure)ても、スタッフは窓口 (madoguchi)で対応 (taiou)を続 (tsuzu)けられます。受付 (uketsuke)の状況 (joukyou)は保存 (hozon)されているので、お客様 (okyakusama)もデジタルチケットで確認 (kakunin)できます。また、お支払い (oshiharai)は、サーバーが結果 (kekka)を確認 (kakunin)してから、支払い (shiharai)済み (zumi)として記録 (kiroku)します。
 >
-> <ruby>二人<rp>（</rp><rt>ふたり</rt><rp>）</rp></ruby>のお<ruby>客様<rp>（</rp><rt>きゃくさま</rt><rp>）</rp></ruby>が<ruby>同時<rp>（</rp><rt>どうじ</rt><rp>）</rp></ruby>に<ruby>注文<rp>（</rp><rt>ちゅうもん</rt><rp>）</rp></ruby>する<ruby>場合<rp>（</rp><rt>ばあい</rt><rp>）</rp></ruby>や、<ruby>通知<rp>（</rp><rt>つうち</rt><rp>）</rp></ruby>を<ruby>送<rp>（</rp><rt>おく</rt><rp>）</rp></ruby>るプロセスが<ruby>再起動<rp>（</rp><rt>さいきどう</rt><rp>）</rp></ruby>する<ruby>場合<rp>（</rp><rt>ばあい</rt><rp>）</rp></ruby>もテストしました。それでは、<ruby>皆<rp>（</rp><rt>みな</rt><rp>）</rp></ruby>さんにもお<ruby>手元<rp>（</rp><rt>てもと</rt><rp>）</rp></ruby>のスマートフォンで、<ruby>受付<rp>（</rp><rt>うけつけ</rt><rp>）</rp></ruby>を<ruby>体験<rp>（</rp><rt>たいけん</rt><rp>）</rp></ruby>していただきます。
+> 二人 (futari)のお客様 (okyakusama)が同時に (doujini)注文 (chuumon)する場合 (baai)や、通知 (tsuuchi)を送る (okuru)プロセスが再起動 (saikidou)する場合 (baai)もテストしました。それでは、皆さん (minasan)にもお手元 (temoto)のスマートフォンで、受付 (uketsuke)を体験 (taiken)していただきます。
 
-## スライド8 · ライブデモ
+## Slide 8 · Demo trực tiếp
 
-*<ruby>約4分<rp>（</rp><rt>やくよんぷん</rt><rp>）</rp></ruby>*
+*Khoảng 4 phút*
 
-### 1. QRコードを<ruby>読<rp>（</rp><rt>よ</rt><rp>）</rp></ruby>み<ruby>取<rp>（</rp><rt>と</rt><rp>）</rp></ruby>って<ruby>受付<rp>（</rp><rt>うけつけ</rt><rp>）</rp></ruby>をする · <ruby>約1分30秒<rp>（</rp><rt>やくいっぷんさんじゅうびょう</rt><rp>）</rp></ruby>
+### 1. Mời mọi người quét QR và đặt lượt · 1 phút 30 giây
 
-*［QRコードを<ruby>拡大<rp>（</rp><rt>かくだい</rt><rp>）</rp></ruby>し、<ruby>皆<rp>（</rp><rt>みな</rt><rp>）</rp></ruby>さんが<ruby>操作<rp>（</rp><rt>そうさ</rt><rp>）</rp></ruby>している<ruby>間<rp>（</rp><rt>あいだ</rt><rp>）</rp></ruby>、<ruby>画面<rp>（</rp><rt>がめん</rt><rp>）</rp></ruby>に<ruby>表示<rp>（</rp><rt>ひょうじ</rt><rp>）</rp></ruby>しておく。］*
+*[Phóng to mã QR và giữ trên màn hình trong lúc mọi người thao tác.]*
 
-> システムの<ruby>使<rp>（</rp><rt>つか</rt><rp>）</rp></ruby>い<ruby>方<rp>（</rp><rt>かた</rt><rp>）</rp></ruby>を<ruby>体験<rp>（</rp><rt>たいけん</rt><rp>）</rp></ruby>していただくために、LINEのQRリーダーで、<ruby>画面<rp>（</rp><rt>がめん</rt><rp>）</rp></ruby>のQRコードを<ruby>読<rp>（</rp><rt>よ</rt><rp>）</rp></ruby>み<ruby>取<rp>（</rp><rt>と</rt><rp>）</rp></ruby>っていただけますか。
+> システムの使 (tsuka)い方 (kata)を体験 (taiken)していただくために、LINEのQRリーダーで、画面 (gamen)のQRコードを読み取って (yomitotte)いただけますか。
 >
-> <ruby>画面<rp>（</rp><rt>がめん</rt><rp>）</rp></ruby>が<ruby>開<rp>（</rp><rt>ひら</rt><rp>）</rp></ruby>きましたら、<ruby>必要<rp>（</rp><rt>ひつよう</rt><rp>）</rp></ruby>に<ruby>応<rp>（</rp><rt>おう</rt><rp>）</rp></ruby>じてLINEにログインしてください。<ruby>次<rp>（</rp><rt>つぎ</rt><rp>）</rp></ruby>に、<ruby>受付窓口<rp>（</rp><rt>うけつけまどぐち</rt><rp>）</rp></ruby>を<ruby>選<rp>（</rp><rt>えら</rt><rp>）</rp></ruby>び、デモ<ruby>用<rp>（</rp><rt>よう</rt><rp>）</rp></ruby>の<ruby>商品<rp>（</rp><rt>しょうひん</rt><rp>）</rp></ruby>を<ruby>一<rp>（</rp><rt>ひと</rt><rp>）</rp></ruby>つ<ruby>選<rp>（</rp><rt>えら</rt><rp>）</rp></ruby>んで、<ruby>受付<rp>（</rp><rt>うけつけ</rt><rp>）</rp></ruby>を<ruby>確定<rp>（</rp><rt>かくてい</rt><rp>）</rp></ruby>してください。<ruby>支払<rp>（</rp><rt>しはら</rt><rp>）</rp></ruby>いの<ruby>画面<rp>（</rp><rt>がめん</rt><rp>）</rp></ruby>が<ruby>出<rp>（</rp><rt>で</rt><rp>）</rp></ruby>た<ruby>場合<rp>（</rp><rt>ばあい</rt><rp>）</rp></ruby>も、デモ<ruby>決済<rp>（</rp><rt>けっさい</rt><rp>）</rp></ruby>ですので、<ruby>実際<rp>（</rp><rt>じっさい</rt><rp>）</rp></ruby>に<ruby>料金<rp>（</rp><rt>りょうきん</rt><rp>）</rp></ruby>はかかりません。
+> 画面 (gamen)が開き (hiraki)ましたら、必要 (hitsuyou)に応 (ou)じてLINEにログインしてください。次に (tsugini)、受付窓口 (uketsuke madoguchi)を選び (erabi)、デモ用 (you)の商品 (shouhin)を一つ (hitotsu)選 (era)んで、受付 (uketsuke)を確定 (kakutei)してください。支払い (shiharai)の画面 (gamen)が出 (de)た場合 (baai)も、デモ決済 (kessai)ですので、実際 (jissai)に料金 (ryoukin)はかかりません。
 >
-> **<ruby>受付番号<rp>（</rp><rt>うけつけばんごう</rt><rp>）</rp></ruby>** が<ruby>表示<rp>（</rp><rt>ひょうじ</rt><rp>）</rp></ruby>されたら、デジタルチケットの<ruby>画面<rp>（</rp><rt>がめん</rt><rp>）</rp></ruby>を<ruby>開<rp>（</rp><rt>ひら</rt><rp>）</rp></ruby>いたままにしてください。<ruby>順番<rp>（</rp><rt>じゅんばん</rt><rp>）</rp></ruby>が<ruby>来<rp>（</rp><rt>き</rt><rp>）</rp></ruby>たときに、システムがLINEでメッセージを<ruby>送<rp>（</rp><rt>おく</rt><rp>）</rp></ruby>ります。<ruby>操作<rp>（</rp><rt>そうさ</rt><rp>）</rp></ruby>のため、<ruby>少<rp>（</rp><rt>すこ</rt><rp>）</rp></ruby>しお<ruby>時間<rp>（</rp><rt>じかん</rt><rp>）</rp></ruby>を<ruby>取<rp>（</rp><rt>と</rt><rp>）</rp></ruby>ります。
+> **受付番号 (uketsuke bangou)** が表示 (hyouji)されたら、デジタルチケットの画面 (gamen)を開 (hira)いたままにしてください。順番 (junban)が来 (ki)たときに、システムがLINEでメッセージを送り (okuri)ます。操作 (sousa)のため、少し (sukoshi)お時間 (jikan)を取り (tori)ます。
 >
-> デモには「うどん<ruby>慎<rp>（</rp><rt>しん</rt><rp>）</rp></ruby>」のメニューを<ruby>使<rp>（</rp><rt>つか</rt><rp>）</rp></ruby>いました。<ruby>本当<rp>（</rp><rt>ほんとう</rt><rp>）</rp></ruby>においしそうですよね。<ruby>近<rp>（</rp><rt>ちか</rt><rp>）</rp></ruby>いうちに、<ruby>日本<rp>（</rp><rt>にほん</rt><rp>）</rp></ruby>でうどんを<ruby>食<rp>（</rp><rt>た</rt><rp>）</rp></ruby>べてみたいです。
+> デモには「うどん慎 (shin)」のメニューを使 (tsuka)いました。本当に (hontouni)おいしそうですよね。近い (chikai)うちに、日本 (nihon)でうどんを食 (ta)べてみたいです。
 
-*［45〜60<ruby>秒<rp>（</rp><rt>びょう</rt><rp>）</rp></ruby>ほど<ruby>待<rp>（</rp><rt>ま</rt><rp>）</rp></ruby>つ。デモで<ruby>使<rp>（</rp><rt>つか</rt><rp>）</rp></ruby>う<ruby>受付<rp>（</rp><rt>うけつけ</rt><rp>）</rp></ruby>が<ruby>入<rp>（</rp><rt>はい</rt><rp>）</rp></ruby>ったら、ログイン<ruby>済<rp>（</rp><rt>ず</rt><rp>）</rp></ruby>みのスタッフ<ruby>用<rp>（</rp><rt>よう</rt><rp>）</rp></ruby>のタブに<ruby>切<rp>（</rp><rt>き</rt><rp>）</rp></ruby>り<ruby>替<rp>（</rp><rt>か</rt><rp>）</rp></ruby>える。］*
+*[Dừng nói khoảng 45–60 giây. Khi đã có lượt để minh họa, chuyển sang tab Staff đã đăng nhập sẵn.]*
 
-### 2. スタッフ<ruby>画面<rp>（</rp><rt>がめん</rt><rp>）</rp></ruby>で<ruby>操作<rp>（</rp><rt>そうさ</rt><rp>）</rp></ruby>する · <ruby>約2分<rp>（</rp><rt>やくにふん</rt><rp>）</rp></ruby>
+### 2. Thao tác trên màn hình nhân viên · 2 phút
 
-> それでは、スタッフ<ruby>用<rp>（</rp><rt>よう</rt><rp>）</rp></ruby>の<ruby>画面<rp>（</rp><rt>がめん</rt><rp>）</rp></ruby>に<ruby>切<rp>（</rp><rt>き</rt><rp>）</rp></ruby>り<ruby>替<rp>（</rp><rt>か</rt><rp>）</rp></ruby>えます。
+> それでは、スタッフ用 (you)の画面 (gamen)に切り替え (kirikae)ます。
 
-*［「<ruby>呼<rp>（</rp><rt>よ</rt><rp>）</rp></ruby>び<ruby>出<rp>（</rp><rt>だ</rt><rp>）</rp></ruby>し<ruby>中<rp>（</rp><rt>ちゅう</rt><rp>）</rp></ruby>」の<ruby>受付<rp>（</rp><rt>うけつけ</rt><rp>）</rp></ruby>を<ruby>開<rp>（</rp><rt>ひら</rt><rp>）</rp></ruby>く。］*
+*[Mở lượt đang ở trạng thái **Đang gọi**.]*
 
-> こちらが、スタッフが<ruby>窓口<rp>（</rp><rt>まどぐち</rt><rp>）</rp></ruby>で<ruby>使<rp>（</rp><rt>つか</rt><rp>）</rp></ruby>う<ruby>画面<rp>（</rp><rt>がめん</rt><rp>）</rp></ruby>です。お<ruby>客様<rp>（</rp><rt>きゃくさま</rt><rp>）</rp></ruby>のスマートフォンに<ruby>表示<rp>（</rp><rt>ひょうじ</rt><rp>）</rp></ruby>された<ruby>受付番号<rp>（</rp><rt>うけつけばんごう</rt><rp>）</rp></ruby>と、<ruby>注文<rp>（</rp><rt>ちゅうもん</rt><rp>）</rp></ruby>した<ruby>商品<rp>（</rp><rt>しょうひん</rt><rp>）</rp></ruby>、<ruby>受付<rp>（</rp><rt>うけつけ</rt><rp>）</rp></ruby>の<ruby>状況<rp>（</rp><rt>じょうきょう</rt><rp>）</rp></ruby>が、ここに<ruby>表示<rp>（</rp><rt>ひょうじ</rt><rp>）</rp></ruby>されます。
+> こちらが、スタッフが窓口 (madoguchi)で使う (tsukau)画面 (gamen)です。お客様 (okyakusama)のスマートフォンに表示 (hyouji)された受付番号 (uketsuke bangou)と、注文 (chuumon)した商品 (shouhin)、受付 (uketsuke)の状況 (joukyou)が、ここに表示 (hyouji)されます。
 >
-> <ruby>窓口<rp>（</rp><rt>まどぐち</rt><rp>）</rp></ruby>で<ruby>次<rp>（</rp><rt>つぎ</rt><rp>）</rp></ruby>のお<ruby>客様<rp>（</rp><rt>きゃくさま</rt><rp>）</rp></ruby>に<ruby>対応<rp>（</rp><rt>たいおう</rt><rp>）</rp></ruby>できるようになると、システムが<ruby>自動<rp>（</rp><rt>じどう</rt><rp>）</rp></ruby>で<ruby>次<rp>（</rp><rt>つぎ</rt><rp>）</rp></ruby>の<ruby>方<rp>（</rp><rt>かた</rt><rp>）</rp></ruby>をお<ruby>呼<rp>（</rp><rt>よ</rt><rp>）</rp></ruby>びします。この<ruby>受付<rp>（</rp><rt>うけつけ</rt><rp>）</rp></ruby>は、すでに<ruby>呼<rp>（</rp><rt>よ</rt><rp>）</rp></ruby>び<ruby>出<rp>（</rp><rt>だ</rt><rp>）</rp></ruby>し<ruby>中<rp>（</rp><rt>ちゅう</rt><rp>）</rp></ruby>です。お<ruby>客様<rp>（</rp><rt>きゃくさま</rt><rp>）</rp></ruby>がお<ruby>店<rp>（</rp><rt>みせ</rt><rp>）</rp></ruby>に<ruby>戻<rp>（</rp><rt>もど</rt><rp>）</rp></ruby>ってきた<ruby>場面<rp>（</rp><rt>ばめん</rt><rp>）</rp></ruby>として、**「<ruby>対応開始<rp>（</rp><rt>たいおうかいし</rt><rp>）</rp></ruby>」** を<ruby>押<rp>（</rp><rt>お</rt><rp>）</rp></ruby>します。そのあと、デモの<ruby>支払<rp>（</rp><rt>しはら</rt><rp>）</rp></ruby>いを<ruby>確認<rp>（</rp><rt>かくにん</rt><rp>）</rp></ruby>し、<ruby>注文<rp>（</rp><rt>ちゅうもん</rt><rp>）</rp></ruby>を<ruby>完了<rp>（</rp><rt>かんりょう</rt><rp>）</rp></ruby>します。
+> 窓口 (madoguchi)で次 (tsugi)のお客様 (okyakusama)に対応 (taiou)できるようになると、システムが自動 (jidou)で次 (tsugi)の方 (kata)をお呼び (oyobi)します。この受付 (uketsuke)は、すでに呼び出し中 (yobidashichuu)です。お客様 (okyakusama)がお店 (omise)に戻って (modotte)きた場面 (bamen)として、**「対応開始 (taioukaishi)」** を押し (oshi)ます。そのあと、デモの支払い (shiharai)を確認 (kakunin)し、注文 (chuumon)を完了 (kanryou)します。
 
-*［この<ruby>順番<rp>（</rp><rt>じゅんばん</rt><rp>）</rp></ruby>で<ruby>操作<rp>（</rp><rt>そうさ</rt><rp>）</rp></ruby>し、<ruby>体験中<rp>（</rp><rt>たいけんちゅう</rt><rp>）</rp></ruby>の<ruby>方<rp>（</rp><rt>かた</rt><rp>）</rp></ruby>に<ruby>確認<rp>（</rp><rt>かくにん</rt><rp>）</rp></ruby>する。］*
+*[Thao tác lần lượt rồi hỏi người đang trải nghiệm.]*
 
-> ［お<ruby>名前<rp>（</rp><rt>なまえ</rt><rp>）</rp></ruby>］さん、LINEの<ruby>通知<rp>（</rp><rt>つうち</rt><rp>）</rp></ruby>は<ruby>届<rp>（</rp><rt>とど</rt><rp>）</rp></ruby>きましたか。
+> ［お名前 (namae)］さん、LINEの通知 (tsuuchi)は届 (todo)きましたか。
 
-*［お<ruby>返事<rp>（</rp><rt>へんじ</rt><rp>）</rp></ruby>を<ruby>待<rp>（</rp><rt>ま</rt><rp>）</rp></ruby>つ。］*
+*[Chờ anh trả lời.]*
 
-> ありがとうございます。<ruby>引<rp>（</rp><rt>ひ</rt><rp>）</rp></ruby>き<ruby>続<rp>（</rp><rt>つづ</rt><rp>）</rp></ruby>き、<ruby>皆<rp>（</rp><rt>みな</rt><rp>）</rp></ruby>さんのデモ<ruby>注文<rp>（</rp><rt>ちゅうもん</rt><rp>）</rp></ruby>にも、<ruby>順番<rp>（</rp><rt>じゅんばん</rt><rp>）</rp></ruby>に<ruby>対応<rp>（</rp><rt>たいおう</rt><rp>）</rp></ruby>します。
+> ありがとうございます。引き続き (hikitsuzuki)、皆さん (minasan)のデモ注文 (chuumon)にも、順番 (junban)に対応 (taiou)します。
 
-### <ruby>結<rp>（</rp><rt>むす</rt><rp>）</rp></ruby>び · <ruby>約30秒<rp>（</rp><rt>やくさんじゅうびょう</rt><rp>）</rp></ruby>
+### Lời kết · Khoảng 30–40 giây
 
-> <ruby>最後<rp>（</rp><rt>さいご</rt><rp>）</rp></ruby>に、やまださんとおおむらさんに、お<ruby>礼<rp>（</rp><rt>れい</rt><rp>）</rp></ruby>を<ruby>申<rp>（</rp><rt>もう</rt><rp>）</rp></ruby>し<ruby>上<rp>（</rp><rt>あ</rt><rp>）</rp></ruby>げます。このシステムを<ruby>完成<rp>（</rp><rt>かんせい</rt><rp>）</rp></ruby>させるまで、お<ruby>二人<rp>（</rp><rt>ふたり</rt><rp>）</rp></ruby>にはたくさんサポートしていただきました。<ruby>本当<rp>（</rp><rt>ほんとう</rt><rp>）</rp></ruby>にありがとうございます。
+> 最後 (saigo)に、やまださんとおおむらさんに、お礼 (orei)を申し上げ (moushiage)ます。このシステムを完成 (kansei)させるまで、お二人 (futari)にはたくさんサポートしていただきました。本当に (hontouni)ありがとうございます。
 >
-> そして<ruby>皆<rp>（</rp><rt>みな</rt><rp>）</rp></ruby>さん、<ruby>本日<rp>（</rp><rt>ほんじつ</rt><rp>）</rp></ruby>はお<ruby>時間<rp>（</rp><rt>じかん</rt><rp>）</rp></ruby>をいただき、**LINE Smart Queue Assistant** の<ruby>発表<rp>（</rp><rt>はっぴょう</rt><rp>）</rp></ruby>を<ruby>聞<rp>（</rp><rt>き</rt><rp>）</rp></ruby>いてくださり、デモにもご<ruby>参加<rp>（</rp><rt>さんか</rt><rp>）</rp></ruby>いただき、ありがとうございました。
+> 今回 (konkai)のプロジェクトを通して (otooshite)、一つ (hitotsu)の課題 (kadai)をお客様 (okyakusama)と窓口 (madoguchi)のスタッフ、両方 (ryouhou)の立場 (tachiba)から考える (kangaeru)ことを学び (manabi)ました。機能 (kinou)を作る (tsukuru)ときは、使う (tsukau)人 (hito)の作業 (sagyou)が本当に (hontouni)楽に (rakuni)なるかを考える (kangaeru)ことが大切 (taisetsu)だと気づき (kizuki)ました。これからも皆さん (minasan)のご意見 (iken)から学び (manabi)、学んだ (mananda)ことを次 (tsugi)のプロジェクトに生 (i)かしていきたいです。
+>
+> そして皆さん (minasan)、本日 (honjitsu)はお時間 (jikan)をいただき、**LINE Smart Queue Assistant** の発表 (happyou)を聞 (ki)いてくださり、デモにもご参加 (sanka)いただき、ありがとうございました。

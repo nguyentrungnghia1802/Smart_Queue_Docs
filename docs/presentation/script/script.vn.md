@@ -152,8 +152,10 @@ Các dòng in nghiêng trong ngoặc vuông là chỉ dẫn thao tác.
 
 > Vâng ạ, em cảm ơn anh rất nhiều. Em sẽ tiếp tục xử lý các đơn demo còn lại của mọi người ạ.
 
-### Lời kết · 30 giây
+### Lời kết · Khoảng 30–40 giây
 
-> Trước khi kết thúc, em muốn gửi lời cảm ơn đến anh Yamada và anh Omura. Hai anh đã hỗ trợ em rất nhiều trong suốt quá trình hoàn thành hệ thống. Em thật sự cảm ơn hai anh ạ!
+> Trước khi kết thúc, em xin cảm ơn anh Yamada và anh Omura. Hai anh đã hỗ trợ em rất nhiều trong suốt quá trình hoàn thành hệ thống. Em thật sự cảm ơn hai anh ạ!
 >
-> Em cũng xin cảm ơn mọi người đã dành thời gian lắng nghe và trực tiếp trải nghiệm **LINE Smart Queue Assistant** ạ.
+> Qua dự án này, em học được cách nhìn cùng một vấn đề từ cả phía khách hàng lẫn nhân viên tại quầy. Em nhận ra rằng một tính năng chỉ thực sự có ích khi nó giúp người dùng làm việc dễ dàng hơn. Em mong sẽ tiếp tục học hỏi từ những góp ý của mọi người và áp dụng những gì mình học được vào các dự án sau.
+>
+> Cuối cùng, em xin cảm ơn mọi người đã dành thời gian lắng nghe và trực tiếp trải nghiệm **LINE Smart Queue Assistant** ạ.
