@@ -339,8 +339,8 @@ window.PRESENTATION_CONFIG_JA = {
           <!-- Right: Architecture Geometric Shape Diagram & Principles -->
           <div style="display: flex; flex-direction: column; gap: 8px;">
             <!-- Shape Illustration Block -->
-            <div style="width: 100%; height: 110px; background: #ffffff; border: 1px solid #dce8df; border-radius: 12px; padding: 4px; display: flex; align-items: center; justify-content: center; box-shadow: var(--shadow-sm);">
-              <img src="../images/slide/05-arch-shapes.svg" alt="アーキテクチャ図" style="width: 100%; height: 100%; object-fit: contain;">
+            <div class="architecture-diagram">
+              <img src="../images/slide/05-arch-shapes.svg" alt="Web・LIFF、Express API、PostgreSQL、LINEワーカーの構成図">
             </div>
 
             <!-- Redis Coordination Card -->

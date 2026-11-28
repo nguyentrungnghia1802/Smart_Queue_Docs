@@ -339,8 +339,8 @@ window.PRESENTATION_CONFIG_VI = {
           <!-- Right: Architecture Geometric Shape Diagram & Principles -->
           <div style="display: flex; flex-direction: column; gap: 8px;">
             <!-- Shape Illustration Block -->
-            <div style="width: 100%; height: 110px; background: #ffffff; border: 1px solid #dce8df; border-radius: 12px; padding: 4px; display: flex; align-items: center; justify-content: center; box-shadow: var(--shadow-sm);">
-              <img src="../images/slide/05-arch-shapes.svg" alt="Architecture Diagram" style="width: 100%; height: 100%; object-fit: contain;">
+            <div class="architecture-diagram">
+              <img src="../images/slide/05-arch-shapes.svg" alt="Sơ đồ gồm Web, LIFF, Express API, PostgreSQL và LINE Worker">
             </div>
 
             <!-- Redis Coordination Card -->
