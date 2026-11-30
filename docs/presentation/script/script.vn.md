@@ -1,6 +1,6 @@
 # Kịch bản thuyết trình LINE Smart Queue Assistant
 
-*Bản tiếng Việt · Khoảng 15 phút*
+*Bản tiếng Việt · Khoảng 10–11 phút, gồm demo*
 
 Khi giới thiệu hệ thống, dùng **uketsuke bangō** cho mã tiếp nhận và **quầy tiếp nhận** khi hướng dẫn khách chọn quầy. Tên sản phẩm là **LINE Smart Queue Assistant**.
 
@@ -24,97 +24,91 @@ Các dòng in nghiêng trong ngoặc vuông là chỉ dẫn thao tác.
 
 ## Slide 2 · Vấn đề khi chờ tại cửa hàng
 
-*Khoảng 1 phút 30 giây*
+*Khoảng 45–60 giây*
 
 *[Chỉ vào ảnh quán udon Shin.]*
 
-> Ở Nhật Bản, cảnh xếp hàng dài trước cửa hàng, quán ăn hay các cơ sở dịch vụ khá phổ biến. Ví dụ trong ảnh là quán udon Shin khá nổi tiếng ở Tokyo. Ngay cả những ngày trời mưa, khách vẫn xếp hàng trước quán. Đứng chờ như vậy thực sự rất vất vả ạ.
+> Đây là quán udon Shin ở Tokyo. Trời mưa, khách vẫn xếp hàng trước quán.
 >
-> Theo khảo sát của Gurunavi với 1.291 người trên toàn Nhật Bản, **82,1%** cho biết họ không chấp nhận chờ quá 30 phút trong điều kiện thời tiết bình thường, và **50%** cho biết họ sẽ không đến những nhà hàng phải xếp hàng khi nhiệt độ từ 30 độ C trở lên.
+> Gurunavi khảo sát 1.291 người ở Nhật. Khi thời tiết bình thường, **82,1%** không muốn chờ quá 30 phút. Từ 30 độ C trở lên, **50%** cho biết họ sẽ tránh những quán phải xếp hàng.
 >
-> Điều bất tiện là khách đã đứng chờ mà vẫn không biết còn bao lâu mới đến lượt. Nếu chờ lâu quá, họ có thể nản và bỏ về giữa chừng. Với cửa hàng, đó là nguy cơ mất một vị khách đã đến tận nơi.
+> Khách phải đứng chờ mà không biết bao giờ đến lượt. Chờ lâu, có người bỏ về. Cửa hàng cũng có thể mất khách.
 >
-> Đây chính là lý do em phát triển **LINE Smart Queue Assistant**. Em muốn khách có thể đăng ký lượt, đi làm việc khác trong lúc chờ và theo dõi trên điện thoại để biết lúc nào nên quay lại. Đó cũng là mục tiêu chính của hệ thống này: **“Khách không cần đứng chờ — họ cần biết khi nào quay lại.”**
+> Vì vậy, em muốn khách có thể lấy số trên LINE. Trong lúc chờ, họ có thể đi làm việc khác và xem trên điện thoại khi nào nên quay lại.
 
 ## Slide 3 · Hành trình của khách qua bốn màn hình
 
-*Khoảng 2–3 phút*
+*Khoảng 45–60 giây*
 
 *[Mở bộ bốn ảnh và chỉ vào từng màn hình khi nói.]*
 
-> Để mọi người dễ hình dung, em xin lấy ví dụ mình vừa đến quán udon và muốn đặt một lượt.
+> Giả sử mình vừa đến quán udon ạ.
 
 ### Ảnh 1 · Quét QR và chọn món
 
-> Đầu tiên, khách quét mã QR để mở trang tiếp nhận trong LINE, sau đó chọn quầy và món muốn đặt.
+> Khách quét mã QR để mở LINE. Sau đó, khách chọn quầy và món.
 
 ### Ảnh 2 · Xác nhận đặt lượt
 
-> Sau khi xác nhận, khách nhận được **uketsuke bangō**, tức mã tiếp nhận. Trên vé điện tử, khách có thể xem còn bao nhiêu người phía trước và dự kiến chờ bao lâu.
+> Khách xác nhận và nhận **uketsuke bangō**, tức mã tiếp nhận. Vé cho biết còn mấy người phía trước và dự kiến chờ bao lâu.
 
 ### Ảnh 3 · Nhận thông báo qua LINE
 
-> Khi đến lượt, khách nhận được tin nhắn LINE báo đã đến lúc quay lại quầy. Khách có thể mở lại vé ngay từ tin nhắn.
+> Đến lượt, LINE báo khách quay lại quầy. Khách có thể mở vé từ tin nhắn.
 
 ### Ảnh 4 · Hoàn thành đơn
 
-> Sau khi nhân viên phục vụ xong, vé chuyển sang trạng thái **Hoàn thành** và khách có thể xem lại đơn của mình.
->
-> Từ lúc quét QR đến lúc hoàn thành, khách có thể theo dõi lượt của mình ngay trong LINE. Cửa hàng cũng dễ quản lý lượt và phục vụ khách hơn ạ.
+> Khi phục vụ xong, vé hiện **Hoàn thành**. Khách có thể xem lại đơn trên vé.
 
 ## Slide 4 · Các chức năng chính và giao diện vận hành
 
-*Khoảng 1 phút*
+*Khoảng 30–45 giây*
 
 *[Chỉ vào các ô bên trái.]*
 
-> Vừa rồi, mọi người đã thấy khách đặt lượt qua LINE. Bây giờ, em xin giới thiệu những chức năng mà hệ thống hỗ trợ để cửa hàng vận hành quy trình đó.
+> Mỗi mã tiếp nhận gắn với một đơn hàng. Hệ thống giữ số lượng món đã đặt.
 >
-> Khi khách xác nhận đặt lượt, hệ thống gắn **uketsuke bangō**, tức mã tiếp nhận, với đơn hàng và giữ số lượng món đã đặt. Nhân viên xử lý lượt tại quầy, còn khách có thể theo dõi trạng thái trên điện thoại và nhận tin nhắn qua LINE khi đến lượt. Hệ thống cũng hỗ trợ thanh toán demo và giao diện tiếng Nhật, tiếng Việt, tiếng Anh.
+> Giao diện có ba ngôn ngữ và hỗ trợ thanh toán demo.
 
 *[Bấm vào ảnh bên phải và lướt qua các trang.]*
 
-> Đây là một số màn hình thực tế. Chủ doanh nghiệp xem kết quả theo chi nhánh và quản lý danh mục món. Quản lý chi nhánh theo dõi hoạt động và quản lý mã QR dùng để khách bắt đầu đặt lượt. Còn trên màn hình nhân viên, khi mở một mã tiếp nhận, nhân viên thấy ngay khách đã đặt món gì và lượt đang ở trạng thái nào.
+> Chủ doanh nghiệp quản lý danh mục món. Quản lý chi nhánh theo dõi hoạt động và quản lý mã QR. Nhân viên mở mã tiếp nhận để xem đơn và trạng thái lượt.
 
 ## Slide 5 · Kiến trúc hệ thống
 
-*Khoảng 1 phút*
+*Khoảng 30–45 giây*
 
 *[Đi theo sơ đồ từ giao diện xuống backend, rồi sang nhánh gửi thông báo LINE.]*
 
-> Hệ thống được tổ chức thành ba phần chính: **giao diện người dùng, xử lý nghiệp vụ và gửi thông báo**.
+> Giao diện dùng **React**. Khách mở qua LINE LIFF. Nhân viên và quản lý dùng trình duyệt.
 >
-> Giao diện dùng **React**. Khách truy cập qua LINE LIFF, còn nhân viên và quản lý sử dụng trên trình duyệt. Các giao diện dùng chung một backend **Express viết bằng TypeScript**. Backend được chia thành các module nghiệp vụ như tiếp nhận, đơn hàng, tồn kho và thanh toán.
+> Backend dùng **Express và TypeScript**. Dữ liệu được lưu trong **PostgreSQL**.
 >
-> **PostgreSQL** là nơi lưu trạng thái chính thức của hệ thống. Khi một lượt thay đổi, giao diện nhận tín hiệu qua **SSE**, rồi gọi lại **REST API** để lấy trạng thái mới nhất.
->
-> Riêng với thông báo LINE, yêu cầu gửi được lưu cùng thay đổi nghiệp vụ trong PostgreSQL. Sau khi dữ liệu được lưu thành công, **Redis và BullMQ** điều phối công việc cho một tiến trình riêng để gửi tin nhắn qua LINE. Vì vậy, việc gửi tin có thể diễn ra sau mà quá trình xử lý tại quầy vẫn tiếp tục.
->
-> Từ kiến trúc này, em xin chuyển sang ba bài toán kỹ thuật mà em tập trung giải quyết.
+> **Redis và BullMQ** chuyển yêu cầu gửi tin LINE cho một tiến trình riêng.
 
 ## Slide 6 · Ba bài toán kỹ thuật chính
 
-*Khoảng 1 phút 30 giây*
+*Khoảng 35–45 giây*
 
 *[Chỉ lần lượt vào ba khối trên slide.]*
 
-> **Bài toán thứ nhất là tính nhất quán của dữ liệu.** Khi khách xác nhận đặt lượt, hệ thống cấp **uketsuke bangō**, tạo đơn và giữ tồn kho trong cùng một giao dịch. Ví dụ, nếu hai khách cùng đặt món cuối cùng, hệ thống kiểm tra lại tồn kho để chỉ một người đặt thành công. Yêu cầu còn lại sẽ không để lại mã tiếp nhận hay đơn hàng dở dang.
+> **Thứ nhất, dữ liệu nhất quán.** Hệ thống cấp mã, tạo đơn và giữ tồn kho trong cùng một giao dịch. Nếu hai khách cùng đặt món cuối, chỉ một người đặt được.
 >
-> **Bài toán thứ hai là phân quyền theo phạm vi.** Khi nhân viên thao tác trên một lượt, backend kiểm tra người đó thuộc doanh nghiệp, chi nhánh và quầy tiếp nhận nào. Thao tác chỉ được thực hiện nếu lượt đó nằm trong phạm vi được giao.
+> **Thứ hai, phân quyền.** Máy chủ chỉ cho nhân viên xử lý lượt ở chi nhánh và quầy được giao.
 >
-> **Bài toán thứ ba là độ tin cậy của thông báo.** Nếu LINE gặp lỗi tạm thời, yêu cầu gửi tin đã được lưu trong **outbox** nên hệ thống có thể thử gửi lại. Mỗi sự kiện có một mã riêng để tránh tạo trùng yêu cầu thông báo. Trong thời gian đó, nhân viên vẫn có thể tiếp tục phục vụ tại quầy.
+> **Thứ ba, thông báo.** Hệ thống lưu yêu cầu gửi tin trong **outbox**. Nếu LINE gặp lỗi tạm thời, hệ thống sẽ thử gửi lại.
 
 ## Slide 7 · Hệ thống vận hành thế nào khi có sự cố?
 
-*Khoảng 1 phút*
+*Khoảng 30–40 giây*
 
-> Ở slide này, em xin nói ngắn về những gì khách và nhân viên sẽ thấy khi có sự cố.
+> Nếu mất cập nhật trực tiếp, ứng dụng tự lấy trạng thái từ máy chủ định kỳ.
 >
-> Nếu kết nối cập nhật trực tiếp bị gián đoạn, ứng dụng sẽ định kỳ lấy lại trạng thái mới nhất từ máy chủ. Khách vẫn có thể mở vé điện tử để kiểm tra mình đang ở đâu trong hàng chờ.
+> Nếu tin LINE đến chậm, khách vẫn xem được vé. Nhân viên vẫn phục vụ bình thường.
 >
-> Nếu tin nhắn LINE đến chậm, nhân viên vẫn có thể tiếp tục phục vụ tại quầy. Trạng thái của lượt đã được lưu, nên khách có thể xem ngay trên vé điện tử. Với thanh toán, hệ thống chỉ ghi nhận đã trả khi máy chủ xác minh kết quả.
+> Hệ thống chỉ ghi nhận đã thanh toán sau khi máy chủ xác minh.
 >
-> Em cũng đã kiểm thử các tình huống như hai khách đặt cùng lúc và tiến trình gửi tin khởi động lại. Bây giờ, em xin mời mọi người trực tiếp trải nghiệm phần tiếp nhận trên điện thoại ạ.
+> Bây giờ, em mời mọi người thử lấy số trên điện thoại ạ.
 
 ## Slide 8 · Demo trực tiếp
 
