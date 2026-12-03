@@ -159,6 +159,7 @@ document.addEventListener('DOMContentLoaded', () => {
       `;
 
       viewport.innerHTML = slidesHtml + indicatorHtml;
+      if (progressBar) viewport.appendChild(progressBar);
     }
 
     // Refresh slide element list

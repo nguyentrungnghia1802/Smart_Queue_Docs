@@ -56,7 +56,7 @@ window.PRESENTATION_CONFIG_JA = {
       title: "LINE Smart Queue Assistant",
       subtitle: "LINE連携スマート順番待ち＆現場運用プラットフォーム",
       bodyHtml: `
-        <div class="content-text" style="gap: 12px;">
+        <div class="content-text" style="gap: 14px;">
           <!-- Dedicated Website Link Card (Separated) -->
           <div style="display: inline-flex; align-items: center; background: #ffffff; border: 1.5px solid #c2eed3; border-radius: 999px; padding: 6px 16px; box-shadow: 0 4px 14px rgba(6,199,85,0.08); font-family: var(--font-family-code); font-size: 13px; font-weight: 700; width: fit-content;">
             <span style="color: #475569; margin-right: 6px;">🌐 Website:</span>
@@ -64,7 +64,7 @@ window.PRESENTATION_CONFIG_JA = {
           </div>
 
           <!-- System Design & Live Demo Card -->
-          <div style="background: linear-gradient(135deg, rgb(233 250 240 / 0.95), rgb(255 255 255 / 0.8)); border: 1.5px solid var(--line-green); border-radius: 16px; padding: 14px 18px; box-shadow: var(--shadow-sm);">
+          <div style="background: linear-gradient(135deg, rgb(233 250 240 / 0.95), rgb(255 255 255 / 0.8)); border: 1.5px solid var(--line-green); border-radius: 16px; padding: 16px 20px; box-shadow: var(--shadow-sm);">
             <div style="display: inline-block; padding: 2px 8px; border-radius: 6px; background: var(--line-green); color: #062b19; font-size: 11px; font-weight: 800; text-transform: uppercase; letter-spacing: 0.05em; margin-bottom: 6px;">
               System Design &amp; Live Demo
             </div>
@@ -73,20 +73,20 @@ window.PRESENTATION_CONFIG_JA = {
             </div>
           </div>
           <div style="display: grid; grid-template-columns: repeat(3, 1fr); gap: 10px;">
-            <div class="feature-card" style="padding: 12px 14px; gap: 4px; border-top: 3px solid var(--line-green);">
+            <div class="feature-card accent-top" style="padding: 14px; gap: 4px; --card-accent: var(--line-green);">
               <div style="font-size: 16px;">📱</div>
               <h3 style="font-size: 13px; color: var(--brand-ink);">LINE完結の受付体験</h3>
-              <p style="font-size: 11px; line-height: 1.35;">支店QRスキャンでLIFF即時起動。専用アプリ不要。</p>
+              <p style="font-size: 11.5px; line-height: 1.4;">支店QRスキャンでLIFF即時起動。専用アプリ不要。</p>
             </div>
-            <div class="feature-card" style="padding: 12px 14px; gap: 4px; border-top: 3px solid #3B82F6;">
+            <div class="feature-card accent-top" style="padding: 14px; gap: 4px; --card-accent: #3B82F6;">
               <div style="font-size: 16px;">🐘</div>
               <h3 style="font-size: 13px; color: #1e3a8a;">PostgreSQL (確定データ)</h3>
-              <p style="font-size: 11px; line-height: 1.35;">ACIDトランザクション＆Outboxで二重受付を完全防止。</p>
+              <p style="font-size: 11.5px; line-height: 1.4;">ACIDトランザクション＆Outboxで二重受付を完全防止。</p>
             </div>
-            <div class="feature-card" style="padding: 12px 14px; gap: 4px; border-top: 3px solid #8B5CF6;">
+            <div class="feature-card accent-top" style="padding: 14px; gap: 4px; --card-accent: #8B5CF6;">
               <div style="font-size: 16px;">🔔</div>
               <h3 style="font-size: 13px; color: #4c1d95;">高信頼プッシュ配信</h3>
-              <p style="font-size: 11px; line-height: 1.35;">呼出・対応・完了時にMessaging APIでリアルタイム通知。</p>
+              <p style="font-size: 11.5px; line-height: 1.4;">呼出・対応・完了時にMessaging APIでリアルタイム通知。</p>
             </div>
           </div>
         </div>
@@ -108,15 +108,15 @@ window.PRESENTATION_CONFIG_JA = {
       subtitle: "受付付近での待機から、LINEによるデジタル順番待ち体験へ",
       bodyHtml: `
         <div class="content-text" style="gap: 14px;">
-          <div class="feature-card" style="border-left: 4px solid #EF4444; padding: 14px 18px;">
+          <div class="feature-card accent-left" style="--card-accent: #EF4444; padding: 14px 18px 14px 20px;">
             <h3 style="color: #DC2626; font-size: 15px; margin-bottom: 2px;">🚶‍♂️ 受付付近での拘束</h3>
             <p style="font-size: 13px; color: var(--ink-soft); line-height: 1.45;">発券後に待合エリア待機を余儀なくされ、自由な行動や買い回りが制限される。</p>
           </div>
-          <div class="feature-card" style="border-left: 4px solid #F59E0B; padding: 14px 18px;">
+          <div class="feature-card accent-left" style="--card-accent: #F59E0B; padding: 14px 18px 14px 20px;">
             <h3 style="color: #D97706; font-size: 15px; margin-bottom: 2px;">⏳ 待ち時間・順序の不透明さ</h3>
             <p style="font-size: 13px; color: var(--ink-soft); line-height: 1.45;">目安待ち時間（ETA）や前方人数の情報がなく、呼出し時期が読めない不安。</p>
           </div>
-          <div class="feature-card" style="border-left: 4px solid #3B82F6; padding: 14px 18px;">
+          <div class="feature-card accent-left" style="--card-accent: #3B82F6; padding: 14px 18px 14px 20px;">
             <h3 style="color: #2563EB; font-size: 15px; margin-bottom: 2px;">店舗が顧客を失うリスクが高まる</h3>
             <p style="font-size: 13px; color: var(--ink-soft); line-height: 1.45;">待ちくたびれたお客様が、順番が来る前に帰ってしまう。</p>
           </div>
@@ -126,7 +126,7 @@ window.PRESENTATION_CONFIG_JA = {
         </div>
         <div class="media-container">
           <div class="browser-frame interactive-trigger" id="problem-gallery-trigger" title="クリックで3枚の現場写真を拡大表示">
-            <div class="browser-content">
+            <div class="browser-content photo-cover">
               <img src="../images/slide/slide-02/waiting.jpg" alt="店舗での順番待ち課題">
             </div>
           </div>
@@ -160,7 +160,7 @@ window.PRESENTATION_CONFIG_JA = {
           <!-- 2 Swimlanes -->
           <div style="display: flex; flex-direction: column; gap: 10px;">
             <!-- Lane 1: Customer -->
-            <div class="feature-card" style="border-left: 4px solid var(--line-green); padding: 12px 16px;">
+            <div class="feature-card accent-left" style="--card-accent: var(--line-green); padding: 12px 16px 12px 18px;">
               <div style="display: flex; align-items: center; gap: 8px; margin-bottom: 8px;">
                 <span class="badge badge-green" style="font-size: 11px;">顧客レーン (Customer)</span>
                 <strong style="color: var(--brand-ink); font-size: 14px;">LINE上の顧客体験</strong>
@@ -186,7 +186,7 @@ window.PRESENTATION_CONFIG_JA = {
             </div>
 
             <!-- Lane 2: Staff -->
-            <div class="feature-card" style="border-left: 4px solid #3B82F6; padding: 12px 16px;">
+            <div class="feature-card accent-left" style="--card-accent: #3B82F6; padding: 12px 16px 12px 18px;">
               <div style="display: flex; align-items: center; gap: 8px; margin-bottom: 8px;">
                 <span class="badge" style="background: #e0f2fe; color: #0369a1; border-color: rgba(3,105,161,0.2); font-size: 11px;">店舗レーン (Staff)</span>
                 <strong style="color: #0369a1; font-size: 14px;">現場スタッフの受付管理</strong>
@@ -291,62 +291,62 @@ window.PRESENTATION_CONFIG_JA = {
       title: "シンプルな顧客体験、堅牢なバックエンド設計",
       subtitle: "TypeScript Modular Monolith、PostgreSQLによる確実な状態管理、非同期Outbox配信",
       bodyHtml: `
-        <div style="display: grid; grid-template-columns: 1.45fr 1fr; gap: 18px; width: 100%; align-items: center;">
+        <div style="display: grid; grid-template-columns: 1.4fr 1fr; gap: 20px; width: 100%; align-items: stretch;">
           
           <!-- Left: Structure & Pipeline Cards -->
-          <div style="display: flex; flex-direction: column; gap: 8px;">
+          <div style="display: flex; flex-direction: column; justify-content: space-between; gap: 8px;">
             <!-- Tier 1: Client -->
-            <div class="feature-card" style="padding: 10px 14px; gap: 2px; border-left: 4px solid #38bdf8;">
+            <div class="feature-card accent-left" style="padding: 14px 18px 14px 20px; gap: 4px; --card-accent: #38bdf8;">
               <div style="display: flex; align-items: center; justify-content: space-between;">
-                <strong style="color: var(--brand-ink); font-size: 13px;">📱 💻 クライアント層 (Client Tier)</strong>
-                <span class="badge" style="font-size: 9px;">React SPA</span>
+                <strong style="color: var(--brand-ink); font-size: 14px;">📱 💻 クライアント層 (Client Tier)</strong>
+                <span class="badge" style="font-size: 10px;">React SPA</span>
               </div>
-              <p style="font-size: 11px; color: var(--ink-soft); line-height: 1.35;">LINE LIFF (モバイル) ＋ Web (デスクトップ)</p>
+              <p style="font-size: 12px; color: var(--ink-soft); line-height: 1.4;">LINE LIFF (モバイル) ＋ Web (デスクトップ)</p>
             </div>
 
             <!-- Connector 1 -->
-            <div style="text-align: center; color: var(--brand-deep); font-size: 10px; font-family: var(--font-family-code); font-weight: 700;">
+            <div style="text-align: center; color: var(--brand-deep); font-size: 11px; font-family: var(--font-family-code); font-weight: 700;">
               ↓ HTTPS (REST APIs ＋ Server-Sent Events / SSE) ↓
             </div>
 
             <!-- Tier 2: Monolith API -->
-            <div class="feature-card" style="padding: 10px 14px; gap: 2px; border-left: 4px solid var(--line-green);">
+            <div class="feature-card accent-left" style="padding: 14px 18px 14px 20px; gap: 4px; --card-accent: var(--line-green);">
               <div style="display: flex; align-items: center; justify-content: space-between;">
-                <strong style="color: var(--brand-deep); font-size: 13px;">⚙️ バックエンドAPI (Express Monolith)</strong>
-                <span class="badge badge-green" style="font-size: 9px;">Core Backend</span>
+                <strong style="color: var(--brand-deep); font-size: 14px;">⚙️ バックエンドAPI (Express Monolith)</strong>
+                <span class="badge badge-green" style="font-size: 10px;">Core Backend</span>
               </div>
-              <p style="font-size: 11px; color: var(--ink-soft); line-height: 1.35;">ACIDトランザクション • 認可ガード • Durable Outbox生成</p>
+              <p style="font-size: 12px; color: var(--ink-soft); line-height: 1.4;">ACIDトランザクション • 認可ガード • Durable Outbox生成</p>
             </div>
 
             <!-- Connector 2 -->
-            <div style="text-align: center; color: var(--brand-deep); font-size: 10px; font-family: var(--font-family-code); font-weight: 700;">
+            <div style="text-align: center; color: var(--brand-deep); font-size: 11px; font-family: var(--font-family-code); font-weight: 700;">
               ↓ DBコミット＆Outbox書込 ｜ 非同期ディスパッチ ↓
             </div>
 
             <!-- Tier 3: Storage & Delivery -->
-            <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 8px;">
-              <div class="feature-card" style="padding: 9px 12px; gap: 2px; border-left: 3px solid #6366f1;">
-                <strong style="color: #3730a3; font-size: 12px;">🐘 PostgreSQL</strong>
-                <p style="font-size: 10px; color: #4338ca; line-height: 1.3;">唯一の確定データ (Queues, Orders, Outbox)</p>
+            <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 10px;">
+              <div class="feature-card accent-left" style="padding: 12px 14px 12px 16px; gap: 4px; --card-accent: #6366f1;">
+                <strong style="color: #3730a3; font-size: 13px;">🐘 PostgreSQL</strong>
+                <p style="font-size: 11px; color: #4338ca; line-height: 1.35;">唯一の確定データ (Queues, Orders, Outbox)</p>
               </div>
-              <div class="feature-card" style="padding: 9px 12px; gap: 2px; border-left: 3px solid #10b981;">
-                <strong style="color: #065f46; font-size: 12px;">⚡ LINEワーカー</strong>
-                <p style="font-size: 10px; color: #047857; line-height: 1.3;">BullMQ ➔ LINE Messaging API</p>
+              <div class="feature-card accent-left" style="padding: 12px 14px 12px 16px; gap: 4px; --card-accent: #10b981;">
+                <strong style="color: #065f46; font-size: 13px;">⚡ LINEワーカー</strong>
+                <p style="font-size: 11px; color: #047857; line-height: 1.35;">BullMQ ➔ LINE Messaging API</p>
               </div>
             </div>
           </div>
 
           <!-- Right: Architecture Geometric Shape Diagram & Principles -->
-          <div style="display: flex; flex-direction: column; gap: 8px;">
+          <div style="display: flex; flex-direction: column; justify-content: space-between; gap: 8px;">
             <!-- Shape Illustration Block -->
             <div class="architecture-diagram">
               <img src="../images/slide/05-arch-shapes.svg" alt="Web・LIFF、Express API、PostgreSQL、LINEワーカーの構成図">
             </div>
 
             <!-- Redis Coordination Card -->
-            <div class="feature-card" style="padding: 9px 12px; gap: 2px; border-left: 3px solid #ef4444;">
-              <strong style="color: #b91c1c; font-size: 12px;">🔴 Redis 協調レイヤー</strong>
-              <p style="font-size: 10px; color: var(--ink-soft); line-height: 1.35;">BullMQジョブキュー • SSE用Pub/Sub • 短期キャッシュ</p>
+            <div class="feature-card accent-left" style="padding: 10px 14px 10px 16px; gap: 2px; --card-accent: #ef4444;">
+              <strong style="color: #b91c1c; font-size: 12.5px;">🔴 Redis 協調レイヤー</strong>
+              <p style="font-size: 11px; color: var(--ink-soft); line-height: 1.35;">BullMQジョブキュー • SSE用Pub/Sub • 短期キャッシュ</p>
             </div>
 
             <!-- Principle 1 -->
@@ -373,76 +373,76 @@ window.PRESENTATION_CONFIG_JA = {
       title: "注力した3つの技術課題",
       subtitle: "データ整合性、認可境界、高信頼な非同期配信",
       bodyHtml: `
-        <div style="display: grid; grid-template-columns: repeat(3, 1fr); gap: 14px; width: 100%;">
+        <div style="display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; width: 100%; height: 100%;">
           
           <!-- Card 1: Transactional Correctness -->
-          <div class="feature-card" style="border-top: 4px solid var(--line-green); padding: 14px 16px; display: flex; flex-direction: column; justify-content: space-between; gap: 8px;">
-            <div style="display: flex; flex-direction: column; gap: 4px;">
+          <div class="feature-card accent-top" style="--card-accent: var(--line-green); padding: 18px 20px; display: flex; flex-direction: column; justify-content: space-between; gap: 12px;">
+            <div style="display: flex; flex-direction: column; gap: 6px;">
               <div style="display: flex; align-items: center; justify-content: space-between;">
                 <span class="badge badge-green" style="font-size: 11px;">技術課題 01</span>
-                <span style="font-size: 16px;">🔒</span>
+                <span style="font-size: 18px;">🔒</span>
               </div>
-              <h3 style="font-size: 14px; color: var(--brand-ink); line-height: 1.3;">1. トランザクション整合性</h3>
-              <div style="font-size: 11px; font-weight: 700; color: var(--brand-deep);">発券 ＋ 注文 ＋ 在庫引当 ＋ 決済連動</div>
-              <p style="font-size: 11px; color: var(--ink-soft); line-height: 1.4;">
+              <h3 style="font-size: 15px; color: var(--brand-ink); line-height: 1.35;">1. トランザクション整合性</h3>
+              <div style="font-size: 12px; font-weight: 700; color: var(--brand-deep);">発券 ＋ 注文 ＋ 在庫引当 ＋ 決済連動</div>
+              <p style="font-size: 12.5px; color: var(--ink-soft); line-height: 1.5;">
                 チケット発行・注文明細・在庫引当を単一のACIDトランザクション内で不可分に処理。行ロックで過剰引当を防止。
               </p>
             </div>
             
             <!-- Shape Illustration 1 -->
-            <div style="width: 100%; height: 76px; display: flex; align-items: center; justify-content: center;">
+            <div style="flex: 1; min-height: 130px; max-height: 185px; width: 100%; display: flex; align-items: center; justify-content: center; background: #ffffff; border: 1px solid #e2eee7; border-radius: 12px; padding: 12px;">
               <img src="../images/slide/06-shape-transaction.svg" alt="トランザクション図" style="width: 100%; height: 100%; object-fit: contain;">
             </div>
 
-            <div style="background: rgba(6, 199, 85, 0.08); border: 1px dashed rgba(6, 199, 85, 0.3); border-radius: 8px; padding: 5px 8px; font-size: 10px; font-family: var(--font-family-code); color: var(--brand-ink); text-align: center;">
+            <div style="background: rgba(6, 199, 85, 0.08); border: 1px dashed rgba(6, 199, 85, 0.35); border-radius: 8px; padding: 7px 10px; font-size: 11px; font-family: var(--font-family-code); color: var(--brand-ink); text-align: center;">
               ACIDトランザクション • 行ロック • 制約
             </div>
           </div>
 
           <!-- Card 2: Authorization Boundaries -->
-          <div class="feature-card" style="border-top: 4px solid #3B82F6; padding: 14px 16px; display: flex; flex-direction: column; justify-content: space-between; gap: 8px;">
-            <div style="display: flex; flex-direction: column; gap: 4px;">
+          <div class="feature-card accent-top" style="--card-accent: #3B82F6; padding: 18px 20px; display: flex; flex-direction: column; justify-content: space-between; gap: 12px;">
+            <div style="display: flex; flex-direction: column; gap: 6px;">
               <div style="display: flex; align-items: center; justify-content: space-between;">
                 <span class="badge" style="background: #e0f2fe; color: #0369a1; border-color: rgba(3,105,161,0.2); font-size: 11px;">技術課題 02</span>
-                <span style="font-size: 16px;">🛡️</span>
+                <span style="font-size: 18px;">🛡️</span>
               </div>
-              <h3 style="font-size: 14px; color: #1e3a8a; line-height: 1.3;">2. 認可境界とスコープ分離</h3>
-              <div style="font-size: 11px; font-weight: 700; color: #1d4ed8;">事業者 (Org) ➔ 店舗 ➔ 担当キュー</div>
-              <p style="font-size: 11px; color: var(--ink-soft); line-height: 1.4;">
+              <h3 style="font-size: 15px; color: #1e3a8a; line-height: 1.35;">2. 認可境界とスコープ分離</h3>
+              <div style="font-size: 12px; font-weight: 700; color: #1d4ed8;">事業者 (Org) ➔ 店舗 ➔ 担当キュー</div>
+              <p style="font-size: 12.5px; color: var(--ink-soft); line-height: 1.5;">
                 ブラウザからのIDを過信せず、認証セッションとDBから権限スコープを再導出。スタッフは担当キューのみ操作。
               </p>
             </div>
 
             <!-- Shape Illustration 2 -->
-            <div style="width: 100%; height: 76px; display: flex; align-items: center; justify-content: center;">
+            <div style="flex: 1; min-height: 130px; max-height: 185px; width: 100%; display: flex; align-items: center; justify-content: center; background: #ffffff; border: 1px solid #dbeafe; border-radius: 12px; padding: 12px;">
               <img src="../images/slide/06-shape-auth.svg" alt="認可境界図" style="width: 100%; height: 100%; object-fit: contain;">
             </div>
 
-            <div style="background: rgba(59, 130, 246, 0.08); border: 1px dashed rgba(59, 130, 246, 0.3); border-radius: 8px; padding: 5px 8px; font-size: 10px; font-family: var(--font-family-code); color: #1e40af; text-align: center;">
+            <div style="background: rgba(59, 130, 246, 0.08); border: 1px dashed rgba(59, 130, 246, 0.35); border-radius: 8px; padding: 7px 10px; font-size: 11px; font-family: var(--font-family-code); color: #1e40af; text-align: center;">
               ブラウザIDは選択肢、権限はサーバー判定
             </div>
           </div>
 
           <!-- Card 3: Reliable Async Delivery -->
-          <div class="feature-card" style="border-top: 4px solid #8B5CF6; padding: 14px 16px; display: flex; flex-direction: column; justify-content: space-between; gap: 8px;">
-            <div style="display: flex; flex-direction: column; gap: 4px;">
+          <div class="feature-card accent-top" style="--card-accent: #8B5CF6; padding: 18px 20px; display: flex; flex-direction: column; justify-content: space-between; gap: 12px;">
+            <div style="display: flex; flex-direction: column; gap: 6px;">
               <div style="display: flex; align-items: center; justify-content: space-between;">
                 <span class="badge" style="background: #f3e8ff; color: #6b21a8; border-color: rgba(107,33,168,0.2); font-size: 11px;">技術課題 03</span>
-                <span style="font-size: 16px;">📬</span>
+                <span style="font-size: 18px;">📬</span>
               </div>
-              <h3 style="font-size: 14px; color: #4c1d95; line-height: 1.3;">3. 高信頼な非同期配信</h3>
-              <div style="font-size: 11px; font-weight: 700; color: #6d28d9;">永続化Outbox ➔ BullMQ ➔ LINE API</div>
-              <p style="font-size: 11px; color: var(--ink-soft); line-height: 1.4;">
+              <h3 style="font-size: 15px; color: #4c1d95; line-height: 1.35;">3. 高信頼な非同期配信</h3>
+              <div style="font-size: 12px; font-weight: 700; color: #6d28d9;">永続化Outbox ➔ BullMQ ➔ LINE API</div>
+              <p style="font-size: 12.5px; color: var(--ink-soft); line-height: 1.5;">
                 業務確定と通知送信を分離。Outbox意図を永続化し、冪等キーを用いた指数バックオフ付きリトライにより安全に配信。
               </p>
             </div>
 
             <!-- Shape Illustration 3 -->
-            <div style="width: 100%; height: 76px; display: flex; align-items: center; justify-content: center;">
+            <div style="flex: 1; min-height: 130px; max-height: 185px; width: 100%; display: flex; align-items: center; justify-content: center; background: #ffffff; border: 1px solid #ede9fe; border-radius: 12px; padding: 12px;">
               <img src="../images/slide/06-shape-outbox.svg" alt="非同期配信図" style="width: 100%; height: 100%; object-fit: contain;">
             </div>
 
-            <div style="background: rgba(139, 92, 246, 0.08); border: 1px dashed rgba(139, 92, 246, 0.3); border-radius: 8px; padding: 5px 8px; font-size: 10px; font-family: var(--font-family-code); color: #5b21b6; text-align: center;">
+            <div style="background: rgba(139, 92, 246, 0.08); border: 1px dashed rgba(139, 92, 246, 0.35); border-radius: 8px; padding: 7px 10px; font-size: 11px; font-family: var(--font-family-code); color: #5b21b6; text-align: center;">
               業務確定後の安全なリトライ＆重複防止
             </div>
           </div>
@@ -458,42 +458,42 @@ window.PRESENTATION_CONFIG_JA = {
       title: "ハッピーパスだけでは終わらせない設計",
       subtitle: "障害発生時にも業務状態を守り、安全に機能縮退（Graceful Degradation）する仕組み",
       bodyHtml: `
-        <div class="content-text" style="gap: 10px;">
+        <div class="content-text" style="gap: 12px;">
           <!-- Core Statement Highlight -->
-          <div style="background: linear-gradient(135deg, #0b4b2d, #08713d); color: #ffffff; border-radius: 12px; padding: 10px 16px; box-shadow: var(--shadow-sm); font-size: 14px; font-weight: 750;">
+          <div style="background: linear-gradient(135deg, #0b4b2d, #08713d); color: #ffffff; border-radius: 12px; padding: 12px 18px; box-shadow: var(--shadow-sm); font-size: 14px; font-weight: 750;">
             “障害時は機能縮退にとどめ、業務データを絶対に破壊しない”
           </div>
 
           <!-- 6 Spacious Bullet Cards Grid (2 columns x 3 rows) -->
-          <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 8px;">
-            <div class="feature-card" style="padding: 8px 12px; gap: 2px;">
-              <div style="font-weight: 750; font-size: 12px; color: var(--brand-deep);">🐘 PostgreSQL (ACID保証)</div>
-              <p style="font-size: 11px; color: var(--ink-soft); line-height: 1.35;">業務状態の唯一の確定元として厳格保護</p>
+          <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 10px;">
+            <div class="feature-card" style="padding: 10px 14px; gap: 3px;">
+              <div style="font-weight: 750; font-size: 12.5px; color: var(--brand-deep);">🐘 PostgreSQL (ACID保証)</div>
+              <p style="font-size: 11.5px; color: var(--ink-soft); line-height: 1.4;">業務状態の唯一の確定元として厳格保護</p>
             </div>
-            <div class="feature-card" style="padding: 8px 12px; gap: 2px;">
-              <div style="font-weight: 750; font-size: 12px; color: var(--brand-deep);">⚡ SSE リアルタイム無効化</div>
-              <p style="font-size: 11px; color: var(--ink-soft); line-height: 1.35;">更新トリガー通知 ＋ REST最新取得</p>
+            <div class="feature-card" style="padding: 10px 14px; gap: 3px;">
+              <div style="font-weight: 750; font-size: 12.5px; color: var(--brand-deep);">⚡ SSE リアルタイム無効化</div>
+              <p style="font-size: 11.5px; color: var(--ink-soft); line-height: 1.4;">更新トリガー通知 ＋ REST最新取得</p>
             </div>
-            <div class="feature-card" style="padding: 8px 12px; gap: 2px;">
-              <div style="font-weight: 750; font-size: 12px; color: var(--brand-deep);">🔄 REST自動フォールバック</div>
-              <p style="font-size: 11px; color: var(--ink-soft); line-height: 1.35;">SSE切断時は短周期ポーリングへ自動移行</p>
+            <div class="feature-card" style="padding: 10px 14px; gap: 3px;">
+              <div style="font-weight: 750; font-size: 12.5px; color: var(--brand-deep);">🔄 REST自動フォールバック</div>
+              <p style="font-size: 11.5px; color: var(--ink-soft); line-height: 1.4;">SSE切断時は短周期ポーリングへ自動移行</p>
             </div>
-            <div class="feature-card" style="padding: 8px 12px; gap: 2px;">
-              <div style="font-weight: 750; font-size: 12px; color: var(--brand-deep);">📬 LINE通信障害の隔離</div>
-              <p style="font-size: 11px; color: var(--ink-soft); line-height: 1.35;">外部APIエラーで店頭の受付・発券を止めない設計</p>
+            <div class="feature-card" style="padding: 10px 14px; gap: 3px;">
+              <div style="font-weight: 750; font-size: 12.5px; color: var(--brand-deep);">📬 LINE通信障害の隔離</div>
+              <p style="font-size: 11.5px; color: var(--ink-soft); line-height: 1.4;">外部APIエラーで店頭の受付・発券を止めない設計</p>
             </div>
-            <div class="feature-card" style="padding: 8px 12px; gap: 2px;">
-              <div style="font-weight: 750; font-size: 12px; color: var(--brand-deep);">🔒 サーバー決済検証</div>
-              <p style="font-size: 11px; color: var(--ink-soft); line-height: 1.35;">クライアント単独の決済完了宣言不許可</p>
+            <div class="feature-card" style="padding: 10px 14px; gap: 3px;">
+              <div style="font-weight: 750; font-size: 12.5px; color: var(--brand-deep);">🔒 サーバー決済検証</div>
+              <p style="font-size: 11.5px; color: var(--ink-soft); line-height: 1.4;">クライアント単独の決済完了宣言不許可</p>
             </div>
-            <div class="feature-card" style="padding: 8px 12px; gap: 2px;">
-              <div style="font-weight: 750; font-size: 12px; color: var(--brand-deep);">🧪 自動検証＆リハーサル</div>
-              <p style="font-size: 11px; color: var(--ink-soft); line-height: 1.35;">CI / E2E / マイグレーション / 復旧検証</p>
+            <div class="feature-card" style="padding: 10px 14px; gap: 3px;">
+              <div style="font-weight: 750; font-size: 12.5px; color: var(--brand-deep);">🧪 自動検証＆リハーサル</div>
+              <p style="font-size: 11.5px; color: var(--ink-soft); line-height: 1.4;">CI / E2E / マイグレーション / 復旧検証</p>
             </div>
           </div>
         </div>
         <div class="media-container" style="flex-direction: column; align-items: center;">
-          <div class="browser-frame" style="height: 350px;">
+          <div class="browser-frame">
             <div class="browser-content">
               <img src="../images/slide/07-reliability-monitoring.png" alt="スタッフ受付ワークスペース">
             </div>
@@ -513,21 +513,21 @@ window.PRESENTATION_CONFIG_JA = {
       subtitle: "スマホのカメラまたはLINEでQRコードを読み取り、実際の順番待ちに参加してください",
       bodyHtml: `
         <!-- Giant Clean QR Card (Left Side) -->
-        <div class="interactive-trigger" id="qr-card-trigger" title="クリックでQRコードを最大化表示" style="display: flex; flex-direction: column; align-items: center; justify-content: center; background: #ffffff; border: 2px solid var(--line-green); border-radius: 22px; padding: 14px 20px; box-shadow: var(--shadow-md); cursor: pointer;">
-          <div style="display: flex; align-items: center; justify-content: space-between; width: 100%; margin-bottom: 6px;">
+        <div class="interactive-trigger" id="qr-card-trigger" title="クリックでQRコードを最大化表示" style="display: flex; flex-direction: column; align-items: center; justify-content: center; background: #ffffff; border: 2px solid var(--line-green); border-radius: 22px; padding: 18px 24px; width: fit-content; margin: 0 auto; box-shadow: var(--shadow-md); cursor: pointer;">
+          <div style="display: flex; align-items: center; justify-content: space-between; width: 100%; gap: 16px; margin-bottom: 10px;">
             <span style="font-weight: 800; font-size: 13px; color: #08713d; text-transform: uppercase; letter-spacing: 0.04em;">📍 東京本店 (うどん慎)</span>
             <span class="badge badge-green" style="font-size: 10px;">🔍 拡大表示</span>
           </div>
           
           <!-- Crisp High-Contrast Vector QR SVG -->
-          <div style="background: #ffffff; padding: 6px; border-radius: 14px; width: 270px; height: 270px; display: flex; align-items: center; justify-content: center;">
+          <div style="background: #ffffff; padding: 6px; border-radius: 14px; width: 300px; height: 300px; display: flex; align-items: center; justify-content: center;">
             <img src="../images/slide/live-demo-qr.svg" alt="Live Demo QR Code" style="width: 100%; height: 100%; object-fit: contain;">
           </div>
         </div>
 
         <!-- 5 Steps & Live Instructions (Right Side) -->
-        <div class="content-text" style="gap: 10px;">
-          <div class="feature-card" style="border-left: 4px solid var(--line-green); padding: 12px 16px; gap: 6px;">
+        <div class="content-text" style="gap: 12px;">
+          <div class="feature-card accent-left" style="--card-accent: var(--line-green); padding: 16px 20px 16px 22px; gap: 8px;">
             <div style="font-weight: 800; font-size: 13px; color: var(--brand-ink); text-transform: uppercase; letter-spacing: 0.04em;">
               5ステップ体験フロー
             </div>

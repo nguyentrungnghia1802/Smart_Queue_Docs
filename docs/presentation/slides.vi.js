@@ -56,7 +56,7 @@ window.PRESENTATION_CONFIG_VI = {
       title: "LINE Smart Queue Assistant",
       subtitle: "Trải nghiệm xếp hàng thông minh & số hóa vận hành dịch vụ qua LINE",
       bodyHtml: `
-        <div class="content-text" style="gap: 12px;">
+        <div class="content-text" style="gap: 14px;">
           <!-- Dedicated Website Link Card (Separated) -->
           <div style="display: inline-flex; align-items: center; background: #ffffff; border: 1.5px solid #c2eed3; border-radius: 999px; padding: 6px 16px; box-shadow: 0 4px 14px rgba(6,199,85,0.08); font-family: var(--font-family-code); font-size: 13px; font-weight: 700; width: fit-content;">
             <span style="color: #475569; margin-right: 6px;">🌐 Website:</span>
@@ -64,7 +64,7 @@ window.PRESENTATION_CONFIG_VI = {
           </div>
 
           <!-- System Design & Live Demo Card -->
-          <div style="background: linear-gradient(135deg, rgb(233 250 240 / 0.95), rgb(255 255 255 / 0.8)); border: 1.5px solid var(--line-green); border-radius: 16px; padding: 14px 18px; box-shadow: var(--shadow-sm);">
+          <div style="background: linear-gradient(135deg, rgb(233 250 240 / 0.95), rgb(255 255 255 / 0.8)); border: 1.5px solid var(--line-green); border-radius: 16px; padding: 16px 20px; box-shadow: var(--shadow-sm);">
             <div style="display: inline-block; padding: 2px 8px; border-radius: 6px; background: var(--line-green); color: #062b19; font-size: 11px; font-weight: 800; text-transform: uppercase; letter-spacing: 0.05em; margin-bottom: 6px;">
               System Design &amp; Live Demo
             </div>
@@ -73,20 +73,20 @@ window.PRESENTATION_CONFIG_VI = {
             </div>
           </div>
           <div style="display: grid; grid-template-columns: repeat(3, 1fr); gap: 10px;">
-            <div class="feature-card" style="padding: 12px 14px; gap: 4px; border-top: 3px solid var(--line-green);">
+            <div class="feature-card accent-top" style="padding: 14px; gap: 4px; --card-accent: var(--line-green);">
               <div style="font-size: 16px;">📱</div>
               <h3 style="font-size: 13px; color: var(--brand-ink);">LINE-First Flow</h3>
-              <p style="font-size: 11px; line-height: 1.35; color: var(--text-muted);">Quét QR mở ngay LIFF, không cần cài đặt thêm ứng dụng ngoài.</p>
+              <p style="font-size: 11.5px; line-height: 1.4; color: var(--text-muted);">Quét QR mở ngay LIFF, không cần cài đặt thêm ứng dụng ngoài.</p>
             </div>
-            <div class="feature-card" style="padding: 12px 14px; gap: 4px; border-top: 3px solid #3B82F6;">
+            <div class="feature-card accent-top" style="padding: 14px; gap: 4px; --card-accent: #3B82F6;">
               <div style="font-size: 16px;">🐘</div>
               <h3 style="font-size: 13px; color: #1e3a8a;">PostgreSQL ACID</h3>
-              <p style="font-size: 11px; line-height: 1.35; color: var(--text-muted);">Authoritative state, Durable Outbox &amp; chống overbooking.</p>
+              <p style="font-size: 11.5px; line-height: 1.4; color: var(--text-muted);">Authoritative state, Durable Outbox &amp; chống overbooking.</p>
             </div>
-            <div class="feature-card" style="padding: 12px 14px; gap: 4px; border-top: 3px solid #8B5CF6;">
+            <div class="feature-card accent-top" style="padding: 14px; gap: 4px; --card-accent: #8B5CF6;">
               <div style="font-size: 16px;">🔔</div>
               <h3 style="font-size: 13px; color: #4c1d95;">Reliable Delivery</h3>
-              <p style="font-size: 11px; line-height: 1.35; color: var(--text-muted);">Thông báo gọi số, phục vụ &amp; hoàn tất tự động qua Messaging API.</p>
+              <p style="font-size: 11.5px; line-height: 1.4; color: var(--text-muted);">Thông báo gọi số, phục vụ &amp; hoàn tất tự động qua Messaging API.</p>
             </div>
           </div>
         </div>
@@ -108,15 +108,15 @@ window.PRESENTATION_CONFIG_VI = {
       subtitle: "Từ việc đứng chờ tại quầy → trải nghiệm hàng đợi số hóa qua LINE",
       bodyHtml: `
         <div class="content-text" style="gap: 14px;">
-          <div class="feature-card" style="border-left: 4px solid #EF4444; padding: 14px 18px;">
+          <div class="feature-card accent-left" style="--card-accent: #EF4444; padding: 14px 18px 14px 20px;">
             <h3 style="color: #DC2626; font-size: 15px; margin-bottom: 2px;">🚶‍♂️ Khách phải đứng gần quầy để chờ</h3>
             <p style="font-size: 13px; color: var(--ink-soft); line-height: 1.45;">Bị ràng buộc vị trí tại sảnh chờ, không thể tự do di chuyển hay tranh thủ làm việc khác.</p>
           </div>
-          <div class="feature-card" style="border-left: 4px solid #F59E0B; padding: 14px 18px;">
+          <div class="feature-card accent-left" style="--card-accent: #F59E0B; padding: 14px 18px 14px 20px;">
             <h3 style="color: #D97706; font-size: 15px; margin-bottom: 2px;">⏳ Không biết chính xác còn bao lâu tới lượt</h3>
             <p style="font-size: 13px; color: var(--ink-soft); line-height: 1.45;">Thiếu thông tin dự báo thời gian chờ (ETA) và số lượng người đang xếp hàng phía trước.</p>
           </div>
-          <div class="feature-card" style="border-left: 4px solid #3B82F6; padding: 14px 18px;">
+          <div class="feature-card accent-left" style="--card-accent: #3B82F6; padding: 14px 18px 14px 20px;">
             <h3 style="color: #2563EB; font-size: 15px; margin-bottom: 2px;">Cửa hàng tăng khả năng mất khách</h3>
             <p style="font-size: 13px; color: var(--ink-soft); line-height: 1.45;">Khách hàng chán nản, bỏ giữa chừng</p>
           </div>
@@ -126,7 +126,7 @@ window.PRESENTATION_CONFIG_VI = {
         </div>
         <div class="media-container">
           <div class="browser-frame interactive-trigger" id="problem-gallery-trigger" title="Bấm để xem bộ sưu tập 3 hình ảnh thực tế">
-            <div class="browser-content">
+            <div class="browser-content photo-cover">
               <img src="../images/slide/slide-02/waiting.jpg" alt="Bối cảnh chờ đợi tại cửa hàng">
             </div>
           </div>
@@ -160,7 +160,7 @@ window.PRESENTATION_CONFIG_VI = {
           <!-- 2 Swimlanes -->
           <div style="display: flex; flex-direction: column; gap: 10px;">
             <!-- Lane 1: Customer -->
-            <div class="feature-card" style="border-left: 4px solid var(--line-green); padding: 12px 16px;">
+            <div class="feature-card accent-left" style="--card-accent: var(--line-green); padding: 12px 16px 12px 18px;">
               <div style="display: flex; align-items: center; gap: 8px; margin-bottom: 8px;">
                 <span class="badge badge-green" style="font-size: 11px;">Customer Lane</span>
                 <strong style="color: var(--brand-ink); font-size: 14px;">Trải nghiệm khách hàng trên LINE</strong>
@@ -186,7 +186,7 @@ window.PRESENTATION_CONFIG_VI = {
             </div>
 
             <!-- Lane 2: Staff -->
-            <div class="feature-card" style="border-left: 4px solid #3B82F6; padding: 12px 16px;">
+            <div class="feature-card accent-left" style="--card-accent: #3B82F6; padding: 12px 16px 12px 18px;">
               <div style="display: flex; align-items: center; gap: 8px; margin-bottom: 8px;">
                 <span class="badge" style="background: #e0f2fe; color: #0369a1; border-color: rgba(3,105,161,0.2); font-size: 11px;">Staff Lane</span>
                 <strong style="color: #0369a1; font-size: 14px;">Vận hành quầy tại Staff Workspace</strong>
@@ -291,62 +291,62 @@ window.PRESENTATION_CONFIG_VI = {
       title: "Simple product flow, serious backend boundaries",
       subtitle: "TypeScript Modular Monolith kết hợp PostgreSQL Authoritative State và Asynchronous Outbox Delivery",
       bodyHtml: `
-        <div style="display: grid; grid-template-columns: 1.45fr 1fr; gap: 18px; width: 100%; align-items: center;">
+        <div style="display: grid; grid-template-columns: 1.4fr 1fr; gap: 20px; width: 100%; align-items: stretch;">
           
           <!-- Left: Structure & Pipeline Cards -->
-          <div style="display: flex; flex-direction: column; gap: 8px;">
+          <div style="display: flex; flex-direction: column; justify-content: space-between; gap: 8px;">
             <!-- Tier 1: Client -->
-            <div class="feature-card" style="padding: 10px 14px; gap: 2px; border-left: 4px solid #38bdf8;">
+            <div class="feature-card accent-left" style="padding: 14px 18px 14px 20px; gap: 4px; --card-accent: #38bdf8;">
               <div style="display: flex; align-items: center; justify-content: space-between;">
-                <strong style="color: var(--brand-ink); font-size: 13px;">📱 💻 Client Tier (React SPA)</strong>
-                <span class="badge" style="font-size: 9px;">Client Tier</span>
+                <strong style="color: var(--brand-ink); font-size: 14px;">📱 💻 Client Tier (React SPA)</strong>
+                <span class="badge" style="font-size: 10px;">Client Tier</span>
               </div>
-              <p style="font-size: 11px; color: var(--ink-soft); line-height: 1.35;">LINE LIFF (Mobile) ＋ Web App (Desktop)</p>
+              <p style="font-size: 12px; color: var(--ink-soft); line-height: 1.4;">LINE LIFF (Mobile) ＋ Web App (Desktop)</p>
             </div>
 
             <!-- Connector 1 -->
-            <div style="text-align: center; color: var(--brand-deep); font-size: 10px; font-family: var(--font-family-code); font-weight: 700;">
+            <div style="text-align: center; color: var(--brand-deep); font-size: 11px; font-family: var(--font-family-code); font-weight: 700;">
               ↓ HTTPS (REST APIs ＋ Server-Sent Events / SSE) ↓
             </div>
 
             <!-- Tier 2: Monolith API -->
-            <div class="feature-card" style="padding: 10px 14px; gap: 2px; border-left: 4px solid var(--line-green);">
+            <div class="feature-card accent-left" style="padding: 14px 18px 14px 20px; gap: 4px; --card-accent: var(--line-green);">
               <div style="display: flex; align-items: center; justify-content: space-between;">
-                <strong style="color: var(--brand-deep); font-size: 13px;">⚙️ Express API (Modular Monolith)</strong>
-                <span class="badge badge-green" style="font-size: 9px;">Backend Core</span>
+                <strong style="color: var(--brand-deep); font-size: 14px;">⚙️ Express API (Modular Monolith)</strong>
+                <span class="badge badge-green" style="font-size: 10px;">Backend Core</span>
               </div>
-              <p style="font-size: 11px; color: var(--ink-soft); line-height: 1.35;">ACID Transaction • Auth Guards • Durable Outbox Writer</p>
+              <p style="font-size: 12px; color: var(--ink-soft); line-height: 1.4;">ACID Transaction • Auth Guards • Durable Outbox Writer</p>
             </div>
 
             <!-- Connector 2 -->
-            <div style="text-align: center; color: var(--brand-deep); font-size: 10px; font-family: var(--font-family-code); font-weight: 700;">
+            <div style="text-align: center; color: var(--brand-deep); font-size: 11px; font-family: var(--font-family-code); font-weight: 700;">
               ↓ Commit Database &amp; Outbox Intent ｜ Async Dispatch ↓
             </div>
 
             <!-- Tier 3: Storage & Delivery -->
-            <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 8px;">
-              <div class="feature-card" style="padding: 9px 12px; gap: 2px; border-left: 3px solid #6366f1;">
-                <strong style="color: #3730a3; font-size: 12px;">🐘 PostgreSQL</strong>
-                <p style="font-size: 10px; color: #4338ca; line-height: 1.3;">Source of Truth (Queues, Orders, Outbox)</p>
+            <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 10px;">
+              <div class="feature-card accent-left" style="padding: 12px 14px 12px 16px; gap: 4px; --card-accent: #6366f1;">
+                <strong style="color: #3730a3; font-size: 13px;">🐘 PostgreSQL</strong>
+                <p style="font-size: 11px; color: #4338ca; line-height: 1.35;">Source of Truth (Queues, Orders, Outbox)</p>
               </div>
-              <div class="feature-card" style="padding: 9px 12px; gap: 2px; border-left: 3px solid #10b981;">
-                <strong style="color: #065f46; font-size: 12px;">⚡ LINE Worker</strong>
-                <p style="font-size: 10px; color: #047857; line-height: 1.3;">BullMQ ➔ LINE Messaging API</p>
+              <div class="feature-card accent-left" style="padding: 12px 14px 12px 16px; gap: 4px; --card-accent: #10b981;">
+                <strong style="color: #065f46; font-size: 13px;">⚡ LINE Worker</strong>
+                <p style="font-size: 11px; color: #047857; line-height: 1.35;">BullMQ ➔ LINE Messaging API</p>
               </div>
             </div>
           </div>
 
           <!-- Right: Architecture Geometric Shape Diagram & Principles -->
-          <div style="display: flex; flex-direction: column; gap: 8px;">
+          <div style="display: flex; flex-direction: column; justify-content: space-between; gap: 8px;">
             <!-- Shape Illustration Block -->
             <div class="architecture-diagram">
               <img src="../images/slide/05-arch-shapes.svg" alt="Sơ đồ gồm Web, LIFF, Express API, PostgreSQL và LINE Worker">
             </div>
 
             <!-- Redis Coordination Card -->
-            <div class="feature-card" style="padding: 9px 12px; gap: 2px; border-left: 3px solid #ef4444;">
-              <strong style="color: #b91c1c; font-size: 12px;">🔴 Redis Coordination Layer</strong>
-              <p style="font-size: 10px; color: var(--ink-soft); line-height: 1.35;">BullMQ Job Queue • SSE Pub/Sub • Short Cache</p>
+            <div class="feature-card accent-left" style="padding: 10px 14px 10px 16px; gap: 2px; --card-accent: #ef4444;">
+              <strong style="color: #b91c1c; font-size: 12.5px;">🔴 Redis Coordination Layer</strong>
+              <p style="font-size: 11px; color: var(--ink-soft); line-height: 1.35;">BullMQ Job Queue • SSE Pub/Sub • Short Cache</p>
             </div>
 
             <!-- Principle 1 -->
@@ -373,76 +373,76 @@ window.PRESENTATION_CONFIG_VI = {
       title: "3 bài toán kỹ thuật em tập trung nhất",
       subtitle: "Đảm bảo tính toàn vẹn dữ liệu, ranh giới phân quyền và độ tin cậy khi gửi tin nhắn",
       bodyHtml: `
-        <div style="display: grid; grid-template-columns: repeat(3, 1fr); gap: 14px; width: 100%;">
+        <div style="display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; width: 100%; height: 100%;">
           
           <!-- Card 1: Transactional Correctness -->
-          <div class="feature-card" style="border-top: 4px solid var(--line-green); padding: 14px 16px; display: flex; flex-direction: column; justify-content: space-between; gap: 8px;">
-            <div style="display: flex; flex-direction: column; gap: 4px;">
+          <div class="feature-card accent-top" style="--card-accent: var(--line-green); padding: 18px 20px; display: flex; flex-direction: column; justify-content: space-between; gap: 12px;">
+            <div style="display: flex; flex-direction: column; gap: 6px;">
               <div style="display: flex; align-items: center; justify-content: space-between;">
                 <span class="badge badge-green" style="font-size: 11px;">Challenge 01</span>
-                <span style="font-size: 16px;">🔒</span>
+                <span style="font-size: 18px;">🔒</span>
               </div>
-              <h3 style="font-size: 14px; color: var(--brand-ink); line-height: 1.3;">1. Transactional Correctness</h3>
-              <div style="font-size: 11px; font-weight: 700; color: var(--brand-deep);">Order + Ticket + Stock + Payment</div>
-              <p style="font-size: 11px; color: var(--ink-soft); line-height: 1.4;">
+              <h3 style="font-size: 15px; color: var(--brand-ink); line-height: 1.35;">1. Transactional Correctness</h3>
+              <div style="font-size: 12px; font-weight: 700; color: var(--brand-deep);">Order + Ticket + Stock + Payment</div>
+              <p style="font-size: 12.5px; color: var(--ink-soft); line-height: 1.5;">
                 Gom nhóm quá trình cấp Ticket, Order Items và Stock Reservation trong một Atomic Transaction duy nhất.
               </p>
             </div>
 
             <!-- Shape Illustration 1 -->
-            <div style="width: 100%; height: 76px; display: flex; align-items: center; justify-content: center;">
+            <div style="flex: 1; min-height: 130px; max-height: 185px; width: 100%; display: flex; align-items: center; justify-content: center; background: #ffffff; border: 1px solid #e2eee7; border-radius: 12px; padding: 12px;">
               <img src="../images/slide/06-shape-transaction.svg" alt="Transactional Correctness" style="width: 100%; height: 100%; object-fit: contain;">
             </div>
 
-            <div style="background: rgba(6, 199, 85, 0.08); border: 1px dashed rgba(6, 199, 85, 0.3); border-radius: 8px; padding: 5px 8px; font-size: 10px; font-family: var(--font-family-code); color: var(--brand-ink); text-align: center;">
+            <div style="background: rgba(6, 199, 85, 0.08); border: 1px dashed rgba(6, 199, 85, 0.35); border-radius: 8px; padding: 7px 10px; font-size: 11px; font-family: var(--font-family-code); color: var(--brand-ink); text-align: center;">
               Atomic Transaction • Row Locks • Constraints
             </div>
           </div>
 
           <!-- Card 2: Authorization Boundaries -->
-          <div class="feature-card" style="border-top: 4px solid #3B82F6; padding: 14px 16px; display: flex; flex-direction: column; justify-content: space-between; gap: 8px;">
-            <div style="display: flex; flex-direction: column; gap: 4px;">
+          <div class="feature-card accent-top" style="--card-accent: #3B82F6; padding: 18px 20px; display: flex; flex-direction: column; justify-content: space-between; gap: 12px;">
+            <div style="display: flex; flex-direction: column; gap: 6px;">
               <div style="display: flex; align-items: center; justify-content: space-between;">
                 <span class="badge" style="background: #e0f2fe; color: #0369a1; border-color: rgba(3,105,161,0.2); font-size: 11px;">Challenge 02</span>
-                <span style="font-size: 16px;">🛡️</span>
+                <span style="font-size: 18px;">🛡️</span>
               </div>
-              <h3 style="font-size: 14px; color: #1e3a8a; line-height: 1.3;">2. Authorization Boundaries</h3>
-              <div style="font-size: 11px; font-weight: 700; color: #1d4ed8;">Org ➔ Branch ➔ Queue Scope</div>
-              <p style="font-size: 11px; color: var(--ink-soft); line-height: 1.4;">
+              <h3 style="font-size: 15px; color: #1e3a8a; line-height: 1.35;">2. Authorization Boundaries</h3>
+              <div style="font-size: 12px; font-weight: 700; color: #1d4ed8;">Org ➔ Branch ➔ Queue Scope</div>
+              <p style="font-size: 12.5px; color: var(--ink-soft); line-height: 1.5;">
                 Backend độc lập derive quyền từ session identity và database. Staff chỉ thao tác đúng Queue được gán.
               </p>
             </div>
 
             <!-- Shape Illustration 2 -->
-            <div style="width: 100%; height: 76px; display: flex; align-items: center; justify-content: center;">
+            <div style="flex: 1; min-height: 130px; max-height: 185px; width: 100%; display: flex; align-items: center; justify-content: center; background: #ffffff; border: 1px solid #dbeafe; border-radius: 12px; padding: 12px;">
               <img src="../images/slide/06-shape-auth.svg" alt="Authorization Boundaries" style="width: 100%; height: 100%; object-fit: contain;">
             </div>
 
-            <div style="background: rgba(59, 130, 246, 0.08); border: 1px dashed rgba(59, 130, 246, 0.3); border-radius: 8px; padding: 5px 8px; font-size: 10px; font-family: var(--font-family-code); color: #1e40af; text-align: center;">
+            <div style="background: rgba(59, 130, 246, 0.08); border: 1px dashed rgba(59, 130, 246, 0.35); border-radius: 8px; padding: 7px 10px; font-size: 11px; font-family: var(--font-family-code); color: #1e40af; text-align: center;">
               Browser IDs are selectors, never authority
             </div>
           </div>
 
           <!-- Card 3: Reliable Async Delivery -->
-          <div class="feature-card" style="border-top: 4px solid #8B5CF6; padding: 14px 16px; display: flex; flex-direction: column; justify-content: space-between; gap: 8px;">
-            <div style="display: flex; flex-direction: column; gap: 4px;">
+          <div class="feature-card accent-top" style="--card-accent: #8B5CF6; padding: 18px 20px; display: flex; flex-direction: column; justify-content: space-between; gap: 12px;">
+            <div style="display: flex; flex-direction: column; gap: 6px;">
               <div style="display: flex; align-items: center; justify-content: space-between;">
                 <span class="badge" style="background: #f3e8ff; color: #6b21a8; border-color: rgba(107,33,168,0.2); font-size: 11px;">Challenge 03</span>
-                <span style="font-size: 16px;">📬</span>
+                <span style="font-size: 18px;">📬</span>
               </div>
-              <h3 style="font-size: 14px; color: #4c1d95; line-height: 1.3;">3. Reliable Async Delivery</h3>
-              <div style="font-size: 11px; font-weight: 700; color: #6d28d9;">PostgreSQL Outbox ➔ Worker ➔ LINE</div>
-              <p style="font-size: 11px; color: var(--ink-soft); line-height: 1.4;">
+              <h3 style="font-size: 15px; color: #4c1d95; line-height: 1.35;">3. Reliable Async Delivery</h3>
+              <div style="font-size: 12px; font-weight: 700; color: #6d28d9;">PostgreSQL Outbox ➔ Worker ➔ LINE</div>
+              <p style="font-size: 12.5px; color: var(--ink-soft); line-height: 1.5;">
                 Tách biệt commit nghiệp vụ và gửi notification. Outbox intent được lưu durable, retry tự động với idempotent key.
               </p>
             </div>
 
             <!-- Shape Illustration 3 -->
-            <div style="width: 100%; height: 76px; display: flex; align-items: center; justify-content: center;">
+            <div style="flex: 1; min-height: 130px; max-height: 185px; width: 100%; display: flex; align-items: center; justify-content: center; background: #ffffff; border: 1px solid #ede9fe; border-radius: 12px; padding: 12px;">
               <img src="../images/slide/06-shape-outbox.svg" alt="Reliable Async Delivery" style="width: 100%; height: 100%; object-fit: contain;">
             </div>
 
-            <div style="background: rgba(139, 92, 246, 0.08); border: 1px dashed rgba(139, 92, 246, 0.3); border-radius: 8px; padding: 5px 8px; font-size: 10px; font-family: var(--font-family-code); color: #5b21b6; text-align: center;">
+            <div style="background: rgba(139, 92, 246, 0.08); border: 1px dashed rgba(139, 92, 246, 0.35); border-radius: 8px; padding: 7px 10px; font-size: 11px; font-family: var(--font-family-code); color: #5b21b6; text-align: center;">
               Durable Outbox &amp; Idempotent Event Delivery
             </div>
           </div>
@@ -458,42 +458,42 @@ window.PRESENTATION_CONFIG_VI = {
       title: "Không chỉ chạy được happy path",
       subtitle: "Thiết kế hệ thống suy thoái êm ái (graceful degradation) khi có sự cố",
       bodyHtml: `
-        <div class="content-text" style="gap: 10px;">
+        <div class="content-text" style="gap: 12px;">
           <!-- Core Statement Highlight -->
-          <div style="background: linear-gradient(135deg, #0b4b2d, #08713d); color: #ffffff; border-radius: 12px; padding: 10px 16px; box-shadow: var(--shadow-sm); font-size: 14px; font-weight: 750;">
+          <div style="background: linear-gradient(135deg, #0b4b2d, #08713d); color: #ffffff; border-radius: 12px; padding: 12px 18px; box-shadow: var(--shadow-sm); font-size: 14px; font-weight: 750;">
             “Failure should degrade features — not corrupt business state.”
           </div>
 
           <!-- 6 Spacious Bullet Cards Grid (2 columns x 3 rows) -->
-          <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 8px;">
-            <div class="feature-card" style="padding: 8px 12px; gap: 2px;">
-              <div style="font-weight: 750; font-size: 12px; color: var(--brand-deep);">🐘 PostgreSQL (ACID Authority)</div>
-              <p style="font-size: 11px; color: var(--ink-soft); line-height: 1.35;">Trạng thái nghiệp vụ được bảo vệ bởi ACID DB</p>
+          <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 10px;">
+            <div class="feature-card" style="padding: 10px 14px; gap: 3px;">
+              <div style="font-weight: 750; font-size: 12.5px; color: var(--brand-deep);">🐘 PostgreSQL (ACID Authority)</div>
+              <p style="font-size: 11.5px; color: var(--ink-soft); line-height: 1.4;">Trạng thái nghiệp vụ được bảo vệ bởi ACID DB</p>
             </div>
-            <div class="feature-card" style="padding: 8px 12px; gap: 2px;">
-              <div style="font-weight: 750; font-size: 12px; color: var(--brand-deep);">⚡ SSE Invalidation Hint</div>
-              <p style="font-size: 11px; color: var(--ink-soft); line-height: 1.35;">Client nhận event chỉ để kích hoạt REST refetch</p>
+            <div class="feature-card" style="padding: 10px 14px; gap: 3px;">
+              <div style="font-weight: 750; font-size: 12.5px; color: var(--brand-deep);">⚡ SSE Invalidation Hint</div>
+              <p style="font-size: 11.5px; color: var(--ink-soft); line-height: 1.4;">Client nhận event chỉ để kích hoạt REST refetch</p>
             </div>
-            <div class="feature-card" style="padding: 8px 12px; gap: 2px;">
-              <div style="font-weight: 750; font-size: 12px; color: var(--brand-deep);">🔄 REST Polling Fallback</div>
-              <p style="font-size: 11px; color: var(--ink-soft); line-height: 1.35;">Tự động chuyển sang polling khi SSE gián đoạn</p>
+            <div class="feature-card" style="padding: 10px 14px; gap: 3px;">
+              <div style="font-weight: 750; font-size: 12.5px; color: var(--brand-deep);">🔄 REST Polling Fallback</div>
+              <p style="font-size: 11.5px; color: var(--ink-soft); line-height: 1.4;">Tự động chuyển sang polling khi SSE gián đoạn</p>
             </div>
-            <div class="feature-card" style="padding: 8px 12px; gap: 2px;">
-              <div style="font-weight: 750; font-size: 12px; color: var(--brand-deep);">📬 LINE Failure Isolation</div>
-              <p style="font-size: 11px; color: var(--ink-soft); line-height: 1.35;">Lỗi 3rd-party không rollback queue tại quầy</p>
+            <div class="feature-card" style="padding: 10px 14px; gap: 3px;">
+              <div style="font-weight: 750; font-size: 12.5px; color: var(--brand-deep);">📬 LINE Failure Isolation</div>
+              <p style="font-size: 11.5px; color: var(--ink-soft); line-height: 1.4;">Lỗi 3rd-party không rollback queue tại quầy</p>
             </div>
-            <div class="feature-card" style="padding: 8px 12px; gap: 2px;">
-              <div style="font-weight: 750; font-size: 12px; color: var(--brand-deep);">🔒 Server Payment Verification</div>
-              <p style="font-size: 11px; color: var(--ink-soft); line-height: 1.35;">Browser không thể tự khai báo paid thành công</p>
+            <div class="feature-card" style="padding: 10px 14px; gap: 3px;">
+              <div style="font-weight: 750; font-size: 12.5px; color: var(--brand-deep);">🔒 Server Payment Verification</div>
+              <p style="font-size: 11.5px; color: var(--ink-soft); line-height: 1.4;">Browser không thể tự khai báo paid thành công</p>
             </div>
-            <div class="feature-card" style="padding: 8px 12px; gap: 2px;">
-              <div style="font-weight: 750; font-size: 12px; color: var(--brand-deep);">🧪 CI / E2E / Migration / Backup</div>
-              <p style="font-size: 11px; color: var(--ink-soft); line-height: 1.35;">Bộ test tự động và diễn tập phục hồi dữ liệu</p>
+            <div class="feature-card" style="padding: 10px 14px; gap: 3px;">
+              <div style="font-weight: 750; font-size: 12.5px; color: var(--brand-deep);">🧪 CI / E2E / Migration / Backup</div>
+              <p style="font-size: 11.5px; color: var(--ink-soft); line-height: 1.4;">Bộ test tự động và diễn tập phục hồi dữ liệu</p>
             </div>
           </div>
         </div>
         <div class="media-container" style="flex-direction: column; align-items: center;">
-          <div class="browser-frame" style="height: 350px;">
+          <div class="browser-frame">
             <div class="browser-content">
               <img src="../images/slide/07-reliability-monitoring.png" alt="Staff Workspace vận hành hàng đợi">
             </div>
@@ -513,21 +513,21 @@ window.PRESENTATION_CONFIG_VI = {
       subtitle: "Quét mã bằng camera hoặc LINE để tham gia hàng đợi thực tế ngay trên điện thoại",
       bodyHtml: `
         <!-- Giant Clean QR Card (Left Side) -->
-        <div class="interactive-trigger" id="qr-card-trigger" title="Bấm để phóng to mã QR toàn màn hình" style="display: flex; flex-direction: column; align-items: center; justify-content: center; background: #ffffff; border: 2px solid var(--line-green); border-radius: 22px; padding: 14px 20px; box-shadow: var(--shadow-md); cursor: pointer;">
-          <div style="display: flex; align-items: center; justify-content: space-between; width: 100%; margin-bottom: 6px;">
+        <div class="interactive-trigger" id="qr-card-trigger" title="Bấm để phóng to mã QR toàn màn hình" style="display: flex; flex-direction: column; align-items: center; justify-content: center; background: #ffffff; border: 2px solid var(--line-green); border-radius: 22px; padding: 18px 24px; width: fit-content; margin: 0 auto; box-shadow: var(--shadow-md); cursor: pointer;">
+          <div style="display: flex; align-items: center; justify-content: space-between; width: 100%; gap: 16px; margin-bottom: 10px;">
             <span style="font-weight: 800; font-size: 13px; color: #08713d; text-transform: uppercase; letter-spacing: 0.04em;">📍 うどん慎</span>
             <span class="badge badge-green" style="font-size: 10px;">🔍 Phóng to QR</span>
           </div>
           
           <!-- Crisp High-Contrast Vector QR SVG -->
-          <div style="background: #ffffff; padding: 6px; border-radius: 14px; width: 270px; height: 270px; display: flex; align-items: center; justify-content: center;">
+          <div style="background: #ffffff; padding: 6px; border-radius: 14px; width: 300px; height: 300px; display: flex; align-items: center; justify-content: center;">
             <img src="../images/slide/live-demo-qr.svg" alt="Live Demo QR Code" style="width: 100%; height: 100%; object-fit: contain;">
           </div>
         </div>
 
         <!-- 5 Steps & Live Instructions (Right Side) -->
-        <div class="content-text" style="gap: 10px;">
-          <div class="feature-card" style="border-left: 4px solid var(--line-green); padding: 12px 16px; gap: 6px;">
+        <div class="content-text" style="gap: 12px;">
+          <div class="feature-card accent-left" style="--card-accent: var(--line-green); padding: 16px 20px 16px 22px; gap: 8px;">
             <div style="font-weight: 800; font-size: 13px; color: var(--brand-ink); text-transform: uppercase; letter-spacing: 0.04em;">
               5 Bước trải nghiệm Live Flow
             </div>

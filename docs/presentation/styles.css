@@ -121,9 +121,17 @@ select {
   display: flex;
   align-items: flex-start;
   justify-content: space-between;
+  gap: 16px;
   margin-bottom: 16px;
   position: relative;
   z-index: 2;
+}
+
+.slide-header > div:last-child {
+  margin-right: 92px;
+  padding-top: 2px;
+  text-align: right;
+  white-space: nowrap;
 }
 
 .slide-tag {
@@ -252,6 +260,22 @@ select {
   color: var(--ink);
 }
 
+.feature-card.accent-left::before {
+  content: "";
+  position: absolute;
+  inset: 0 auto 0 0;
+  width: 4px;
+  background: var(--card-accent, var(--line-green));
+}
+
+.feature-card.accent-top::before {
+  content: "";
+  position: absolute;
+  inset: 0 0 auto 0;
+  height: 4px;
+  background: var(--card-accent, var(--line-green));
+}
+
 .feature-card h3 {
   display: flex;
   align-items: center;
@@ -297,12 +321,12 @@ select {
 
 .phone-header-notch {
   position: absolute;
-  top: 9px;
+  top: 3px;
   left: 50%;
-  width: 96px;
-  height: 18px;
-  border-radius: 0 0 12px 12px;
-  background: #0d1711;
+  width: 52px;
+  height: 4px;
+  border-radius: 999px;
+  background: #2f453b;
   transform: translateX(-50%);
   z-index: 2;
 }
@@ -328,7 +352,8 @@ select {
   display: flex;
   width: 100%;
   max-width: 560px;
-  height: 380px;
+  height: auto;
+  max-height: 430px;
   flex-direction: column;
   padding: 8px;
   overflow: hidden;
@@ -343,7 +368,7 @@ select {
   display: flex;
   min-height: 0;
   flex: 1;
-  align-items: flex-start;
+  align-items: center;
   justify-content: center;
   overflow: hidden;
   border: 1px solid #edf4ef;
@@ -354,9 +379,21 @@ select {
 .browser-content img {
   display: block;
   width: 100%;
+  height: auto;
+  max-height: 412px;
+  object-fit: contain;
+  object-position: center;
+}
+
+.browser-content.photo-cover {
+  height: 360px;
+}
+
+.browser-content.photo-cover img {
   height: 100%;
+  max-height: none;
   object-fit: cover;
-  object-position: top left;
+  object-position: center;
 }
 
 .architecture-diagram {
@@ -378,8 +415,8 @@ select {
    ========================================================================== */
 #slide-footprints {
   position: absolute;
-  top: 16px;
-  right: 28px;
+  top: 36px;
+  right: 56px;
   display: flex;
   align-items: center;
   gap: 2px;
@@ -692,9 +729,10 @@ select {
 }
 
 .journey-phones-stage .phone-header-notch {
-  width: 110px;
-  height: 20px;
-  border-radius: 0 0 14px 14px;
+  top: 3px;
+  width: 60px;
+  height: 4px;
+  border-radius: 999px;
 }
 
 .journey-phones-stage .phone-screen {
