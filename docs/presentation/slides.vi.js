@@ -99,11 +99,11 @@ window.PRESENTATION_CONFIG_VI = {
         </div>
       `,
       notes: `
-        <p><strong>⏱ Thời lượng: 1 phút 30 giây (00:00–01:30) ｜ Tổng thời lượng: Slide + Demo 15 phút</strong></p>
+        <p><strong>⏱ Thời lượng: 1 phút 30 giây (00:00–01:30)</strong></p>
         <ul>
-          <li><strong>Chào hỏi &amp; giới thiệu bản thân (0:30):</strong> Em Nghĩa chào mọi người và cảm ơn đã tham dự buổi trình bày.</li>
-          <li><strong>Tổng quan hệ thống (0:45):</strong> Giới thiệu LINE Smart Queue Assistant, thông điệp “Biến thời gian chờ thành thời gian của bạn.”, tích hợp LINE LIFF không cần cài app ngoài, quét QR thao tác ngay.</li>
-          <li><strong>Dẫn nhập (0:15):</strong> Chia sẻ link website trong chat và dẫn sang phần bối cảnh phát triển.</li>
+          <li>Chào hỏi và giới thiệu bản thân</li>
+          <li>Tổng quan LINE Smart Queue Assistant &amp; thông điệp sản phẩm</li>
+          <li>Trải nghiệm lấy số nhanh qua LINE LIFF và chia sẻ link website</li>
         </ul>
       `
     },
@@ -142,9 +142,9 @@ window.PRESENTATION_CONFIG_VI = {
       notes: `
         <p><strong>⏱ Thời lượng: 1 phút 30 giây (01:30–03:00)</strong></p>
         <ul>
-          <li><strong>Bối cảnh thực tế (0:30):</strong> Ảnh quán Udon Shin tại Tokyo — khách vẫn phải đứng xếp hàng ngoài trời kể cả khi trời mưa.</li>
-          <li><strong>Số liệu khảo sát Gurunavi (0:30):</strong> Khảo sát 1.291 người ở Nhật: thời tiết bình thường có 82,1% không muốn chờ quá 30 phút; từ 30°C trở lên có 50% tránh các quán phải xếp hàng.</li>
-          <li><strong>Vấn đề &amp; giải pháp (0:30):</strong> Bị giữ chân tại quầy và không rõ bao lâu tới lượt gây bỏ về (mất khách) → giải pháp lấy số trên LINE để chủ động thời gian quay lại.</li>
+          <li>Bối cảnh xếp hàng thực tế tại quán Udon Shin</li>
+          <li>Số liệu khảo sát Gurunavi (tỷ lệ bỏ chờ quá 30 phút / trời nóng ≥30°C)</li>
+          <li>Nỗi đau chờ đợi gây mất khách và hướng giải quyết qua LINE</li>
         </ul>
       `
     },
@@ -238,8 +238,8 @@ window.PRESENTATION_CONFIG_VI = {
       notes: `
         <p><strong>⏱ Thời lượng: 2 phút 00 giây (03:00–05:00)</strong></p>
         <ul>
-          <li><strong>Luồng tổng thể (0:30):</strong> Trình bày luồng End-to-End kết nối trực tiếp Customer Lane và Staff Lane.</li>
-          <li><strong>Minh họa 4 màn hình LIFF (1:30):</strong> Phóng to mockup điện thoại bên phải, đi qua ví dụ quán udon: ① Quét QR &amp; chọn món → ② Xác nhận đặt lượt &amp; xem Ticket/ETA → ③ Nhận thông báo gọi số qua LINE → ④ Hoàn thành &amp; xem lại đơn.</li>
+          <li>Luồng End-to-End kết nối khách hàng và nhân viên quầy</li>
+          <li>Minh họa 4 màn hình LIFF (Quét QR &amp; chọn món → Đặt lượt → Thông báo LINE → Hoàn thành)</li>
         </ul>
       `
     },
@@ -305,8 +305,8 @@ window.PRESENTATION_CONFIG_VI = {
       notes: `
         <p><strong>⏱ Thời lượng: 1 phút 30 giây (05:00–06:30)</strong></p>
         <ul>
-          <li><strong>10 domain nghiệp vụ (0:45):</strong> Không chỉ cấp số mà còn gắn giỏ hàng, giữ tồn kho, demo thanh toán, phân tách multi-tenant và hỗ trợ 3 ngôn ngữ (JA/VI/EN).</li>
-          <li><strong>Giao diện quản trị &amp; vận hành (0:45):</strong> Lướt bộ ảnh bên phải: Owner Dashboard (doanh thu, danh mục món) → Branch Manager (giám sát chi nhánh, quản lý QR) → Staff Workspace (xử lý đơn và lượt).</li>
+          <li>10 domain nghiệp vụ phía sau (đặt món, giữ tồn kho, thanh toán demo, 3 ngôn ngữ...)</li>
+          <li>Các màn hình quản trị &amp; vận hành (Owner / Branch Manager / Staff)</li>
         </ul>
       `
     },
@@ -393,9 +393,9 @@ window.PRESENTATION_CONFIG_VI = {
       notes: `
         <p><strong>⏱ Thời lượng: 1 phút 30 giây (06:30–08:00)</strong></p>
         <ul>
-          <li><strong>Tầng Client (0:25):</strong> React SPA gồm LINE LIFF (Mobile) và Web App (Desktop cho nhân viên/quản lý).</li>
-          <li><strong>Backend &amp; Source of Truth (0:35):</strong> Express TypeScript (Modular Monolith) giao tiếp REST + SSE; PostgreSQL là nguồn dữ liệu nghiệp vụ tin cậy duy nhất.</li>
-          <li><strong>Điều phối &amp; gửi async (0:30):</strong> Redis (Pub/Sub, cache) và BullMQ đẩy việc gửi thông báo LINE sang Worker riêng để không làm chậm thao tác tại quầy.</li>
+          <li>Tầng Client (React SPA: LINE LIFF + Web quản trị)</li>
+          <li>Tầng Backend &amp; dữ liệu chuẩn (Express TypeScript + PostgreSQL)</li>
+          <li>Tầng điều phối &amp; gửi thông báo async (Redis + BullMQ + LINE Worker)</li>
         </ul>
       `
     },
@@ -485,9 +485,9 @@ window.PRESENTATION_CONFIG_VI = {
       notes: `
         <p><strong>⏱ Thời lượng: 2 phút 00 giây (08:00–10:00)</strong></p>
         <ul>
-          <li><strong>① Transactional Correctness (0:40):</strong> Gom cấp Ticket, tạo Order và giữ tồn kho vào 1 ACID Transaction kèm row lock, tránh hai khách cùng đặt phần cuối cùng.</li>
-          <li><strong>② Authorization Boundaries (0:40):</strong> Server tự kiểm tra lại quyền Org → Branch → Queue từ session/DB, không tin ID gửi từ trình duyệt.</li>
-          <li><strong>③ Reliable Async Delivery (0:40):</strong> Lưu Outbox intent bền vững kết hợp BullMQ và idempotent key retry để không sót hay trùng thông báo.</li>
+          <li>Transactional Correctness (gom cấp mã, đơn hàng &amp; tồn kho trong 1 ACID transaction)</li>
+          <li>Authorization Boundaries (server tự kiểm tra phân quyền Org → Branch → Queue)</li>
+          <li>Reliable Async Delivery (Outbox bền vững + retry theo idempotent key)</li>
         </ul>
       `
     },
@@ -546,9 +546,9 @@ window.PRESENTATION_CONFIG_VI = {
       notes: `
         <p><strong>⏱ Thời lượng: 1 phút 00 giây (10:00–11:00)</strong></p>
         <ul>
-          <li><strong>Nguyên tắc cốt lõi (0:15):</strong> Graceful Degradation — khi có sự cố chỉ giảm tính năng phụ, tuyệt đối không làm sai lệch dữ liệu nghiệp vụ.</li>
-          <li><strong>Xử lý gián đoạn kết nối &amp; LINE API (0:25):</strong> Tự động chuyển sang REST polling khi SSE ngắt; lỗi LINE API không làm gián đoạn việc lấy số và phục vụ tại quầy.</li>
-          <li><strong>Bảo mật thanh toán &amp; kiểm thử (0:20):</strong> Chỉ ghi nhận thanh toán sau khi server xác minh; quy trình CI/E2E và diễn tập backup/restore, sau đó chuyển sang Demo.</li>
+          <li>Nguyên tắc suy thoái êm ái (Graceful Degradation), bảo vệ dữ liệu nghiệp vụ</li>
+          <li>Fallback sang REST polling khi mất SSE &amp; cách ly lỗi LINE API</li>
+          <li>Xác minh thanh toán phía server và quy trình kiểm thử CI/E2E</li>
         </ul>
       `
     },
@@ -599,11 +599,11 @@ window.PRESENTATION_CONFIG_VI = {
         </div>
       `,
       notes: `
-        <p><strong>⏱ Thời lượng: 4 phút 00 giây (11:00–15:00) ｜ Live Demo &amp; Kết thúc</strong></p>
+        <p><strong>⏱ Thời lượng: 4 phút 00 giây (11:00–15:00)</strong></p>
         <ul>
-          <li><strong>① Quét QR &amp; đặt lượt trải nghiệm (1:30):</strong> Phóng to mã QR cho mọi người quét bằng LINE, chọn quầy và món Udon Shin demo, nhận Ticket (không phát sinh tiền thật) và giữ màn hình vé mở.</li>
-          <li><strong>② Thao tác trên màn hình nhân viên (1:45):</strong> Chuyển sang tab Staff Workspace, kiểm tra đơn vừa đặt, bấm “Bắt đầu phục vụ” → xác nhận thanh toán demo → “Hoàn thành” và xác nhận khách đã nhận tin nhắn LINE.</li>
-          <li><strong>③ Cảm ơn &amp; tổng kết (0:45):</strong> Cảm ơn anh Yamada và anh Omura đã hỗ trợ, chia sẻ bài học góc nhìn hai phía khách hàng–nhân viên và lời kết.</li>
+          <li>Mọi người quét QR và trải nghiệm đặt lượt trên LINE LIFF</li>
+          <li>Thực hành gọi số, phục vụ, hoàn tất trên màn hình nhân viên &amp; nhận tin nhắn LINE</li>
+          <li>Lời cảm ơn anh Yamada, anh Omura, bài học rút ra và kết thúc</li>
         </ul>
       `
     }
