@@ -576,9 +576,28 @@ select {
 }
 
 #presenter-notes-content {
-  color: rgba(239, 249, 243, 0.88);
-  font-size: 15px;
+  color: rgba(239, 249, 243, 0.9);
+  font-size: 14.5px;
   line-height: 1.65;
+}
+
+#presenter-notes-content p {
+  margin-bottom: 10px;
+}
+
+#presenter-notes-content strong {
+  color: #86efac;
+}
+
+#presenter-notes-content ul {
+  padding-left: 18px;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+#presenter-notes-content li {
+  line-height: 1.55;
 }
 
 /* Interactive Triggers */

@@ -745,7 +745,10 @@ document.addEventListener('DOMContentLoaded', () => {
             body { font-family: sans-serif; padding: 24px; background: #0f172a; color: #f8fafc; }
             h2 { color: #06c755; margin-top: 0; }
             .meta { color: #94a3b8; font-size: 14px; margin-bottom: 16px; }
-            .notes { background: #1e293b; border-radius: 8px; padding: 16px; font-size: 18px; line-height: 1.6; border-left: 4px solid #06c755; }
+            .notes { background: #1e293b; border-radius: 8px; padding: 16px; font-size: 17px; line-height: 1.6; border-left: 4px solid #06c755; }
+            .notes p { margin: 0 0 10px 0; }
+            .notes strong { color: #86efac; }
+            .notes ul { margin: 0; padding-left: 20px; display: flex; flex-direction: column; gap: 8px; }
           </style>
         </head>
         <body>

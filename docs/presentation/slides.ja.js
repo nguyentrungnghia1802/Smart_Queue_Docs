@@ -98,7 +98,14 @@ window.PRESENTATION_CONFIG_JA = {
           </div>
         </div>
       `,
-      notes: ""
+      notes: `
+        <p><strong>⏱ 所要時間：1分30秒（00:00〜01:30）｜ 全体構成：スライド＋デモ 計15分</strong></p>
+        <ul>
+          <li><strong>挨拶・自己紹介（0:30）：</strong>ギアの自己紹介と本日の発表への感謝。</li>
+          <li><strong>システム概要（0:45）：</strong>LINE Smart Queue Assistant の目的（「待ち時間を、あなたの時間へ。」）、LINE LIFF連携によりアプリ不要・QRスキャンで即受付できる点を紹介。</li>
+          <li><strong>案内（0:15）：</strong>Webサイトリンクの共有と、次の「開発背景」への導入。</li>
+        </ul>
+      `
     },
     {
       id: "slide-2",
@@ -132,7 +139,14 @@ window.PRESENTATION_CONFIG_JA = {
           </div>
         </div>
       `,
-      notes: ""
+      notes: `
+        <p><strong>⏱ 所要時間：1分30秒（01:30〜03:00）</strong></p>
+        <ul>
+          <li><strong>現場の実例（0:30）：</strong>東京「うどん慎」の写真を示し、悪天候でも店頭に行列ができる現状を説明。</li>
+          <li><strong>調査データ（0:30）：</strong>ぐるなび調査（全国1,291人）：通常時でも82.1%が「30分超は待てない」、気温30℃以上では50%が「行列店に行かない」と回答。</li>
+          <li><strong>課題と着眼点（0:30）：</strong>拘束感・待ち時間の不透明さによる途中離脱（機会損失）を挙げ、「いつ戻ればいいか」をスマホで通知する設計方針を提示。</li>
+        </ul>
+      `
     },
     {
       id: "slide-3",
@@ -221,7 +235,13 @@ window.PRESENTATION_CONFIG_JA = {
           </div>
         </div>
       `,
-      notes: ""
+      notes: `
+        <p><strong>⏱ 所要時間：2分00秒（03:00〜05:00）</strong></p>
+        <ul>
+          <li><strong>全体フロー説明（0:30）：</strong>顧客レーンと店舗スタッフレーンが直結するエンドツーエンドの流れを紹介。</li>
+          <li><strong>LIFF 4画面実演解説（1:30）：</strong>右側のスマホ画面を拡大表示し、うどん屋を例に4ステップを順に説明：①QR読取・商品選択 → ②受付確定・チケット＆ETA表示 → ③LINE呼出通知の受信 → ④対応完了・注文内容確認。</li>
+        </ul>
+      `
     },
     {
       id: "slide-4",
@@ -282,7 +302,13 @@ window.PRESENTATION_CONFIG_JA = {
           </div>
         </div>
       `,
-      notes: ""
+      notes: `
+        <p><strong>⏱ 所要時間：1分30秒（05:00〜06:30）</strong></p>
+        <ul>
+          <li><strong>バックエンド10ドメイン（0:45）：</strong>単なる発券だけでなく、マルチテナント分離、注文連携、在庫引当、デモ決済、3言語（日/越/英）対応などを網羅している点を説明。</li>
+          <li><strong>管理・運用画面（0:45）：</strong>右側のギャラリーを切り替えながら紹介：オーナー管理（実績・メニュー設定）→ 支店責任者（状況確認・QR管理）→ スタッフ受付画面（注文・状態確認）。</li>
+        </ul>
+      `
     },
     {
       id: "slide-5",
@@ -364,7 +390,14 @@ window.PRESENTATION_CONFIG_JA = {
 
         </div>
       `,
-      notes: ""
+      notes: `
+        <p><strong>⏱ 所要時間：1分30秒（06:30〜08:00）</strong></p>
+        <ul>
+          <li><strong>クライアント層（0:25）：</strong>React SPA（顧客はLINE LIFF、スタッフ・管理者はWebブラウザ）。</li>
+          <li><strong>API・確定データ層（0:35）：</strong>Express（TypeScript Modular Monolith）＋ REST/SSE通信。PostgreSQLを「唯一の信頼できる情報源（Source of Truth）」として採用。</li>
+          <li><strong>協調・非同期配信層（0:30）：</strong>Redis（Pub/Sub・キャッシュ）とBullMQにより、LINE通知処理を別ワーカーへ非同期委譲し、店頭処理をブロックしない構成を説明。</li>
+        </ul>
+      `
     },
     {
       id: "slide-6",
@@ -449,7 +482,14 @@ window.PRESENTATION_CONFIG_JA = {
 
         </div>
       `,
-      notes: ""
+      notes: `
+        <p><strong>⏱ 所要時間：2分00秒（08:00〜10:00）</strong></p>
+        <ul>
+          <li><strong>① トランザクション整合性（0:40）：</strong>発券・注文・在庫引当を単一ACIDトランザクション＋行ロックで処理し、最後の1食の二重注文を防止。</li>
+          <li><strong>② 認可境界とスコープ分離（0:40）：</strong>ブラウザ送信IDを信用せずサーバー側でOrg→店舗→担当キュー権限を再検証。</li>
+          <li><strong>③ 高信頼な非同期配信（0:40）：</strong>永続化Outbox＋BullMQ＋冪等キーによる指数バックオフリトライで通知漏れ・重複を防止。</li>
+        </ul>
+      `
     },
     {
       id: "slide-7",
@@ -503,7 +543,14 @@ window.PRESENTATION_CONFIG_JA = {
           </div>
         </div>
       `,
-      notes: ""
+      notes: `
+        <p><strong>⏱ 所要時間：1分00秒（10:00〜11:00）</strong></p>
+        <ul>
+          <li><strong>基本方針（0:15）：</strong>「障害時は機能縮退（Graceful Degradation）にとどめ、業務データを絶対に壊さない」。</li>
+          <li><strong>通信・外部API障害対策（0:25）：</strong>SSE切断時はREST短周期ポーリングへ自動切替。LINE API障害時も店頭の受付・発券を止めない隔離設計。</li>
+          <li><strong>決済安全性と検証体制（0:20）：</strong>サーバー側での決済検証、およびCI/E2E/復旧リハーサル体制を紹介し、次スライドの実演へ移行。</li>
+        </ul>
+      `
     },
     {
       id: "slide-8",
@@ -551,7 +598,14 @@ window.PRESENTATION_CONFIG_JA = {
           </div>
         </div>
       `,
-      notes: ""
+      notes: `
+        <p><strong>⏱ 所要時間：4分00秒（11:00〜15:00）｜ ライブデモ＋まとめ</strong></p>
+        <ul>
+          <li><strong>① QRスキャン＆受付体験（1:30）：</strong>QRコードを拡大表示し、参加者にスマホ／LINEで読取・窓口とメニュー選択・発券まで体験してもらう（デモ決済のため課金なし、チケット画面を開いたまま待機）。</li>
+          <li><strong>② スタッフ画面での実演（1:45）：</strong>スタッフ用タブに切り替え、受付番号・注文表示を確認。「対応開始」→ デモ決済確認 →「完了」まで操作し、参加者のLINEに呼出通知が届いたか確認。</li>
+          <li><strong>③ 謝辞・振り返り・結び（0:45）：</strong>山田さん・大村さんへの感謝、顧客・スタッフ双方の視点で設計する学び、および閉会の挨拶。</li>
+        </ul>
+      `
     }
   ]
 };
