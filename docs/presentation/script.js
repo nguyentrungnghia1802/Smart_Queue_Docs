@@ -116,13 +116,16 @@ document.addEventListener('DOMContentLoaded', () => {
         let bodyClass = 'slide-body layout-split left-wide';
         let bodyExtraStyle = '';
 
-        if (slide.id === 'slide-5') {
+        if (slide.id === 'slide-3') {
+          bodyClass = 'slide-body';
+          bodyExtraStyle = 'flex-direction: column; justify-content: space-between; gap: 14px; align-items: stretch;';
+        } else if (slide.id === 'slide-7') {
           bodyClass = 'slide-body';
           bodyExtraStyle = 'display: flex; align-items: center; justify-content: center; width: 100%; height: 100%;';
-        } else if (slide.id === 'slide-6') {
+        } else if (slide.id === 'slide-8') {
           bodyClass = 'slide-body';
           bodyExtraStyle = 'align-items: stretch;';
-        } else if (slide.id === 'slide-8') {
+        } else if (slide.id === 'slide-10') {
           bodyClass = 'slide-body layout-split';
           bodyExtraStyle = 'grid-template-columns: 1.15fr 0.85fr; gap: 24px; align-items: center;';
         }
@@ -132,10 +135,10 @@ document.addEventListener('DOMContentLoaded', () => {
             <header class="slide-header">
               <div>
                 <span class="slide-tag">${cleanTag}</span>
-                <h1 class="slide-title" ${slide.id === 'slide-8' ? 'style="font-size: 32px; letter-spacing: -0.02em; color: var(--brand-ink);"' : ''}>${slide.title}</h1>
+                <h1 class="slide-title" ${slide.id === 'slide-10' ? 'style="font-size: 32px; letter-spacing: -0.02em; color: var(--brand-ink);"' : ''}>${slide.title}</h1>
                 <p class="slide-subtitle">${slide.subtitle}</p>
               </div>
-              <div style="font-weight: ${slide.id === 'slide-8' ? '800' : '700'}; color: var(--line-green); font-size: ${slide.id === 'slide-8' ? '20px' : '18px'}; letter-spacing: 0.05em; text-transform: uppercase;">
+              <div style="font-weight: ${slide.id === 'slide-10' ? '800' : '700'}; color: var(--line-green); font-size: ${slide.id === 'slide-10' ? '20px' : '18px'}; letter-spacing: 0.05em; text-transform: uppercase;">
                 ${slide.headerBadge}
               </div>
             </header>
