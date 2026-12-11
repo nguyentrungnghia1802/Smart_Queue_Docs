@@ -1009,8 +1009,8 @@ select {
   width: min(58vh, 58vw, 460px);
   height: min(58vh, 58vw, 460px);
   background: #ffffff;
-  padding: 8px;
-  border-radius: 20px;
+  padding: 16px;
+  border-radius: 16px;
   display: flex;
   align-items: center;
   justify-content: center;

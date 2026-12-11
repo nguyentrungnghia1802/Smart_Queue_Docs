@@ -15,12 +15,12 @@ const configVi = global.window.PRESENTATION_CONFIG_VI;
 console.log('--- Japanese Config Validation ---');
 console.log('Meta Title:', configJa.meta.title);
 console.log('Total Slides:', configJa.slides.length);
-if (configJa.slides.length !== 10) throw new Error(`JA config has ${configJa.slides.length} slides, expected 10`);
+if (configJa.slides.length !== 9) throw new Error(`JA config has ${configJa.slides.length} slides, expected 9`);
 
 console.log('\n--- Vietnamese Config Validation ---');
 console.log('Meta Title:', configVi.meta.title);
 console.log('Total Slides:', configVi.slides.length);
-if (configVi.slides.length !== 10) throw new Error(`VI config has ${configVi.slides.length} slides, expected 10`);
+if (configVi.slides.length !== 9) throw new Error(`VI config has ${configVi.slides.length} slides, expected 9`);
 
 // Validate images in slide body, journey modal, and scope gallery
 [configJa, configVi].forEach((cfg) => {
@@ -61,9 +61,9 @@ if (configVi.slides.length !== 10) throw new Error(`VI config has ${configVi.sli
 // Check the LIFF URL is only exposed as the zoom modal's copy target.
 const demoUrl = 'https://liff.line.me/2010516188-KAcYkLTh/qr/70f7e730ae944f1635b18a51c5408b563969';
 [configJa, configVi].forEach((cfg) => {
-  const slide10 = cfg.slides[9];
-  if (slide10.bodyHtml.includes(demoUrl)) {
-    throw new Error('Slide 10 still contains the LIFF URL');
+  const slide9 = cfg.slides[8];
+  if (slide9.bodyHtml.includes(demoUrl)) {
+    throw new Error('Slide 9 still contains the LIFF URL');
   }
 });
 ['index.html', 'index.vi.html'].forEach((file) => {
@@ -82,11 +82,11 @@ const demoUrl = 'https://liff.line.me/2010516188-KAcYkLTh/qr/70f7e730ae944f1635b
   }
 });
 
-// Check Slide 9 uses 07-reliability-monitoring.png
+// Check Slide 8 uses 07-reliability-monitoring.png
 [configJa, configVi].forEach((cfg) => {
-  const slide9 = cfg.slides[8];
-  if (!slide9.bodyHtml.includes('07-reliability-monitoring.png')) {
-    throw new Error('Slide 9 does not use 07-reliability-monitoring.png');
+  const slide8 = cfg.slides[7];
+  if (!slide8.bodyHtml.includes('07-reliability-monitoring.png')) {
+    throw new Error('Slide 8 does not use 07-reliability-monitoring.png');
   }
 });
 

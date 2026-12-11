@@ -99,7 +99,7 @@ window.PRESENTATION_CONFIG_JA = {
         </div>
       `,
       notes: `
-        <p><strong>⏱ 所要時間：50秒（00:00〜00:50）</strong></p>
+        <p><strong>⏱ 所要時間：1分00秒（00:00〜01:00）</strong></p>
         <ul>
           <li>自己紹介と挨拶</li>
           <li>LINE Smart Queue Assistant の概要・コンセプト紹介</li>
@@ -112,77 +112,85 @@ window.PRESENTATION_CONFIG_JA = {
       tag: "対象と課題",
       headerBadge: "TARGET &amp; PAIN POINTS",
       title: "飲食店に限らない「当日受付」の課題",
-      subtitle: "予約ではなく「その場で並んで今日中に済ませたい」すべての窓口・店舗向け（B2B2Cモデル）",
+      subtitle: "事前予約ではなく「その場で並んで当日中に済ませたい」すべての窓口・店舗向け（B2B2Cモデル）",
       bodyHtml: `
-        <div class="content-text" style="gap: 12px;">
-          <!-- Target Sectors Strip -->
+        <div class="content-text" style="gap: 8px;">
+          <!-- Tier 1: 4 Target Sectors -->
           <div style="display: grid; grid-template-columns: repeat(4, 1fr); gap: 8px;">
-            <div style="background: #eaf8ef; border: 1px solid #bbf0d0; border-radius: 10px; padding: 8px 6px; text-align: center;">
-              <div style="font-size: 16px;">🏥</div>
-              <div style="font-size: 11px; font-weight: 800; color: var(--brand-ink); margin-top: 2px;">医療・病院</div>
+            <div style="background: #eaf8ef; border: 1px solid #bbf0d0; border-radius: 10px; padding: 7px 6px; text-align: center;">
+              <div style="font-size: 15px;">🏥</div>
+              <div style="font-size: 11px; font-weight: 800; color: var(--brand-ink); margin-top: 2px;">医療・クリニック</div>
             </div>
-            <div style="background: #eff6ff; border: 1px solid #bfdbfe; border-radius: 10px; padding: 8px 6px; text-align: center;">
-              <div style="font-size: 16px;">🏛️</div>
-              <div style="font-size: 11px; font-weight: 800; color: #1e3a8a; margin-top: 2px;">行政・銀行</div>
+            <div style="background: #eff6ff; border: 1px solid #bfdbfe; border-radius: 10px; padding: 7px 6px; text-align: center;">
+              <div style="font-size: 15px;">🏛️</div>
+              <div style="font-size: 11px; font-weight: 800; color: #1e3a8a; margin-top: 2px;">行政・銀行窓口</div>
             </div>
-            <div style="background: #fef3c7; border: 1px solid #fde68a; border-radius: 10px; padding: 8px 6px; text-align: center;">
-              <div style="font-size: 16px;">🍜</div>
-              <div style="font-size: 11px; font-weight: 800; color: #92400e; margin-top: 2px;">飲食・カフェ</div>
-            </div>
-            <div style="background: #f3e8ff; border: 1px solid #e9d5ff; border-radius: 10px; padding: 8px 6px; text-align: center;">
-              <div style="font-size: 16px;">✂️</div>
+            <div style="background: #f3e8ff; border: 1px solid #e9d5ff; border-radius: 10px; padding: 7px 6px; text-align: center;">
+              <div style="font-size: 15px;">✂️</div>
               <div style="font-size: 11px; font-weight: 800; color: #581c87; margin-top: 2px;">美容・小売</div>
+            </div>
+            <div style="background: #fef3c7; border: 1px solid #fde68a; border-radius: 10px; padding: 7px 6px; text-align: center;">
+              <div style="font-size: 15px;">🍜</div>
+              <div style="font-size: 11px; font-weight: 800; color: #92400e; margin-top: 2px;">飲食・カフェ</div>
             </div>
           </div>
 
-          <!-- Target 1: Business / Facility -->
-          <div class="feature-card accent-left" style="--card-accent: #EF4444; padding: 13px 18px 13px 20px; gap: 6px;">
+          <!-- Connector Arrow -->
+          <div style="text-align: center; font-size: 10.5px; font-weight: 800; color: var(--brand-deep); letter-spacing: 0.02em;">
+            ↓ 「当日受付」の現場で直面する2つの課題（B2B2C構造） ↓
+          </div>
+
+          <!-- Tier 2: B2B vs End-User Pain Points -->
+          <div class="feature-card accent-left" style="--card-accent: #EF4444; padding: 11px 16px 11px 18px; gap: 5px;">
             <div style="display: flex; align-items: center; justify-content: space-between;">
-              <h3 style="color: #DC2626; font-size: 14px;">🏢 導入側：店舗・病院・行政窓口 (B2B)</h3>
+              <h3 style="color: #DC2626; font-size: 13.5px;">🏢 導入側：施設・店舗・窓口 (B2B)</h3>
               <span class="badge" style="background: #fef2f2; color: #b91c1c; border-color: #fecaca; font-size: 10px;">契約・運用側</span>
             </div>
-            <ul style="margin: 0; padding-left: 18px; font-size: 12.5px; color: var(--ink-soft); line-height: 1.5; display: flex; flex-direction: column; gap: 3px;">
-              <li>長い行列の誘導・番号呼出に<strong>管理コストと人手</strong>がかかる</li>
+            <ul style="margin: 0; padding-left: 18px; font-size: 12px; color: var(--ink-soft); line-height: 1.45; display: flex; flex-direction: column; gap: 2px;">
+              <li>行列誘導・口頭呼出に<strong>管理コストと人手</strong>がかかる</li>
               <li>待合スペースの混雑と、待ち疲れによる<strong>途中離脱（機会損失）</strong></li>
+              <li>待ち時間や離脱率の<strong>実データ把握が困難</strong></li>
             </ul>
           </div>
 
-          <!-- Target 2: Customers & Tourists -->
-          <div class="feature-card accent-left" style="--card-accent: #F59E0B; padding: 13px 18px 13px 20px; gap: 6px;">
+          <div class="feature-card accent-left" style="--card-accent: #F59E0B; padding: 11px 16px 11px 18px; gap: 5px;">
             <div style="display: flex; align-items: center; justify-content: space-between;">
-              <h3 style="color: #D97706; font-size: 14px;">🧳 利用側：一般客・観光客 (End-User)</h3>
+              <h3 style="color: #D97706; font-size: 13.5px;">🧳 利用側：一般客・観光客 (End-User)</h3>
               <span class="badge" style="background: #fffbeb; color: #b45309; border-color: #fde68a; font-size: 10px;">無料利用・受益側</span>
             </div>
-            <ul style="margin: 0; padding-left: 18px; font-size: 12.5px; color: var(--ink-soft); line-height: 1.5; display: flex; flex-direction: column; gap: 3px;">
+            <ul style="margin: 0; padding-left: 18px; font-size: 12px; color: var(--ink-soft); line-height: 1.45; display: flex; flex-direction: column; gap: 2px;">
               <li>待ち時間（ETA）が見えず、<strong>その場から動けない</strong></li>
               <li>観光客など限られた滞在時間を<strong>列の待機で浪費</strong></li>
+              <li>紙の受付票や音声呼出の<strong>言語・確認のハードル</strong></li>
             </ul>
           </div>
         </div>
 
-        <!-- Right: Real Japanese Multi-Sector Queue Photos -->
-        <div class="media-container" style="flex-direction: column; gap: 10px;">
-          <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 10px; width: 100%;">
-            <div style="background: #fff; border: 1px solid #dce8df; border-radius: 14px; padding: 6px; box-shadow: var(--shadow-sm); display: flex; flex-direction: column; gap: 5px;">
-              <img src="../images/slide/slide-02-context/queue-ginza-staff.jpg" alt="東京・店舗行列の誘導" style="width: 100%; height: 155px; object-fit: cover; border-radius: 10px;">
-              <div style="font-size: 10.5px; font-weight: 700; color: var(--brand-ink); text-align: center;">東京：行列誘導の人手・管理負荷</div>
-            </div>
-            <div style="background: #fff; border: 1px solid #dce8df; border-radius: 14px; padding: 6px; box-shadow: var(--shadow-sm); display: flex; flex-direction: column; gap: 5px;">
-              <img src="../images/slide/slide-02-context/waiting-hospital-jp.jpg" alt="日本の病院待合ロビー" style="width: 100%; height: 155px; object-fit: cover; border-radius: 10px;">
-              <div style="font-size: 10.5px; font-weight: 700; color: var(--brand-ink); text-align: center;">病院・行政：窓口前の待機スペース</div>
-            </div>
+        <!-- Right: 2x2 Real Japanese Multi-Sector Photos -->
+        <div class="media-container" style="display: grid; grid-template-columns: 1fr 1fr; gap: 10px; align-content: center;">
+          <div style="background: #fff; border: 1px solid #dce8df; border-radius: 14px; padding: 6px; box-shadow: var(--shadow-sm); display: flex; flex-direction: column; gap: 4px;">
+            <img src="../images/slide/slide-02-context/waiting-hospital-jp.jpg" alt="日本の病院待合ロビー" style="width: 100%; height: 146px; object-fit: cover; border-radius: 10px;">
+            <div style="font-size: 10.5px; font-weight: 700; color: var(--brand-ink); text-align: center;">医療・病院：ロビーでの長時間待機</div>
           </div>
-          <div style="background: #fff; border: 1px solid #dce8df; border-radius: 14px; padding: 6px; box-shadow: var(--shadow-sm); width: 100%; display: flex; flex-direction: column; gap: 5px;">
-            <img src="../images/slide/slide-02-context/queue-salon-qb.jpg" alt="日本のヘアカット専門店待機" style="width: 100%; height: 155px; object-fit: cover; border-radius: 10px;">
-            <div style="font-size: 10.5px; font-weight: 700; color: var(--brand-ink); text-align: center;">美容・日常サービス：当日受付の店内待機（日本）</div>
+          <div style="background: #fff; border: 1px solid #dce8df; border-radius: 14px; padding: 6px; box-shadow: var(--shadow-sm); display: flex; flex-direction: column; gap: 4px;">
+            <img src="../images/slide/slide-02-context/waiting-counter-jp.jpg" alt="日本の行政・銀行窓口の待合スペース" style="width: 100%; height: 146px; object-fit: cover; border-radius: 10px;">
+            <div style="font-size: 10.5px; font-weight: 700; color: var(--brand-ink); text-align: center;">行政・銀行：番号札での窓口待機</div>
+          </div>
+          <div style="background: #fff; border: 1px solid #dce8df; border-radius: 14px; padding: 6px; box-shadow: var(--shadow-sm); display: flex; flex-direction: column; gap: 4px;">
+            <img src="../images/slide/slide-02-context/queue-salon-qb.jpg" alt="日本のヘアカット専門店待機" style="width: 100%; height: 146px; object-fit: cover; border-radius: 10px;">
+            <div style="font-size: 10.5px; font-weight: 700; color: var(--brand-ink); text-align: center;">美容・サロン：店内の順番待ち</div>
+          </div>
+          <div style="background: #fff; border: 1px solid #dce8df; border-radius: 14px; padding: 6px; box-shadow: var(--shadow-sm); display: flex; flex-direction: column; gap: 4px;">
+            <img src="../images/slide/slide-02-context/queue-ginza-staff.jpg" alt="東京・商業エリアの店頭行列" style="width: 100%; height: 146px; object-fit: cover; border-radius: 10px;">
+            <div style="font-size: 10.5px; font-weight: 700; color: var(--brand-ink); text-align: center;">商業・店舗：行列誘導の人員負荷</div>
           </div>
         </div>
       `,
       notes: `
-        <p><strong>⏱ 所要時間：1分20秒（00:50〜02:10）</strong></p>
+        <p><strong>⏱ 所要時間：1分30秒（01:00〜02:30）</strong></p>
         <ul>
-          <li>飲食専用ではなく病院・行政・銀行・美容など「当日受付」全般が対象（B2B2C）</li>
-          <li>導入側（誘導コスト・離脱損失）と利用側（拘束・観光客の時間ロス）の課題</li>
+          <li>飲食専用ではなく医療・行政・銀行・美容など「当日受付」全般が対象（B2B2C）</li>
+          <li>導入側（誘導コスト・離脱損失・データ不足）と利用側（拘束・時間ロス）の課題</li>
         </ul>
       `
     },
@@ -193,47 +201,41 @@ window.PRESENTATION_CONFIG_JA = {
       title: "QRひとつで待機を解放し、双方に価値を",
       subtitle: "アプリ不要のLINE受付・ETA可視化・現場管理で、施設と利用者の課題を同時に解決",
       bodyHtml: `
-        <!-- Top: Visual Solution Flow Diagram -->
-        <div style="display: grid; grid-template-columns: 1fr auto 1fr auto 1fr auto 1fr; align-items: center; gap: 8px; background: #f3faf6; border: 1.5px solid #c2eed3; border-radius: 16px; padding: 14px 18px;">
-          <div style="background: #fff; border: 1px solid #dce8df; border-radius: 12px; padding: 10px 12px; text-align: center;">
-            <div style="font-size: 18px;">📷</div>
-            <div style="font-size: 12.5px; font-weight: 800; color: var(--brand-ink); margin-top: 2px;">1. 店頭QRスキャン</div>
-            <div style="font-size: 10.5px; color: var(--text-muted);">窓口・店舗に1枚設置</div>
+        <!-- Top: Concise 3-Step Bridge Diagram -->
+        <div style="display: grid; grid-template-columns: 1fr auto 1.15fr auto 1.35fr; align-items: center; gap: 10px; background: #f3faf6; border: 1.5px solid #c2eed3; border-radius: 16px; padding: 12px 16px;">
+          <div style="background: #fff; border: 1px solid #dce8df; border-radius: 12px; padding: 9px 12px; text-align: center;">
+            <div style="font-size: 16px;">📷</div>
+            <div style="font-size: 12.5px; font-weight: 800; color: var(--brand-ink); margin-top: 2px;">店頭QRコード 1枚</div>
+            <div style="font-size: 10.5px; color: var(--text-muted);">窓口・店舗ごとに設置</div>
           </div>
           <div style="color: var(--line-green); font-size: 18px; font-weight: 800;">➔</div>
-          <div style="background: #fff; border: 1px solid #dce8df; border-radius: 12px; padding: 10px 12px; text-align: center;">
-            <div style="font-size: 18px;">💬</div>
-            <div style="font-size: 12.5px; font-weight: 800; color: var(--brand-ink); margin-top: 2px;">2. LINE LIFF即起動</div>
-            <div style="font-size: 10.5px; color: var(--text-muted);">アプリ不要・3言語対応</div>
+          <div style="background: #fff; border: 1px solid #dce8df; border-radius: 12px; padding: 9px 12px; text-align: center;">
+            <div style="font-size: 16px;">💬</div>
+            <div style="font-size: 12.5px; font-weight: 800; color: var(--brand-ink); margin-top: 2px;">LINE LIFF即起動</div>
+            <div style="font-size: 10.5px; color: var(--text-muted);">アプリ不要・3言語対応 (JA/VI/EN)</div>
           </div>
           <div style="color: var(--line-green); font-size: 18px; font-weight: 800;">➔</div>
-          <div style="background: #fff; border: 1px solid #dce8df; border-radius: 12px; padding: 10px 12px; text-align: center;">
-            <div style="font-size: 18px;">🎟️</div>
-            <div style="font-size: 12.5px; font-weight: 800; color: var(--brand-ink); margin-top: 2px;">3. 発券＋ETA＋通知</div>
-            <div style="font-size: 10.5px; color: var(--text-muted);">順番近づくとLINEで呼出</div>
-          </div>
-          <div style="color: #3B82F6; font-size: 18px; font-weight: 800;">⇄</div>
-          <div style="background: #eff6ff; border: 1px solid #bfdbfe; border-radius: 12px; padding: 10px 12px; text-align: center;">
-            <div style="font-size: 18px;">🖥️</div>
-            <div style="font-size: 12.5px; font-weight: 800; color: #1e3a8a; margin-top: 2px;">4. スタッフ管理画面</div>
-            <div style="font-size: 10.5px; color: #3b82f6;">複数窓口を一括監視・誘導</div>
+          <div style="background: #eff6ff; border: 1px solid #bfdbfe; border-radius: 12px; padding: 9px 12px; text-align: center;">
+            <div style="font-size: 16px;">🎟️ 🖥️</div>
+            <div style="font-size: 12.5px; font-weight: 800; color: #1e3a8a; margin-top: 2px;">発券＋ETA＋自動通知 ＆ 管理画面</div>
+            <div style="font-size: 10.5px; color: #2563eb;">利用者の見える化と現場の一括誘導を両立</div>
           </div>
         </div>
 
-        <!-- Bottom: Benefits + Real Japanese Benefit Photos -->
+        <!-- Bottom: 2 Symmetric Benefit Branches + After Photos -->
         <div style="display: grid; grid-template-columns: 1fr 1fr 0.95fr; gap: 14px; align-items: stretch;">
           <!-- Business Benefits -->
-          <div class="feature-card accent-top" style="--card-accent: #3B82F6; padding: 18px 20px; justify-content: space-between; gap: 12px;">
-            <div style="display: flex; flex-direction: column; gap: 10px;">
+          <div class="feature-card accent-top" style="--card-accent: #3B82F6; padding: 16px 18px; justify-content: space-between; gap: 10px;">
+            <div style="display: flex; flex-direction: column; gap: 8px;">
               <div style="display: flex; align-items: center; justify-content: space-between;">
-                <span class="badge" style="background: #e0f2fe; color: #0369a1; border-color: #bae6fd;">導入側のメリット</span>
+                <span class="badge" style="background: #e0f2fe; color: #0369a1; border-color: #bae6fd;">導入側のメリット (B2B)</span>
                 <span style="font-size: 16px;">🏢</span>
               </div>
-              <h3 style="font-size: 15px; color: #1e3a8a;">店舗・施設が得られる価値</h3>
-              <ul style="margin: 0; padding-left: 18px; font-size: 13px; color: var(--ink-soft); line-height: 1.6; display: flex; flex-direction: column; gap: 8px;">
-                <li><strong>管理コスト削減：</strong>口頭呼出や行列整理の手間を自動化</li>
-                <li><strong>途中離脱を防止：</strong>外に出てもLINEで呼び戻し可能</li>
-                <li><strong>運用の見える化：</strong>複数窓口の混雑・実績をリアルタイム把握</li>
+              <h3 style="font-size: 15px; color: #1e3a8a;">施設・店舗が得られる価値</h3>
+              <ul style="margin: 0; padding-left: 18px; font-size: 12.5px; color: var(--ink-soft); line-height: 1.55; display: flex; flex-direction: column; gap: 7px;">
+                <li><strong>管理コスト削減：</strong>発券・呼出を自動化し誘導負担を軽減</li>
+                <li><strong>途中離脱を防止：</strong>院外・店外でもLINEで確実に呼び戻し</li>
+                <li><strong>データに基づく運用：</strong>複数窓口の稼働と実績をリアルタイム把握</li>
               </ul>
             </div>
             <div style="background: #eff6ff; border-radius: 8px; padding: 7px 10px; font-size: 11.5px; font-weight: 700; color: #1d4ed8; text-align: center;">
@@ -242,92 +244,51 @@ window.PRESENTATION_CONFIG_JA = {
           </div>
 
           <!-- Customer / Tourist Benefits -->
-          <div class="feature-card accent-top" style="--card-accent: var(--line-green); padding: 18px 20px; justify-content: space-between; gap: 12px;">
-            <div style="display: flex; flex-direction: column; gap: 10px;">
+          <div class="feature-card accent-top" style="--card-accent: var(--line-green); padding: 16px 18px; justify-content: space-between; gap: 10px;">
+            <div style="display: flex; flex-direction: column; gap: 8px;">
               <div style="display: flex; align-items: center; justify-content: space-between;">
-                <span class="badge badge-green">利用側のメリット</span>
+                <span class="badge badge-green">利用側のメリット (End-User)</span>
                 <span style="font-size: 16px;">🧳</span>
               </div>
               <h3 style="font-size: 15px; color: var(--brand-ink);">一般客・観光客が得られる価値</h3>
-              <ul style="margin: 0; padding-left: 18px; font-size: 13px; color: var(--ink-soft); line-height: 1.6; display: flex; flex-direction: column; gap: 8px;">
+              <ul style="margin: 0; padding-left: 18px; font-size: 12.5px; color: var(--ink-soft); line-height: 1.55; display: flex; flex-direction: column; gap: 7px;">
                 <li><strong>時間の自由化：</strong>待機中に観光・買物・カフェ利用が可能</li>
-                <li><strong>安心の見通し：</strong>待ち人数・ETA表示＆呼出通知で漏れゼロ</li>
+                <li><strong>明瞭なETA・通知：</strong>待ち人数確認＆LINE通知で呼出漏れゼロ</li>
                 <li><strong>導入ハードルゼロ：</strong>普段のLINEで即利用（多言語対応）</li>
               </ul>
             </div>
             <div style="background: #eaf8ef; border-radius: 8px; padding: 7px 10px; font-size: 11.5px; font-weight: 700; color: var(--brand-deep); text-align: center;">
-              「待ち時間」を「自分の時間」へ
+              自由な待機時間・ストレスゼロの体験
             </div>
           </div>
 
-          <!-- Real Japanese Photos: Free time while waiting -->
+          <!-- Real Japanese Photos: After adopting Smart Queue -->
           <div class="media-container" style="flex-direction: column; gap: 10px; height: auto; justify-content: space-between;">
             <div style="background: #fff; border: 1px solid #dce8df; border-radius: 14px; padding: 6px; box-shadow: var(--shadow-sm); width: 100%; display: flex; flex-direction: column; gap: 5px;">
               <img src="../images/slide/slide-02-context/benefit-tourist-kyoto.jpg" alt="京都で観光を楽しむ観光客" style="width: 100%; height: 148px; object-fit: cover; border-radius: 10px;">
-              <div style="font-size: 10.5px; font-weight: 700; color: var(--brand-ink); text-align: center;">待機中に観光・散策を有効活用（京都）</div>
+              <div style="font-size: 10.5px; font-weight: 700; color: var(--brand-ink); text-align: center;">導入後：待機中に観光・散策を有効活用（京都）</div>
             </div>
             <div style="background: #fff; border: 1px solid #dce8df; border-radius: 14px; padding: 6px; box-shadow: var(--shadow-sm); width: 100%; display: flex; flex-direction: column; gap: 5px;">
               <img src="../images/slide/slide-02-context/benefit-cafe-tokyo.jpg" alt="東京のカフェでスマホを見る客" style="width: 100%; height: 148px; object-fit: cover; border-radius: 10px;">
-              <div style="font-size: 10.5px; font-weight: 700; color: var(--brand-ink); text-align: center;">近くのカフェでくつろぎながら通知待ち（東京）</div>
+              <div style="font-size: 10.5px; font-weight: 700; color: var(--brand-ink); text-align: center;">導入後：カフェでくつろぎながら通知待ち（東京）</div>
             </div>
           </div>
         </div>
       `,
       notes: `
-        <p><strong>⏱ 所要時間：1分20秒（02:10〜03:30）</strong></p>
+        <p><strong>⏱ 所要時間：1分30秒（02:30〜04:00）</strong></p>
         <ul>
-          <li>QR → LINE LIFF → 発券＋ETA＋通知 ⇄ スタッフ管理の全体解決フロー</li>
-          <li>導入側メリット（省人化・離脱防止）と利用側・観光客メリット（時間活用）</li>
+          <li>解決メカニズム（QR → LINE LIFF → 発券＋ETA＋通知＆管理画面）</li>
+          <li>導入側メリット（省人化・データ運用）と利用側・観光客メリット（時間活用）</li>
         </ul>
       `
     },
     {
       id: "slide-4",
-      tag: "課題の実例",
-      headerBadge: "現状の課題",
-      title: "LINE Smart Queue Assistant",
-      subtitle: "具体例：人気店「うどん慎」の行列と調査データ（受付付近での待機からLINE体験へ）",
-      bodyHtml: `
-        <div class="content-text" style="gap: 14px;">
-          <div class="feature-card accent-left" style="--card-accent: #EF4444; padding: 14px 18px 14px 20px;">
-            <h3 style="color: #DC2626; font-size: 15px; margin-bottom: 2px;">🚶‍♂️ 受付付近での拘束</h3>
-            <p style="font-size: 13px; color: var(--ink-soft); line-height: 1.45;">発券後に待合エリア待機を余儀なくされ、自由な行動や買い回りが制限される。</p>
-          </div>
-          <div class="feature-card accent-left" style="--card-accent: #F59E0B; padding: 14px 18px 14px 20px;">
-            <h3 style="color: #D97706; font-size: 15px; margin-bottom: 2px;">⏳ 待ち時間・順序の不透明さ</h3>
-            <p style="font-size: 13px; color: var(--ink-soft); line-height: 1.45;">目安待ち時間（ETA）や前方人数の情報がなく、呼出し時期が読めない不安。</p>
-          </div>
-          <div class="feature-card accent-left" style="--card-accent: #3B82F6; padding: 14px 18px 14px 20px;">
-            <h3 style="color: #2563EB; font-size: 15px; margin-bottom: 2px;">店舗が顧客を失うリスクが高まる</h3>
-            <p style="font-size: 13px; color: var(--ink-soft); line-height: 1.45;">待ちくたびれたお客様が、順番が来る前に帰ってしまう。</p>
-          </div>
-          <div style="background: linear-gradient(135deg, rgb(233 250 240 / 0.95), rgb(255 255 255 / 0.8)); border: 1.5px solid var(--line-green); border-radius: 14px; padding: 12px 18px; text-align: center; font-weight: 700; font-size: 15px; color: var(--brand-deep); box-shadow: var(--shadow-sm);">
-            “お客様が知りたいのは「順番」ではなく「いつ戻ればいいか」”
-          </div>
-        </div>
-        <div class="media-container">
-          <div class="browser-frame interactive-trigger" id="problem-gallery-trigger" title="クリックで3枚の現場写真を拡大表示">
-            <div class="browser-content photo-cover">
-              <img src="../images/slide/slide-02/waiting.jpg" alt="店舗での順番待ち課題">
-            </div>
-          </div>
-        </div>
-      `,
-      notes: `
-        <p><strong>⏱ 所要時間：1分00秒（03:30〜04:30）</strong></p>
-        <ul>
-          <li>「うどん慎」の実例で見る店頭行列の現状</li>
-          <li>ぐるなび調査データ（30分超・30℃以上での離脱傾向）</li>
-          <li>待機ストレスによる機会損失と解決アプローチ</li>
-        </ul>
-      `
-    },
-    {
-      id: "slide-5",
-      tag: "カスタマージャーニー",
+      tag: "カスタマージャーニー · デモ例",
       headerBadge: "エンドツーエンドフロー",
-      title: "極めて短い顧客ジャーニー",
-      subtitle: "無駄を排したLINE-first受付と現場オペレーションの直結",
+      title: "QR読取から完了までの最短カスタマージャーニー",
+      subtitle: "代表デモシナリオ「うどん慎」による実動フロー（病院・美容室・各種窓口にもそのまま適用可能）",
       bodyHtml: `
         <div class="content-text" style="gap: 14px;">
           <!-- Main visual flow banner (compact single line) -->
@@ -410,15 +371,15 @@ window.PRESENTATION_CONFIG_JA = {
         </div>
       `,
       notes: `
-        <p><strong>⏱ 所要時間：1分30秒（04:30〜06:00）</strong></p>
+        <p><strong>⏱ 所要時間：1分30秒（04:00〜05:30）</strong></p>
         <ul>
           <li>顧客レーンと店舗レーンを繋ぐエンドツーエンドの流れ</li>
-          <li>LIFF 4画面の実演解説（QR読取・注文 → 発券 → LINE呼出通知 → 完了）</li>
+          <li>代表デモシナリオ「うどん慎」のLIFF 4画面実演解説</li>
         </ul>
       `
     },
     {
-      id: "slide-6",
+      id: "slide-5",
       tag: "プロダクトスコープ",
       headerBadge: "ドメインスコープ",
       title: "単なる「発券画面」を超えた設計",
@@ -477,7 +438,7 @@ window.PRESENTATION_CONFIG_JA = {
         </div>
       `,
       notes: `
-        <p><strong>⏱ 所要時間：1分15秒（06:00〜07:15）</strong></p>
+        <p><strong>⏱ 所要時間：1分15秒（05:30〜06:45）</strong></p>
         <ul>
           <li>受付の裏側を支える10の業務ドメイン（注文・在庫引当・デモ決済・3言語対応など）</li>
           <li>管理画面紹介（オーナー／支店責任者／スタッフ受付画面）</li>
@@ -485,7 +446,7 @@ window.PRESENTATION_CONFIG_JA = {
       `
     },
     {
-      id: "slide-7",
+      id: "slide-6",
       tag: "システムアーキテクチャ",
       headerBadge: "アーキテクチャ",
       title: "シンプルな顧客体験、堅牢なバックエンド設計",
@@ -565,7 +526,7 @@ window.PRESENTATION_CONFIG_JA = {
         </div>
       `,
       notes: `
-        <p><strong>⏱ 所要時間：1分15秒（07:15〜08:30）</strong></p>
+        <p><strong>⏱ 所要時間：1分15秒（06:45〜08:00）</strong></p>
         <ul>
           <li>クライアント層（React：LINE LIFF ＋ 管理用Web）</li>
           <li>API・確定データ層（Express TypeScript ＋ PostgreSQL）</li>
@@ -574,7 +535,7 @@ window.PRESENTATION_CONFIG_JA = {
       `
     },
     {
-      id: "slide-8",
+      id: "slide-7",
       tag: "コアエンジニアリング",
       headerBadge: "技術的挑戦",
       title: "注力した3つの技術課題",
@@ -657,7 +618,7 @@ window.PRESENTATION_CONFIG_JA = {
         </div>
       `,
       notes: `
-        <p><strong>⏱ 所要時間：1分45秒（08:30〜10:15）</strong></p>
+        <p><strong>⏱ 所要時間：1分45秒（08:00〜09:45）</strong></p>
         <ul>
           <li>トランザクション整合性（発券・注文・在庫引当のACID保証）</li>
           <li>認可境界とスコープ分離（サーバー側での権限検証）</li>
@@ -666,7 +627,7 @@ window.PRESENTATION_CONFIG_JA = {
       `
     },
     {
-      id: "slide-9",
+      id: "slide-8",
       tag: "障害耐性と信頼性",
       headerBadge: "障害耐性",
       title: "ハッピーパスだけでは終わらせない設計",
@@ -718,7 +679,7 @@ window.PRESENTATION_CONFIG_JA = {
         </div>
       `,
       notes: `
-        <p><strong>⏱ 所要時間：45秒（10:15〜11:00）</strong></p>
+        <p><strong>⏱ 所要時間：1分15秒（09:45〜11:00）</strong></p>
         <ul>
           <li>障害時は機能縮退にとどめ、業務データを保護</li>
           <li>SSE切断時のREST自動ポーリング＆LINE通信障害の隔離</li>
@@ -727,7 +688,7 @@ window.PRESENTATION_CONFIG_JA = {
       `
     },
     {
-      id: "slide-10",
+      id: "slide-9",
       tag: "ライブデモ",
       headerBadge: "ライブデモ",
       title: "SCAN TO JOIN",
@@ -741,7 +702,7 @@ window.PRESENTATION_CONFIG_JA = {
           </div>
           
           <!-- Crisp High-Contrast Vector QR SVG -->
-          <div style="background: #ffffff; padding: 6px; border-radius: 14px; width: 300px; height: 300px; display: flex; align-items: center; justify-content: center;">
+          <div style="background: #FFFFFF; padding: 16px; border-radius: 16px; width: 312px; height: 312px; display: flex; align-items: center; justify-content: center; box-shadow: inset 0 0 0 1px #e2e8f0;">
             <img src="../images/slide/live-demo-qr.svg" alt="Live Demo QR Code" style="width: 100%; height: 100%; object-fit: contain;">
           </div>
         </div>
