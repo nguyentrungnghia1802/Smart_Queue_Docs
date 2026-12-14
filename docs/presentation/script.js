@@ -116,16 +116,15 @@ document.addEventListener('DOMContentLoaded', () => {
         let bodyClass = 'slide-body layout-split left-wide';
         let bodyExtraStyle = '';
 
-        if (slide.id === 'slide-3') {
+        if (['slide-2', 'slide-3', 'slide-4', 'slide-5', 'slide-6'].includes(slide.id)) {
           bodyClass = 'slide-body';
-          bodyExtraStyle = 'flex-direction: column; justify-content: space-between; gap: 14px; align-items: stretch;';
-        } else if (slide.id === 'slide-6') {
+        } else if (slide.id === 'slide-8') {
           bodyClass = 'slide-body';
           bodyExtraStyle = 'display: flex; align-items: center; justify-content: center; width: 100%; height: 100%;';
-        } else if (slide.id === 'slide-7') {
+        } else if (slide.id === 'slide-9') {
           bodyClass = 'slide-body';
           bodyExtraStyle = 'align-items: stretch;';
-        } else if (slide.id === 'slide-9') {
+        } else if (slide.id === 'slide-11') {
           bodyClass = 'slide-body layout-split';
           bodyExtraStyle = 'grid-template-columns: 1.15fr 0.85fr; gap: 24px; align-items: center;';
         }
@@ -135,10 +134,10 @@ document.addEventListener('DOMContentLoaded', () => {
             <header class="slide-header">
               <div>
                 <span class="slide-tag">${cleanTag}</span>
-                <h1 class="slide-title" ${slide.id === 'slide-9' ? 'style="font-size: 32px; letter-spacing: -0.02em; color: var(--brand-ink);"' : ''}>${slide.title}</h1>
+                <h1 class="slide-title" ${slide.id === 'slide-11' ? 'style="font-size: 32px; letter-spacing: -0.02em; color: var(--brand-ink);"' : ''}>${slide.title}</h1>
                 <p class="slide-subtitle">${slide.subtitle}</p>
               </div>
-              <div style="font-weight: ${slide.id === 'slide-9' ? '800' : '700'}; color: var(--line-green); font-size: ${slide.id === 'slide-9' ? '20px' : '18px'}; letter-spacing: 0.05em; text-transform: uppercase;">
+              <div style="font-weight: ${slide.id === 'slide-11' ? '800' : '700'}; color: var(--line-green); font-size: ${slide.id === 'slide-11' ? '20px' : '18px'}; letter-spacing: 0.05em; text-transform: uppercase;">
                 ${slide.headerBadge}
               </div>
             </header>
@@ -290,7 +289,7 @@ document.addEventListener('DOMContentLoaded', () => {
   // Interactive Triggers Setup
   // =========================================================================
   function setupInteractiveTriggers() {
-    // 1. Customer Journey phone trigger (Slide 3)
+    // 1. Customer Journey phone trigger (Slide 4)
     const journeyTrigger = document.getElementById('journey-phone-trigger');
     if (journeyTrigger) {
       journeyTrigger.addEventListener('click', () => {
@@ -306,7 +305,7 @@ document.addEventListener('DOMContentLoaded', () => {
       });
     }
 
-    // 3. Product Scope gallery trigger (Slide 4: 5 images)
+    // 3. Product Scope gallery trigger (Slide 7: 5 images)
     const scopeTrigger = document.getElementById('scope-gallery-trigger');
     if (scopeTrigger) {
       scopeTrigger.addEventListener('click', () => {
@@ -314,7 +313,7 @@ document.addEventListener('DOMContentLoaded', () => {
       });
     }
 
-    // 4. Live Demo QR Code trigger (Slide 8)
+    // 4. Live Demo QR Code trigger (Slide 11)
     const qrCardTrigger = document.getElementById('qr-card-trigger');
     if (qrCardTrigger) {
       qrCardTrigger.addEventListener('click', () => {
@@ -422,7 +421,7 @@ document.addEventListener('DOMContentLoaded', () => {
   function openJourneyModal() {
     if (!journeyModal) return;
     journeyModal.classList.add('open');
-    renderJourneyPhones(journeyPhoneCount);
+    renderJourneyPhones(1);
   }
 
   function closeJourneyModal() {

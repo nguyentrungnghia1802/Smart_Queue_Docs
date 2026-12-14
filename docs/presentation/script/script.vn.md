@@ -22,45 +22,37 @@ Các dòng in nghiêng trong ngoặc vuông là chỉ dẫn thao tác.
 >
 > Tiếp theo, em xin chia sẻ lý do khiến em muốn phát triển hệ thống này.
 
-## Slide 2 · Vấn đề khi chờ tại cửa hàng
+## Slide 2 · Góc nhìn khách hàng
 
-*Khoảng 45–60 giây*
+*Khoảng 25–30 giây*
 
-*[Chỉ vào ảnh quán udon Shin.]*
+> Ở bệnh viện, lấy số xong, em muốn ra ngoài mua nước nhưng lại sợ lỡ lượt. Ở tiệm cắt tóc, em cứ nhìn xem còn mấy người phía trước. Còn khi đi ăn trưa, nhìn hàng dài trước quán, em tự hỏi liệu mình có kịp quay lại làm việc không. Nếu em quyết định sang quán khác thì sao?
 
-> Đây là quán udon Shin ở Tokyo. Trời mưa, khách vẫn xếp hàng trước quán.
->
-> Gurunavi khảo sát 1.291 người ở Nhật. Khi thời tiết bình thường, **82,1%** không muốn chờ quá 30 phút. Từ 30 độ C trở lên, **50%** cho biết họ sẽ tránh những quán phải xếp hàng.
->
-> Khách phải đứng chờ mà không biết bao giờ đến lượt. Chờ lâu, có người bỏ về. Cửa hàng cũng có thể mất khách.
->
-> Vì vậy, em muốn khách có thể lấy số trên LINE. Trong lúc chờ, họ có thể đi làm việc khác và xem trên điện thoại khi nào nên quay lại.
+## Slide 3 · Góc nhìn doanh nghiệp
 
-## Slide 3 · Hành trình của khách qua bốn màn hình
+*Khoảng 25–30 giây*
 
-*Khoảng 45–60 giây*
+> Ở Nagasaki, một quán ramen phải căng dây phân luồng vì hàng khách chờ chắn lối đi. Khi hàng quá dài, quán còn phải đề nghị khách thử quán khác. Vậy là dù có người muốn ăn, quán vẫn có thể mất khách. Nếu phải bố trí thêm người hướng dẫn, chi phí cũng tăng. Làm sao để khách biết lúc nào quay lại mà nhân viên vẫn tập trung phục vụ?
 
-*[Mở bộ bốn ảnh và chỉ vào từng màn hình khi nói.]*
+## Slide 4 · LINE Smart Queue Assistant
 
-> Giả sử mình vừa đến quán udon ạ.
+*35–40 giây. [Bấm mở ảnh ứng dụng và dùng phím → để hiện lần lượt bốn màn hình. Nhấn Esc để đóng.]*
 
-### Ảnh 1 · Quét QR và chọn món
+> Giải pháp em phát triển là LINE Smart Queue Assistant. Thay vì đứng thành hàng trước cửa, khách giữ chỗ trong hàng đợi trực tuyến ngay trên LINE. Em xin mở giao diện để mọi người xem. Khách quét mã QR, chọn quầy và món trong LIFF, rồi xác nhận để nhận vé điện tử. Khi đến lượt, LINE gửi thông báo nhắc khách quay lại. Từ tin nhắn, khách có thể mở lại vé và xem trạng thái đơn.
 
-> Khách quét mã QR để mở LINE. Sau đó, khách chọn quầy và món.
+## Slide 5 · Từ quét QR đến quay lại quầy
 
-### Ảnh 2 · Xác nhận đặt lượt
+*25–30 giây. [Chỉ lần lượt bốn cảnh minh họa.]*
 
-> Khách xác nhận và nhận **uketsuke bangō**, tức mã tiếp nhận. Vé cho biết còn mấy người phía trước và dự kiến chờ bao lâu.
+> Giả sử mình vừa đến một quán udon. Quét mã ở cửa, mình thấy còn năm người phía trước và dự kiến chờ khoảng hai mươi phút. Mình quyết định lấy số. Trong lúc chờ, mình đi chụp vài tấm ảnh gần đó. Khi LINE báo đến lượt, mình quay lại quầy và đưa vé cho nhân viên.
 
-### Ảnh 3 · Nhận thông báo qua LINE
+## Slide 6 · Lợi ích cho khách và cửa hàng
 
-> Đến lượt, LINE báo khách quay lại quầy. Khách có thể mở vé từ tin nhắn.
+*15–20 giây.*
 
-### Ảnh 4 · Hoàn thành đơn
+> Với khách, hai mươi phút ấy có thể dành để đi dạo hoặc uống cà phê. Với quán, khi khách có thể theo dõi lượt từ xa, trước cửa sẽ bớt đông và nhân viên đỡ phải gọi số nhiều lần. Họ có thêm thời gian phục vụ người đang ở quầy.
 
-> Khi phục vụ xong, vé hiện **Hoàn thành**. Khách có thể xem lại đơn trên vé.
-
-## Slide 4 · Các chức năng chính và giao diện vận hành
+## Slide 7 · Các chức năng chính và giao diện vận hành
 
 *Khoảng 30–45 giây*
 
@@ -74,7 +66,7 @@ Các dòng in nghiêng trong ngoặc vuông là chỉ dẫn thao tác.
 
 > Chủ doanh nghiệp quản lý danh mục món. Quản lý chi nhánh theo dõi hoạt động và quản lý mã QR. Nhân viên mở mã tiếp nhận để xem đơn và trạng thái lượt.
 
-## Slide 5 · Kiến trúc hệ thống
+## Slide 8 · Kiến trúc hệ thống
 
 *Khoảng 30–45 giây*
 
@@ -86,7 +78,7 @@ Các dòng in nghiêng trong ngoặc vuông là chỉ dẫn thao tác.
 >
 > **Redis và BullMQ** chuyển yêu cầu gửi tin LINE cho một tiến trình riêng.
 
-## Slide 6 · Ba bài toán kỹ thuật chính
+## Slide 9 · Ba bài toán kỹ thuật chính
 
 *Khoảng 35–45 giây*
 
@@ -98,7 +90,7 @@ Các dòng in nghiêng trong ngoặc vuông là chỉ dẫn thao tác.
 >
 > **Thứ ba, thông báo.** Hệ thống lưu yêu cầu gửi tin trong **outbox**. Nếu LINE gặp lỗi tạm thời, hệ thống sẽ thử gửi lại.
 
-## Slide 7 · Hệ thống vận hành thế nào khi có sự cố?
+## Slide 10 · Hệ thống vận hành thế nào khi có sự cố?
 
 *Khoảng 30–40 giây*
 
@@ -110,7 +102,7 @@ Các dòng in nghiêng trong ngoặc vuông là chỉ dẫn thao tác.
 >
 > Bây giờ, em mời mọi người thử lấy số trên điện thoại ạ.
 
-## Slide 8 · Demo trực tiếp
+## Slide 11 · Demo trực tiếp
 
 *Khoảng 4 phút*
 

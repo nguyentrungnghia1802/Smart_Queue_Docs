@@ -19,7 +19,7 @@ window.PRESENTATION_CONFIG_VI = {
     footprintsLabel: "Số trang slide"
   },
   journeyModal: {
-    title: "📱 Luồng trải nghiệm LINE LIFF (1 - 4 bước)",
+    title: "Từ lúc lấy số đến khi hoàn tất đơn",
     closeBtn: "✕ Đóng (Esc)",
     steps: [
       { title: "Bước 1: Quét QR chọn sản phẩm", img: "../images/slide/slide-03/Quet-QR-Chon-San-Pham.png" },
@@ -109,277 +109,104 @@ window.PRESENTATION_CONFIG_VI = {
     },
     {
       id: "slide-2",
-      tag: "Đối tượng &amp; Vấn đề",
-      headerBadge: "TARGET &amp; PAIN POINTS",
-      title: "Bài toán xếp hàng chung của dịch vụ “Walk-in trong ngày”",
-      subtitle: "Áp dụng cho mọi dịch vụ khách đến lấy số xử lý linh hoạt trong ngày thay vì đặt lịch trước (B2B2C)",
+      tag: "Góc nhìn khách hàng",
+      headerBadge: "CUSTOMER",
+      title: "Bao giờ mới đến lượt mình?",
+      subtitle: "Khi chưa biết phải chờ bao lâu, khách ngại rời chỗ vì sợ lỡ lượt.",
       bodyHtml: `
-        <div class="content-text" style="gap: 8px;">
-          <!-- Tier 1: 4 Target Sectors -->
-          <div style="display: grid; grid-template-columns: repeat(4, 1fr); gap: 8px;">
-            <div style="background: #eaf8ef; border: 1px solid #bbf0d0; border-radius: 10px; padding: 7px 6px; text-align: center;">
-              <div style="font-size: 15px;">🏥</div>
-              <div style="font-size: 11px; font-weight: 800; color: var(--brand-ink); margin-top: 2px;">Y tế · Phòng khám</div>
-            </div>
-            <div style="background: #eff6ff; border: 1px solid #bfdbfe; border-radius: 10px; padding: 7px 6px; text-align: center;">
-              <div style="font-size: 15px;">🏛️</div>
-              <div style="font-size: 11px; font-weight: 800; color: #1e3a8a; margin-top: 2px;">Hành chính · Ngân hàng</div>
-            </div>
-            <div style="background: #f3e8ff; border: 1px solid #e9d5ff; border-radius: 10px; padding: 7px 6px; text-align: center;">
-              <div style="font-size: 15px;">✂️</div>
-              <div style="font-size: 11px; font-weight: 800; color: #581c87; margin-top: 2px;">Salon · Bán lẻ</div>
-            </div>
-            <div style="background: #fef3c7; border: 1px solid #fde68a; border-radius: 10px; padding: 7px 6px; text-align: center;">
-              <div style="font-size: 15px;">🍜</div>
-              <div style="font-size: 11px; font-weight: 800; color: #92400e; margin-top: 2px;">Nhà hàng · Café</div>
-            </div>
-          </div>
-
-          <!-- Connector Arrow -->
-          <div style="text-align: center; font-size: 10.5px; font-weight: 800; color: var(--brand-deep); letter-spacing: 0.02em;">
-            ↓ Nỗi đau tại điểm chờ của 2 nhóm đối tượng (Mô hình B2B2C) ↓
-          </div>
-
-          <!-- Tier 2: B2B vs End-User Pain Points -->
-          <div class="feature-card accent-left" style="--card-accent: #EF4444; padding: 11px 16px 11px 18px; gap: 5px;">
-            <div style="display: flex; align-items: center; justify-content: space-between;">
-              <h3 style="color: #DC2626; font-size: 13.5px;">🏢 Cơ sở vận hành: Bệnh viện, Quầy công, Cửa hàng (B2B)</h3>
-              <span class="badge" style="background: #fef2f2; color: #b91c1c; border-color: #fecaca; font-size: 10px;">Bên mua dịch vụ</span>
-            </div>
-            <ul style="margin: 0; padding-left: 18px; font-size: 12px; color: var(--ink-soft); line-height: 1.45; display: flex; flex-direction: column; gap: 2px;">
-              <li>Tốn <strong>chi phí &amp; nhân sự</strong> điều phối hàng dài, gọi số thủ công</li>
-              <li>Ùn ứ sảnh chờ / vỉa hè, khách nản bỏ về (<strong>mất doanh thu</strong>)</li>
-              <li><strong>Thiếu dữ liệu thực tế</strong> về thời gian chờ và tỷ lệ bỏ lượt</li>
-            </ul>
-          </div>
-
-          <div class="feature-card accent-left" style="--card-accent: #F59E0B; padding: 11px 16px 11px 18px; gap: 5px;">
-            <div style="display: flex; align-items: center; justify-content: space-between;">
-              <h3 style="color: #D97706; font-size: 13.5px;">🧳 Người dùng cuối: Khách hàng &amp; Du khách (End-User)</h3>
-              <span class="badge" style="background: #fffbeb; color: #b45309; border-color: #fde68a; font-size: 10px;">Hưởng lợi miễn phí</span>
-            </div>
-            <ul style="margin: 0; padding-left: 18px; font-size: 12px; color: var(--ink-soft); line-height: 1.45; display: flex; flex-direction: column; gap: 2px;">
-              <li>Không biết ETA, bị <strong>chôn chân tại chỗ</strong> không dám rời đi</li>
-              <li>Du khách / người bận rộn <strong>lãng phí quỹ thời gian</strong> ít ỏi</li>
-              <li><strong>Rào cản ngôn ngữ</strong> khi đọc phiếu giấy hoặc nghe gọi tên</li>
-            </ul>
-          </div>
-        </div>
-
-        <!-- Right: 2x2 Real Japanese Multi-Sector Photos -->
-        <div class="media-container" style="display: grid; grid-template-columns: 1fr 1fr; gap: 10px; align-content: center;">
-          <div style="background: #fff; border: 1px solid #dce8df; border-radius: 14px; padding: 6px; box-shadow: var(--shadow-sm); display: flex; flex-direction: column; gap: 4px;">
-            <img src="../images/slide/slide-02-context/waiting-hospital-jp.jpg" alt="Sảnh chờ bệnh viện tại Nhật" style="width: 100%; height: 146px; object-fit: cover; border-radius: 10px;">
-            <div style="font-size: 10.5px; font-weight: 700; color: var(--brand-ink); text-align: center;">Y tế · Phòng khám: Ngồi chờ tại sảnh</div>
-          </div>
-          <div style="background: #fff; border: 1px solid #dce8df; border-radius: 14px; padding: 6px; box-shadow: var(--shadow-sm); display: flex; flex-direction: column; gap: 4px;">
-            <img src="../images/slide/slide-02-context/waiting-counter-jp.jpg" alt="Quầy chờ hành chính công tại Nhật" style="width: 100%; height: 146px; object-fit: cover; border-radius: 10px;">
-            <div style="font-size: 10.5px; font-weight: 700; color: var(--brand-ink); text-align: center;">Hành chính · Ngân hàng: Chờ lấy số quầy</div>
-          </div>
-          <div style="background: #fff; border: 1px solid #dce8df; border-radius: 14px; padding: 6px; box-shadow: var(--shadow-sm); display: flex; flex-direction: column; gap: 4px;">
-            <img src="../images/slide/slide-02-context/queue-salon-qb.jpg" alt="Khách ngồi chờ cắt tóc tại Nhật" style="width: 100%; height: 146px; object-fit: cover; border-radius: 10px;">
-            <div style="font-size: 10.5px; font-weight: 700; color: var(--brand-ink); text-align: center;">Salon · Dịch vụ: Ngồi chờ cố định tại tiệm</div>
-          </div>
-          <div style="background: #fff; border: 1px solid #dce8df; border-radius: 14px; padding: 6px; box-shadow: var(--shadow-sm); display: flex; flex-direction: column; gap: 4px;">
-            <img src="../images/slide/slide-02-context/queue-ginza-staff.jpg" alt="Xếp hàng dài và nhân sự điều phối tại Tokyo" style="width: 100%; height: 146px; object-fit: cover; border-radius: 10px;">
-            <div style="font-size: 10.5px; font-weight: 700; color: var(--brand-ink); text-align: center;">Bán lẻ · Tokyo: Nhân sự đứng điều phối</div>
-          </div>
+        <div class="waiting-scenes">
+          <figure>
+            <img src="../images/slide/slide-02-context/kitakyushu-waiting.png" alt="Bệnh viện · Kitakyushu">
+            <figcaption><strong>Bệnh viện · Kitakyushu</strong>Lấy số rồi, mình có thể ra ngoài một lát không?</figcaption>
+            <a class="photo-source" href="https://www.city.kitakyushu.lg.jp/files/001149077.pdf#page=3" target="_blank" rel="noopener noreferrer">TP. Kitakyushu · tr. 15 ↗</a>
+          </figure>
+          <figure>
+            <img src="../images/slide/slide-02-context/qb-tokyo-nikkan.jpg" alt="Tiệm cắt tóc QB House · Tokyo">
+            <figcaption><strong>Tiệm cắt tóc QB House · Tokyo</strong>Còn mấy người nữa mới đến lượt mình?</figcaption>
+            <a class="photo-source" href="https://www.nikkansports.com/general/nikkan/news/202004070000385.html" target="_blank" rel="noopener noreferrer">Nikkan Sports · 04/2020 ↗</a>
+          </figure>
+          <figure>
+            <img src="../images/slide/slide-02-context/udon-shin-dfd.jpg" alt="Udon Shin · Tokyo">
+            <figcaption><strong>Udon Shin · Tokyo</strong>Nếu xếp hàng bây giờ, mình có kịp ăn trưa không?</figcaption>
+            <a class="photo-source" href="https://danielfooddiary.com/2025/10/12/udonshin/" target="_blank" rel="noopener noreferrer">DanielFoodDiary ↗</a>
+          </figure>
         </div>
       `,
       notes: `
-        <p><strong>⏱ Thời lượng: 1 phút 30 giây (01:00–02:30)</strong></p>
-        <ul>
-          <li>Áp dụng đa ngành Walk-in trong ngày: Y tế, Hành chính, Ngân hàng, Salon, Nhà hàng (B2B2C)</li>
-          <li>Vấn đề của Cơ sở (chi phí điều phối, mất khách, thiếu dữ liệu) &amp; Khách/Du khách (chôn chân, tốn thời gian)</li>
-        </ul>
+        <p>Ở bệnh viện, lấy số xong, em muốn ra ngoài mua nước nhưng lại sợ lỡ lượt. Ở tiệm cắt tóc, em cứ nhìn xem còn mấy người phía trước. Còn khi đi ăn trưa, nhìn hàng dài trước quán, em tự hỏi liệu mình có kịp quay lại làm việc không. Nếu em quyết định sang quán khác thì sao?</p>
       `
     },
     {
       id: "slide-3",
-      tag: "Giải pháp &amp; Lợi ích",
-      headerBadge: "SOLUTION &amp; BENEFITS",
-      title: "1 mã QR giải phóng thời gian chờ — Lợi ích cho cả 2 phía",
-      subtitle: "Mở LINE LIFF không cần cài app, hiển thị ETA và điều phối quầy giúp tối ưu cho cả cơ sở và khách hàng",
+      tag: "Góc nhìn doanh nghiệp",
+      headerBadge: "BUSINESS",
+      title: "Hàng dài khiến quán mất gì?",
+      subtitle: "Ngay cả khi khách chưa bước vào quán, hàng chờ đã có thể ảnh hưởng đến doanh thu.",
       bodyHtml: `
-        <!-- Top: Concise 3-Step Bridge Diagram -->
-        <div style="display: grid; grid-template-columns: 1fr auto 1.15fr auto 1.35fr; align-items: center; gap: 10px; background: #f3faf6; border: 1.5px solid #c2eed3; border-radius: 16px; padding: 12px 16px;">
-          <div style="background: #fff; border: 1px solid #dce8df; border-radius: 12px; padding: 9px 12px; text-align: center;">
-            <div style="font-size: 16px;">📷</div>
-            <div style="font-size: 12.5px; font-weight: 800; color: var(--brand-ink); margin-top: 2px;">1 Mã QR tại quầy</div>
-            <div style="font-size: 10.5px; color: var(--text-muted);">Cố định cho chi nhánh</div>
-          </div>
-          <div style="color: var(--line-green); font-size: 18px; font-weight: 800;">➔</div>
-          <div style="background: #fff; border: 1px solid #dce8df; border-radius: 12px; padding: 9px 12px; text-align: center;">
-            <div style="font-size: 16px;">💬</div>
-            <div style="font-size: 12.5px; font-weight: 800; color: var(--brand-ink); margin-top: 2px;">Mở LINE LIFF</div>
-            <div style="font-size: 10.5px; color: var(--text-muted);">0 cài app · Đa ngôn ngữ JA/VI/EN</div>
-          </div>
-          <div style="color: var(--line-green); font-size: 18px; font-weight: 800;">➔</div>
-          <div style="background: #eff6ff; border: 1px solid #bfdbfe; border-radius: 12px; padding: 9px 12px; text-align: center;">
-            <div style="font-size: 16px;">🎟️ 🖥️</div>
-            <div style="font-size: 12.5px; font-weight: 800; color: #1e3a8a; margin-top: 2px;">Vé + ETA + Nhắc LINE &amp; Điều phối</div>
-            <div style="font-size: 10.5px; color: #2563eb;">Thông báo tự động kết nối Staff Workspace</div>
-          </div>
-        </div>
-
-        <!-- Bottom: 2 Symmetric Benefit Branches + After Photos -->
-        <div style="display: grid; grid-template-columns: 1fr 1fr 0.95fr; gap: 14px; align-items: stretch;">
-          <!-- Business Benefits -->
-          <div class="feature-card accent-top" style="--card-accent: #3B82F6; padding: 16px 18px; justify-content: space-between; gap: 10px;">
-            <div style="display: flex; flex-direction: column; gap: 8px;">
-              <div style="display: flex; align-items: center; justify-content: space-between;">
-                <span class="badge" style="background: #e0f2fe; color: #0369a1; border-color: #bae6fd;">Lợi ích Cơ sở (B2B)</span>
-                <span style="font-size: 16px;">🏢</span>
-              </div>
-              <h3 style="font-size: 15px; color: #1e3a8a;">Cơ sở vận hành nhận được</h3>
-              <ul style="margin: 0; padding-left: 18px; font-size: 12.5px; color: var(--ink-soft); line-height: 1.55; display: flex; flex-direction: column; gap: 7px;">
-                <li><strong>Giảm chi phí nhân sự:</strong> Tự động hóa khâu phát số &amp; gọi lượt</li>
-                <li><strong>Giảm tỷ lệ bỏ về:</strong> Giữ khách từ xa, giải tỏa ùn ứ sảnh chờ</li>
-                <li><strong>Vận hành bằng dữ liệu:</strong> Điều phối đa quầy &amp; có số liệu thực tế</li>
-              </ul>
-            </div>
-            <div style="background: #eff6ff; border-radius: 8px; padding: 7px 10px; font-size: 11.5px; font-weight: 700; color: #1d4ed8; text-align: center;">
-              Tiết kiệm nhân sự &amp; Giữ chân khách hàng
-            </div>
-          </div>
-
-          <!-- Customer / Tourist Benefits -->
-          <div class="feature-card accent-top" style="--card-accent: var(--line-green); padding: 16px 18px; justify-content: space-between; gap: 10px;">
-            <div style="display: flex; flex-direction: column; gap: 8px;">
-              <div style="display: flex; align-items: center; justify-content: space-between;">
-                <span class="badge badge-green">Lợi ích Khách hàng (End-User)</span>
-                <span style="font-size: 16px;">🧳</span>
-              </div>
-              <h3 style="font-size: 15px; color: var(--brand-ink);">Khách hàng &amp; Du khách nhận được</h3>
-              <ul style="margin: 0; padding-left: 18px; font-size: 12.5px; color: var(--ink-soft); line-height: 1.55; display: flex; flex-direction: column; gap: 7px;">
-                <li><strong>Tự do thời gian chờ:</strong> Thoải mái tham quan, mua sắm, ngồi café</li>
-                <li><strong>Minh bạch ETA · Không lỡ lượt:</strong> Xem số chờ trực tiếp &amp; nhận tin LINE</li>
-                <li><strong>Không rào cản:</strong> Dùng ngay LINE quen thuộc (3 ngôn ngữ)</li>
-              </ul>
-            </div>
-            <div style="background: #eaf8ef; border-radius: 8px; padding: 7px 10px; font-size: 11.5px; font-weight: 700; color: var(--brand-deep); text-align: center;">
-              Chủ động thời gian · Trải nghiệm trọn vẹn
-            </div>
-          </div>
-
-          <!-- Real Japanese Photos: After adopting Smart Queue -->
-          <div class="media-container" style="flex-direction: column; gap: 10px; height: auto; justify-content: space-between;">
-            <div style="background: #fff; border: 1px solid #dce8df; border-radius: 14px; padding: 6px; box-shadow: var(--shadow-sm); width: 100%; display: flex; flex-direction: column; gap: 5px;">
-              <img src="../images/slide/slide-02-context/benefit-tourist-kyoto.jpg" alt="Du khách tham quan tại Kyoto" style="width: 100%; height: 148px; object-fit: cover; border-radius: 10px;">
-              <div style="font-size: 10.5px; font-weight: 700; color: var(--brand-ink); text-align: center;">Sau khi dùng: Tự do tham quan lúc chờ (Kyoto)</div>
-            </div>
-            <div style="background: #fff; border: 1px solid #dce8df; border-radius: 14px; padding: 6px; box-shadow: var(--shadow-sm); width: 100%; display: flex; flex-direction: column; gap: 5px;">
-              <img src="../images/slide/slide-02-context/benefit-cafe-tokyo.jpg" alt="Khách thư giãn ở quán café Tokyo" style="width: 100%; height: 148px; object-fit: cover; border-radius: 10px;">
-              <div style="font-size: 10.5px; font-weight: 700; color: var(--brand-ink); text-align: center;">Sau khi dùng: Ngồi café chờ tin nhắn LINE (Tokyo)</div>
-            </div>
+        <div class="queue-impact">
+          <figure>
+            <img src="../images/slide/slide-02-context/ramen-nagasaki-nbc.jpg" alt="Khách xếp hàng trên vỉa hè trước quán ramen ở Nagasaki">
+            <figcaption>Khách xếp hàng trên vỉa hè trước quán ramen ở Nagasaki · <a class="photo-source" href="https://newsdig.tbs.co.jp/articles/-/1899065?page=6" target="_blank" rel="noopener noreferrer">NBC / TBS NEWS DIG ↗</a></figcaption>
+          </figure>
+          <div>
+            <section><h2>Khách bỏ đi</h2><p>Thấy hàng dài, khách có thể chọn quán khác ngay từ cửa.</p></section>
+            <section><h2>Chi phí điều phối có thể tăng</h2><p>Giờ cao điểm, quán có thể phải bố trí thêm người hướng dẫn khách xếp hàng.</p></section>
+            <section><h2>Ít thời gian phục vụ</h2><p>Mỗi lần gọi lại số hoặc trả lời “Còn bao lâu nữa?” là một lần nhân viên phải dừng việc đang làm.</p></section>
           </div>
         </div>
       `,
       notes: `
-        <p><strong>⏱ Thời lượng: 1 phút 30 giây (02:30–04:00)</strong></p>
-        <ul>
-          <li>Cơ chế giải pháp: 1 QR → LINE LIFF → Vé + ETA + Nhắc LINE &amp; Điều phối</li>
-          <li>Lợi ích 1-đối-1 cho Cơ sở (giảm chi phí, giữ khách, dữ liệu) &amp; Khách/Du khách (tự do di chuyển)</li>
-        </ul>
+        <p>Ở Nagasaki, một quán ramen phải căng dây phân luồng vì hàng khách chờ chắn lối đi. Khi hàng quá dài, quán còn phải đề nghị khách thử quán khác. Vậy là dù có người muốn ăn, quán vẫn có thể mất khách. Nếu phải bố trí thêm người hướng dẫn, chi phí cũng tăng. Làm sao để khách biết lúc nào quay lại mà nhân viên vẫn tập trung phục vụ?</p>
       `
     },
     {
       id: "slide-4",
-      tag: "Hành trình khách hàng · Demo Scenario",
-      headerBadge: "END-TO-END FLOW",
-      title: "Hành trình tinh gọn từ quét QR đến hoàn tất",
-      subtitle: "Minh họa luồng vận hành thực tế qua kịch bản quán Udon Shin — áp dụng tương tự cho phòng khám, salon, quầy dịch vụ",
+      tag: "Giải pháp",
+      headerBadge: "SOLUTION",
+      title: "LINE Smart Queue Assistant",
+      subtitle: "",
       bodyHtml: `
-        <div class="content-text" style="gap: 14px;">
-          <!-- Main visual flow banner (compact single line) -->
-          <div style="display: flex; align-items: center; justify-content: space-between; background: #0b4b2d; color: white; padding: 9px 14px; border-radius: 12px; font-weight: 700; font-size: 11px; white-space: nowrap; letter-spacing: 0.01em;">
-            <span>📱 QR</span>
-            <span style="color: #4ade80;">→</span>
-            <span>💬 LINE/LIFF</span>
-            <span style="color: #4ade80;">→</span>
-            <span>📋 Chọn Queue</span>
-            <span style="color: #4ade80;">→</span>
-            <span>🛍️ Order</span>
-            <span style="color: #4ade80;">→</span>
-            <span>🎟️ Ticket</span>
-            <span style="color: #4ade80;">→</span>
-            <span>🔔 LINE Notify</span>
+        <div class="queue-solution">
+          <div><h2>Từ hàng người trước cửa<br>đến <em>hàng đợi trực tuyến</em></h2>
+            <ol><li>Quét QR để lấy số qua LIFF ngay trong LINE.</li><li>Theo dõi lượt trên vé điện tử.</li><li>Nhận thông báo và lời nhắc qua LINE.</li></ol>
           </div>
-
-          <!-- 2 Swimlanes -->
-          <div style="display: flex; flex-direction: column; gap: 10px;">
-            <!-- Lane 1: Customer -->
-            <div class="feature-card accent-left" style="--card-accent: var(--line-green); padding: 12px 16px 12px 18px;">
-              <div style="display: flex; align-items: center; gap: 8px; margin-bottom: 8px;">
-                <span class="badge badge-green" style="font-size: 11px;">Customer Lane</span>
-                <strong style="color: var(--brand-ink); font-size: 14px;">Trải nghiệm khách hàng trên LINE</strong>
-              </div>
-              <div style="display: grid; grid-template-columns: repeat(4, 1fr); gap: 8px;">
-                <div style="background: rgba(255,255,255,0.7); padding: 8px; border-radius: 8px; text-align: center; border: 1px solid rgba(6,199,85,0.15);">
-                  <div style="font-weight: 800; font-size: 13px; color: var(--brand-deep);">1. Quét QR & Chọn món</div>
-                  <div style="font-size: 11px; color: var(--text-muted); margin-top: 2px;">Menu / Dịch vụ</div>
-                </div>
-                <div style="background: rgba(255,255,255,0.7); padding: 8px; border-radius: 8px; text-align: center; border: 1px solid rgba(6,199,85,0.15);">
-                  <div style="font-weight: 800; font-size: 13px; color: var(--brand-deep);">2. Xác nhận đặt chỗ</div>
-                  <div style="font-size: 11px; color: var(--text-muted); margin-top: 2px;">Cấp Ticket điện tử</div>
-                </div>
-                <div style="background: rgba(255,255,255,0.7); padding: 8px; border-radius: 8px; text-align: center; border: 1px solid rgba(6,199,85,0.15);">
-                  <div style="font-weight: 800; font-size: 13px; color: var(--brand-deep);">3. Nhận tin qua LINE</div>
-                  <div style="font-size: 11px; color: var(--text-muted); margin-top: 2px;">Tin nhắn gọi số</div>
-                </div>
-                <div style="background: rgba(255,255,255,0.7); padding: 8px; border-radius: 8px; text-align: center; border: 1px solid rgba(6,199,85,0.15);">
-                  <div style="font-weight: 800; font-size: 13px; color: var(--brand-deep);">4. Hoàn thành</div>
-                  <div style="font-size: 11px; color: var(--text-muted); margin-top: 2px;">Hoàn tất đơn hàng</div>
-                </div>
-              </div>
-            </div>
-
-            <!-- Lane 2: Staff -->
-            <div class="feature-card accent-left" style="--card-accent: #3B82F6; padding: 12px 16px 12px 18px;">
-              <div style="display: flex; align-items: center; gap: 8px; margin-bottom: 8px;">
-                <span class="badge" style="background: #e0f2fe; color: #0369a1; border-color: rgba(3,105,161,0.2); font-size: 11px;">Staff Lane</span>
-                <strong style="color: #0369a1; font-size: 14px;">Vận hành quầy tại Staff Workspace</strong>
-              </div>
-              <div style="display: grid; grid-template-columns: repeat(4, 1fr); gap: 8px;">
-                <div style="background: rgba(255,255,255,0.7); padding: 8px; border-radius: 8px; text-align: center; border: 1px solid rgba(59,130,246,0.15);">
-                  <div style="font-weight: 800; font-size: 13px; color: #1d4ed8;">1. See Queue</div>
-                  <div style="font-size: 11px; color: var(--text-muted); margin-top: 2px;">Xem danh sách</div>
-                </div>
-                <div style="background: rgba(255,255,255,0.7); padding: 8px; border-radius: 8px; text-align: center; border: 1px solid rgba(59,130,246,0.15);">
-                  <div style="font-weight: 800; font-size: 13px; color: #1d4ed8;">2. Call</div>
-                  <div style="font-size: 11px; color: var(--text-muted); margin-top: 2px;">Gọi khách (Push)</div>
-                </div>
-                <div style="background: rgba(255,255,255,0.7); padding: 8px; border-radius: 8px; text-align: center; border: 1px solid rgba(59,130,246,0.15);">
-                  <div style="font-weight: 800; font-size: 13px; color: #1d4ed8;">3. Serve</div>
-                  <div style="font-size: 11px; color: var(--text-muted); margin-top: 2px;">Đang phục vụ</div>
-                </div>
-                <div style="background: rgba(255,255,255,0.7); padding: 8px; border-radius: 8px; text-align: center; border: 1px solid rgba(59,130,246,0.15);">
-                  <div style="font-weight: 800; font-size: 13px; color: #1d4ed8;">4. Complete</div>
-                  <div style="font-size: 11px; color: var(--text-muted); margin-top: 2px;">Hoàn tất lượt</div>
-                </div>
-              </div>
-            </div>
-          </div>
-        </div>
-        <div class="media-container">
-          <div class="phone-mockup interactive-trigger" id="journey-phone-trigger" title="Bấm để phóng to luồng ảnh">
-            <div class="phone-header-notch"></div>
-            <div class="phone-screen">
-              <img src="../images/slide/slide-03/Quet-QR-Chon-San-Pham.png" alt="Màn hình quét QR chọn sản phẩm trên LINE">
-            </div>
-          </div>
+          <button type="button" id="journey-phone-trigger" class="queue-preview" aria-haspopup="dialog">
+            <span><img src="../images/slide/slide-03/Quet-QR-Chon-San-Pham.png" alt="Chọn quầy và món"><img src="../images/slide/slide-03/Nhan-thong-bao-tren-line.png" alt="Tin nhắn LINE"></span><strong>Mở 4 màn hình ứng dụng ↗</strong>
+          </button>
         </div>
       `,
-      notes: `
-        <p><strong>⏱ Thời lượng: 1 phút 30 giây (04:00–05:30)</strong></p>
-        <ul>
-          <li>Luồng End-to-End kết nối khách hàng và nhân viên quầy</li>
-          <li>Minh họa 4 màn hình LIFF qua kịch bản đại diện Udon Shin</li>
-        </ul>
-      `
+      notes: `<p>Giải pháp em phát triển là LINE Smart Queue Assistant. Thay vì đứng thành hàng trước cửa, khách giữ chỗ trong hàng đợi trực tuyến ngay trên LINE. Em xin mở giao diện để mọi người xem. Khách quét mã QR, chọn quầy và món trong LIFF, rồi xác nhận để nhận vé điện tử. Khi đến lượt, LINE gửi thông báo nhắc khách quay lại. Từ tin nhắn, khách có thể mở lại vé và xem trạng thái đơn.</p>`
     },
     {
       id: "slide-5",
+      tag: "Hành trình khách hàng",
+      headerBadge: "JOURNEY",
+      title: "Từ lúc quét mã đến khi quay lại quầy",
+      subtitle: "Minh họa bằng AI",
+      bodyHtml: `
+        <figure class="queue-story">
+          <img src="../images/slide/queue-journey.png" alt="Quét QR tại quầy · Lấy số trên LIFF · Đi chụp ảnh gần quán · LINE báo đến lượt">
+          <figcaption><div><h3><b>1</b>Quét QR tại quầy</h3><p>Xem số người phía trước và thời gian chờ dự kiến.</p></div><div><h3><b>2</b>Lấy số trên LIFF</h3><p>Xác nhận tham gia hàng đợi và nhận vé điện tử.</p></div><div><h3><b>3</b>Đi chụp ảnh gần quán</h3><p>Vẫn theo dõi được lượt trên điện thoại.</p></div><div><h3><b>4</b>LINE báo đến lượt</h3><p>Quay lại quầy và mở vé từ tin nhắn.</p></div></figcaption>
+        </figure>
+      `,
+      notes: `<p>Giả sử mình vừa đến một quán udon. Quét mã ở cửa, mình thấy còn năm người phía trước và dự kiến chờ khoảng hai mươi phút. Mình quyết định lấy số. Trong lúc chờ, mình đi chụp vài tấm ảnh gần đó. Khi LINE báo đến lượt, mình quay lại quầy và đưa vé cho nhân viên.</p>`
+    },
+    {
+      id: "slide-6",
+      tag: "Lợi ích",
+      headerBadge: "BENEFITS",
+      title: "Khách chủ động hơn, quán bớt việc điều phối",
+      subtitle: "Minh họa bằng AI",
+      bodyHtml: `
+        <figure class="queue-story queue-value">
+          <img src="../images/slide/queue-benefits.png" alt="Khách uống cà phê trong lúc chờ và nhân viên phục vụ tại quầy">
+          <figcaption><div><strong>Khách hàng</strong><h3>Dùng thời gian chờ theo ý mình</h3><p>Biết khi nào cần quay lại mà không phải đứng trước cửa.</p></div><div><strong>Cửa hàng</strong><h3>Dành thêm thời gian cho khách tại quầy</h3><p>Lối vào bớt đông, nhân viên đỡ phải gọi số nhiều lần.</p></div></figcaption>
+        </figure>
+      `,
+      notes: `<p>Với khách, hai mươi phút ấy có thể dành để đi dạo hoặc uống cà phê. Với quán, khi khách có thể theo dõi lượt từ xa, trước cửa sẽ bớt đông và nhân viên đỡ phải gọi số nhiều lần. Họ có thêm thời gian phục vụ người đang ở quầy.</p>`
+    },
+    {
+      id: "slide-7",
       tag: "Phạm vi sản phẩm",
       headerBadge: "Domain Scope",
       title: "Không chỉ là một màn hình lấy số",
@@ -446,7 +273,7 @@ window.PRESENTATION_CONFIG_VI = {
       `
     },
     {
-      id: "slide-6",
+      id: "slide-8",
       tag: "Kiến trúc hệ thống",
       headerBadge: "System Architecture",
       title: "Simple product flow, serious backend boundaries",
@@ -535,7 +362,7 @@ window.PRESENTATION_CONFIG_VI = {
       `
     },
     {
-      id: "slide-7",
+      id: "slide-9",
       tag: "3 Bài toán kỹ thuật",
       headerBadge: "Core Engineering",
       title: "3 bài toán kỹ thuật em tập trung nhất",
@@ -627,7 +454,7 @@ window.PRESENTATION_CONFIG_VI = {
       `
     },
     {
-      id: "slide-8",
+      id: "slide-10",
       tag: "Độ tin cậy & An toàn",
       headerBadge: "Failure Safety",
       title: "Không chỉ chạy được happy path",
@@ -688,7 +515,7 @@ window.PRESENTATION_CONFIG_VI = {
       `
     },
     {
-      id: "slide-9",
+      id: "slide-11",
       tag: "Live Demo",
       headerBadge: "LIVE DEMO",
       title: "SCAN TO JOIN",
