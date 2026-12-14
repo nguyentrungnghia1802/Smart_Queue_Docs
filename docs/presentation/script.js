@@ -38,7 +38,6 @@ document.addEventListener('DOMContentLoaded', () => {
   const qrZoomModal = document.getElementById('qr-zoom-modal');
   const qrZoomCloseBtn = document.getElementById('qr-zoom-close-btn');
   const qrZoomBranch = document.getElementById('qr-zoom-branch');
-  const qrZoomHint = document.getElementById('qr-zoom-hint');
   const qrZoomCopyBtn = document.getElementById('qr-zoom-copy-btn');
   const qrZoomCopyStatus = document.getElementById('qr-zoom-copy-status');
 
@@ -49,7 +48,7 @@ document.addEventListener('DOMContentLoaded', () => {
   let currentIndex = 0;
   let presenterWindow = null;
   let journeyPhoneCount = 1; // 1 to 4 max
-  let currentGalleryType = 'scopeGallery'; // 'problemGallery' or 'scopeGallery'
+  let currentGalleryType = 'scopeGallery';
   let galleryIndex = 0; // 0 to N
 
   // Determine initial language from query parameter, local storage, or html tag
@@ -116,28 +115,17 @@ document.addEventListener('DOMContentLoaded', () => {
         let bodyClass = 'slide-body layout-split left-wide';
         let bodyExtraStyle = '';
 
-        if (['slide-2', 'slide-3', 'slide-4', 'slide-5', 'slide-6'].includes(slide.id)) {
-          bodyClass = 'slide-body';
-        } else if (slide.id === 'slide-8') {
-          bodyClass = 'slide-body';
-          bodyExtraStyle = 'display: flex; align-items: center; justify-content: center; width: 100%; height: 100%;';
-        } else if (slide.id === 'slide-9') {
-          bodyClass = 'slide-body';
-          bodyExtraStyle = 'align-items: stretch;';
-        } else if (slide.id === 'slide-11') {
-          bodyClass = 'slide-body layout-split';
-          bodyExtraStyle = 'grid-template-columns: 1.15fr 0.85fr; gap: 24px; align-items: center;';
-        }
+        if (slide.id !== 'slide-1') bodyClass = 'slide-body';
 
         slidesHtml += `
           <section class="slide" id="${slide.id}">
             <header class="slide-header">
               <div>
                 <span class="slide-tag">${cleanTag}</span>
-                <h1 class="slide-title" ${slide.id === 'slide-11' ? 'style="font-size: 32px; letter-spacing: -0.02em; color: var(--brand-ink);"' : ''}>${slide.title}</h1>
+                <h1 class="slide-title" ${slide.id === 'slide-10' ? 'style="font-size: 32px; letter-spacing: -0.02em; color: var(--brand-ink);"' : ''}>${slide.title}</h1>
                 <p class="slide-subtitle">${slide.subtitle}</p>
               </div>
-              <div style="font-weight: ${slide.id === 'slide-11' ? '800' : '700'}; color: var(--line-green); font-size: ${slide.id === 'slide-11' ? '20px' : '18px'}; letter-spacing: 0.05em; text-transform: uppercase;">
+              <div style="font-weight: ${slide.id === 'slide-10' ? '800' : '700'}; color: var(--line-green); font-size: ${slide.id === 'slide-10' ? '20px' : '18px'}; letter-spacing: 0.05em; text-transform: uppercase;">
                 ${slide.headerBadge}
               </div>
             </header>
@@ -305,15 +293,14 @@ document.addEventListener('DOMContentLoaded', () => {
       });
     }
 
-    // 3. Product Scope gallery trigger (Slide 7: 5 images)
-    const scopeTrigger = document.getElementById('scope-gallery-trigger');
-    if (scopeTrigger) {
-      scopeTrigger.addEventListener('click', () => {
-        openGalleryModal('scopeGallery', 0);
-      });
-    }
+    document.querySelectorAll('[data-shots]').forEach(button => {
+      button.addEventListener('click', () => openGalleryModal(button.dataset.shots, Number(button.dataset.first)));
+    });
+    document.querySelectorAll('.screen-zoom').forEach(button => {
+      const image = button.querySelector('img');
+      button.addEventListener('click', () => openSingleImageModal(image.src, image.alt));
+    });
 
-    // 4. Live Demo QR Code trigger (Slide 11)
     const qrCardTrigger = document.getElementById('qr-card-trigger');
     if (qrCardTrigger) {
       qrCardTrigger.addEventListener('click', () => {
@@ -373,11 +360,6 @@ document.addEventListener('DOMContentLoaded', () => {
       qrZoomBranch.textContent = currentLang === 'ja'
         ? '📍 東京本店 (うどん慎)'
         : '📍 うどん慎';
-    }
-    if (qrZoomHint) {
-      qrZoomHint.textContent = currentLang === 'ja'
-        ? '📱 スマホのカメラまたはLINEのQRリーダーで読み取ってください'
-        : '📱 Mở Camera hoặc tính năng Quét mã trên ứng dụng LINE để quét';
     }
     if (qrZoomCloseBtn) {
       qrZoomCloseBtn.textContent = currentLang === 'ja' ? '✕ 閉じる (Esc)' : '✕ Đóng (Esc)';
@@ -453,7 +435,7 @@ document.addEventListener('DOMContentLoaded', () => {
 
   // =========================================================================
   // =========================================================================
-  // Gallery Modal Logic (Slide 2: problemGallery, Slide 4: scopeGallery)
+  // Gallery modal
   // =========================================================================
   function renderGalleryImage(idx) {
     if (!scopeModal || !currentConfig) return;

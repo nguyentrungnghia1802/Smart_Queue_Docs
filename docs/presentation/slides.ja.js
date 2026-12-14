@@ -37,15 +37,42 @@ window.PRESENTATION_CONFIG_JA = {
       { title: "3. 呼出し待ち・周辺待機のストレス (機会損失)", img: "../images/slide/slide-02/waiting-3.jpg" }
     ]
   },
+  languageGallery: {
+    "title": "日本語",
+    "closeBtn": "✕ 閉じる (Esc)",
+    "images": [
+      { "title": "言語選択", "img": "../images/slide/tech/language-menu.png" },
+      {
+        "title": "日本語",
+        "img": "../images/slide/tech/locale-ja.png"
+      },
+      {
+        "title": "Tiếng Việt",
+        "img": "../images/slide/tech/locale-vi.png"
+      },
+      {
+        "title": "English",
+        "img": "../images/slide/tech/locale-en.png"
+      }
+    ]
+  },
   scopeGallery: {
-    title: "🖥️ 管理画面・運用UIギャラリー",
-    closeBtn: "✕ 閉じる (Esc)",
-    images: [
-      { title: "1. オーナー管理画面", img: "../images/slide/slide-04/owner-organization-dashboard.png" },
-      { title: "2. 商品・メニューカタログ設定 (Owner Catalog)", img: "../images/slide/slide-04/13-owner-product-catalog.png" },
-      { title: "3. 支店・キュー管理ダッシュボード (Branch Manager)", img: "../images/slide/slide-04/19-branch-manager-dashboard.png" },
-      { title: "4. 在庫・引当管理 (Stock Management)", img: "../images/slide/slide-04/QR-Code.png" },
-      { title: "5. 店舗スタッフ受付ワークスペース (Staff Workspace)", img: "../images/slide/slide-04/40-staff-workspace-desktop.png" }
+    "title": "店舗一覧",
+    "closeBtn": "✕ 閉じる (Esc)",
+    "images": [
+      { "title": "支店管理", "img": "../images/slide/tech/branch-management.png" },
+      {
+        "title": "店舗一覧",
+        "img": "../images/guide/15-owner-branches.png"
+      },
+      {
+        "title": "受付窓口",
+        "img": "../images/guide/22-queue-list.png"
+      },
+      {
+        "title": "窓口別のサービス",
+        "img": "../images/guide/24-queue-product-assignment.png"
+      }
     ]
   },
   slides: [
@@ -196,10 +223,13 @@ window.PRESENTATION_CONFIG_JA = {
       tag: "導入のメリット",
       headerBadge: "BENEFITS",
       title: "お客様は自由に、スタッフは接客に集中",
-      subtitle: "AIによるイメージ",
+      subtitle: "",
       bodyHtml: `
         <figure class="queue-story queue-value">
-          <img src="../images/slide/queue-benefits.png" alt="待ち時間にコーヒーを楽しむお客様と、料理を提供するスタッフ">
+          <div class="benefit-photos">
+            <img src="../images/slide/cherry-blossom-family.png" alt="桜の下で写真を撮る家族">
+            <img src="../images/slide/menya-ueda.jpg" alt="麺家うえだのカウンターでラーメンを提供する様子">
+          </div>
           <figcaption><div><strong>お客様</strong><h3>待ち時間に好きなことができる</h3><p>店先で待たなくても、戻るタイミングがわかります。</p></div><div><strong>お店</strong><h3>目の前のお客様に集中できる</h3><p>店先の混雑が和らぎ、何度も呼び出す手間が減ります。</p></div></figcaption>
         </figure>
       `,
@@ -207,367 +237,79 @@ window.PRESENTATION_CONFIG_JA = {
     },
     {
       id: "slide-7",
-      tag: "プロダクトスコープ",
-      headerBadge: "ドメインスコープ",
-      title: "単なる「発券画面」を超えた設計",
-      subtitle: "受付フローを支える10のバックエンドドメイン",
+      tag: "画面の仕組み",
+      headerBadge: "FRONTEND",
+      title: "LINE Smart Queue Assistant の仕組み",
+      subtitle: "",
       bodyHtml: `
-        <div class="content-text" style="gap: 12px;">
-          <div style="display: grid; grid-template-columns: repeat(2, 1fr); gap: 8px;">
-            <div class="feature-card" style="padding: 9px 12px; gap: 2px;">
-              <h3 style="font-size: 13px; color: var(--brand-deep);">👤 LINE / LIFF 認証</h3>
-              <p style="font-size: 11px; line-height: 1.35;">プロファイル連携・セッション管理</p>
-            </div>
-            <div class="feature-card" style="padding: 9px 12px; gap: 2px;">
-              <h3 style="font-size: 13px; color: var(--brand-deep);">🏢 マルチテナント組織</h3>
-              <p style="font-size: 11px; line-height: 1.35;">企業ごとの安全なデータ分離</p>
-            </div>
-            <div class="feature-card" style="padding: 9px 12px; gap: 2px;">
-              <h3 style="font-size: 13px; color: var(--brand-deep);">📍 支店・マルチキュー</h3>
-              <p style="font-size: 11px; line-height: 1.35;">1固定QRで複数キューを並行管理</p>
-            </div>
-            <div class="feature-card" style="padding: 9px 12px; gap: 2px;">
-              <h3 style="font-size: 13px; color: var(--brand-deep);">📦 注文・受付連携</h3>
-              <p style="font-size: 11px; line-height: 1.35;">チケットと商品注文の不可分統合</p>
-            </div>
-            <div class="feature-card" style="padding: 9px 12px; gap: 2px;">
-              <h3 style="font-size: 13px; color: var(--brand-deep);">🏷️ 在庫管理・引当</h3>
-              <p style="font-size: 11px; line-height: 1.35;">トランザクション内での確実な在庫ロック</p>
-            </div>
-            <div class="feature-card" style="padding: 9px 12px; gap: 2px;">
-              <h3 style="font-size: 13px; color: var(--brand-deep);">💳 決済境界 (Demo)</h3>
-              <p style="font-size: 11px; line-height: 1.35;">Webhook・突合・返金フロー検証</p>
-            </div>
-            <div class="feature-card" style="padding: 9px 12px; gap: 2px;">
-              <h3 style="font-size: 13px; color: var(--brand-deep);">🧑‍💼 スタッフ受付画面</h3>
-              <p style="font-size: 11px; line-height: 1.35;">担当キュー限定の呼出・対応画面</p>
-            </div>
-            <div class="feature-card" style="padding: 9px 12px; gap: 2px;">
-              <h3 style="font-size: 13px; color: var(--brand-deep);">💬 LINE メッセージング</h3>
-              <p style="font-size: 11px; line-height: 1.35;">自動プッシュ配信＆リッチ通知</p>
-            </div>
-            <div class="feature-card" style="padding: 9px 12px; gap: 2px;">
-              <h3 style="font-size: 13px; color: var(--brand-deep);">⚡ リアルタイム更新</h3>
-              <p style="font-size: 11px; line-height: 1.35;">SSE無効化通知 ＋ REST再取得</p>
-            </div>
-            <div class="feature-card" style="padding: 9px 12px; gap: 2px;">
-              <h3 style="font-size: 13px; color: var(--brand-deep);">🌐 3言語対応 (i18n)</h3>
-              <p style="font-size: 11px; line-height: 1.35;">日本語・ベトナム語・英語</p>
-            </div>
-          </div>
-        </div>
-        <div class="media-container">
-          <div class="browser-frame interactive-trigger" id="scope-gallery-trigger" title="クリックで5枚の管理画面を拡大表示">
-            <div class="browser-content">
-              <img src="../images/slide/slide-04/owner-organization-dashboard.png" alt="プロダクト管理画面">
-            </div>
-          </div>
+        <div class="tech-view">
+          <ul>
+            <li><img src="../images/slide/tech/line.svg" alt=""><div><h2>LINE LIFF</h2><p>QRコードからLINE内でアプリを開きます。</p></div></li>
+            <li><img src="../images/slide/tech/react.svg" alt=""><div><h2>React</h2><p>お客様とスタッフの画面を作ります。</p></div></li>
+            <li><img src="../images/slide/tech/typescript.svg" alt=""><div><h2>TypeScript</h2><p>画面とサーバーで共通の開発言語です。</p></div></li>
+          </ul>
+          <div class="tech-shots tech-phones"><button type="button" class="screen-zoom"><img src="../images/guide/31-customer-catalog-mobile.png" alt="メニュー選択"></button><button type="button" class="screen-zoom"><img src="../images/slide/slide-03/Nhan-thong-bao-tren-line.png" alt="LINE通知"></button></div>
         </div>
       `,
-      notes: `
-        <p><strong>⏱ 所要時間：1分15秒（05:30〜06:45）</strong></p>
-        <ul>
-          <li>受付の裏側を支える10の業務ドメイン（注文・在庫引当・デモ決済・3言語対応など）</li>
-          <li>管理画面紹介（オーナー／支店責任者／スタッフ受付画面）</li>
-        </ul>
-      `
+      notes: `<p>では、このシステムはどんな技術で動いているのでしょうか。まず、お客様のスマートフォンから見てみます。リフを使うと、アプリを追加せずにラインの中で受付ができます。画面はリアクトで作りました。画面とサーバーの両方にタイプスクリプトを使っています。</p>`
     },
     {
       id: "slide-8",
-      tag: "システムアーキテクチャ",
-      headerBadge: "アーキテクチャ",
-      title: "シンプルな顧客体験、堅牢なバックエンド設計",
-      subtitle: "TypeScript Modular Monolith、PostgreSQLによる確実な状態管理、非同期Outbox配信",
+      tag: "サーバーとデータ",
+      headerBadge: "BACKEND",
+      title: "受付後、システムはどう動く？",
+      subtitle: "",
       bodyHtml: `
-        <div style="display: grid; grid-template-columns: 1.4fr 1fr; gap: 20px; width: 100%; align-items: stretch;">
-          
-          <!-- Left: Structure & Pipeline Cards -->
-          <div style="display: flex; flex-direction: column; justify-content: space-between; gap: 8px;">
-            <!-- Tier 1: Client -->
-            <div class="feature-card accent-left" style="padding: 14px 18px 14px 20px; gap: 4px; --card-accent: #38bdf8;">
-              <div style="display: flex; align-items: center; justify-content: space-between;">
-                <strong style="color: var(--brand-ink); font-size: 14px;">📱 💻 クライアント層 (Client Tier)</strong>
-                <span class="badge" style="font-size: 10px;">React SPA</span>
-              </div>
-              <p style="font-size: 12px; color: var(--ink-soft); line-height: 1.4;">LINE LIFF (モバイル) ＋ Web (デスクトップ)</p>
-            </div>
-
-            <!-- Connector 1 -->
-            <div style="text-align: center; color: var(--brand-deep); font-size: 11px; font-family: var(--font-family-code); font-weight: 700;">
-              ↓ HTTPS (REST APIs ＋ Server-Sent Events / SSE) ↓
-            </div>
-
-            <!-- Tier 2: Monolith API -->
-            <div class="feature-card accent-left" style="padding: 14px 18px 14px 20px; gap: 4px; --card-accent: var(--line-green);">
-              <div style="display: flex; align-items: center; justify-content: space-between;">
-                <strong style="color: var(--brand-deep); font-size: 14px;">⚙️ バックエンドAPI (Express Monolith)</strong>
-                <span class="badge badge-green" style="font-size: 10px;">Core Backend</span>
-              </div>
-              <p style="font-size: 12px; color: var(--ink-soft); line-height: 1.4;">ACIDトランザクション • 認可ガード • Durable Outbox生成</p>
-            </div>
-
-            <!-- Connector 2 -->
-            <div style="text-align: center; color: var(--brand-deep); font-size: 11px; font-family: var(--font-family-code); font-weight: 700;">
-              ↓ DBコミット＆Outbox書込 ｜ 非同期ディスパッチ ↓
-            </div>
-
-            <!-- Tier 3: Storage & Delivery -->
-            <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 10px;">
-              <div class="feature-card accent-left" style="padding: 12px 14px 12px 16px; gap: 4px; --card-accent: #6366f1;">
-                <strong style="color: #3730a3; font-size: 13px;">🐘 PostgreSQL</strong>
-                <p style="font-size: 11px; color: #4338ca; line-height: 1.35;">唯一の確定データ (Queues, Orders, Outbox)</p>
-              </div>
-              <div class="feature-card accent-left" style="padding: 12px 14px 12px 16px; gap: 4px; --card-accent: #10b981;">
-                <strong style="color: #065f46; font-size: 13px;">⚡ LINEワーカー</strong>
-                <p style="font-size: 11px; color: #047857; line-height: 1.35;">BullMQ ➔ LINE Messaging API</p>
-              </div>
-            </div>
-          </div>
-
-          <!-- Right: Architecture Geometric Shape Diagram & Principles -->
-          <div style="display: flex; flex-direction: column; justify-content: space-between; gap: 8px;">
-            <!-- Shape Illustration Block -->
-            <div class="architecture-diagram">
-              <img src="../images/slide/05-arch-shapes.svg" alt="Web・LIFF、Express API、PostgreSQL、LINEワーカーの構成図">
-            </div>
-
-            <!-- Redis Coordination Card -->
-            <div class="feature-card accent-left" style="padding: 10px 14px 10px 16px; gap: 2px; --card-accent: #ef4444;">
-              <strong style="color: #b91c1c; font-size: 12.5px;">🔴 Redis 協調レイヤー</strong>
-              <p style="font-size: 11px; color: var(--ink-soft); line-height: 1.35;">BullMQジョブキュー • SSE用Pub/Sub • 短期キャッシュ</p>
-            </div>
-
-            <!-- Principle 1 -->
-            <div style="background: #eaf8ef; border: 1px solid #bbf7d0; border-radius: 10px; padding: 8px 12px;">
-              <div style="font-size: 9px; font-weight: 800; color: #08713d; text-transform: uppercase;">Source of Truth</div>
-              <div style="font-size: 12px; font-weight: 700; color: var(--brand-ink); margin-top: 1px;">PostgreSQL = 信頼できる唯一の情報源</div>
-            </div>
-
-            <!-- Principle 2 -->
-            <div style="background: #f1f5f9; border: 1px solid #cbd5e1; border-radius: 10px; padding: 8px 12px;">
-              <div style="font-size: 9px; font-weight: 800; color: #475569; text-transform: uppercase;">Coordination Layer</div>
-              <div style="font-size: 12px; font-weight: 700; color: #1e293b; margin-top: 1px;">Redis / BullMQ / SSE = 協調・非同期配信</div>
-            </div>
-          </div>
-
+        <div class="tech-view">
+          <ul>
+            <li><img src="../images/slide/tech/express.svg" alt=""><div><h2>Node.js + Express</h2><p>Node.js上でExpressが受付リクエストを処理します。</p></div></li>
+            <li><img src="../images/slide/tech/postgresql.svg" alt=""><div><h2>PostgreSQL</h2><p>発券・注文・在庫をまとめて管理するデータベースです。</p></div></li>
+            <li><img src="../images/slide/tech/redis.svg" alt=""><div><h2>Redis + BullMQ</h2><p>LINE通知を別処理で送り、一時的なエラーなら再送します。</p></div></li>
+          </ul>
+          <div class="tech-shots tech-desktop"><button type="button" class="screen-zoom"><img src="../images/guide/42-ticket-called.png" alt="スタッフの呼び出し画面"></button></div>
         </div>
       `,
-      notes: `
-        <p><strong>⏱ 所要時間：1分15秒（06:45〜08:00）</strong></p>
-        <ul>
-          <li>クライアント層（React：LINE LIFF ＋ 管理用Web）</li>
-          <li>API・確定データ層（Express TypeScript ＋ PostgreSQL）</li>
-          <li>非同期配信層（Redis ＋ BullMQ ＋ LINE通知ワーカー）</li>
-        </ul>
-      `
+      notes: `<p>お客様が受付を確定すると、ノードジェイエスとエクスプレスで内容を確認します。ポストグレスキューエルで発券、注文、在庫の確保をまとめて処理します。最後の一杯を二人が同時に注文しても、受け付けるのは一人だけです。ライン通知はレディスとブルエムキューで別に処理します。</p>`
     },
     {
       id: "slide-9",
-      tag: "コアエンジニアリング",
-      headerBadge: "技術的挑戦",
-      title: "注力した3つの技術課題",
-      subtitle: "データ整合性、認可境界、高信頼な非同期配信",
+      tag: "運用機能",
+      headerBadge: "FEATURES",
+      title: "店舗の運営を支える3つの機能",
+      subtitle: "画像をクリックすると、各画面を確認できます。",
       bodyHtml: `
-        <div style="display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; width: 100%; height: 100%;">
-          
-          <!-- Card 1: Transactional Correctness -->
-          <div class="feature-card accent-top" style="--card-accent: var(--line-green); padding: 18px 20px; display: flex; flex-direction: column; justify-content: space-between; gap: 12px;">
-            <div style="display: flex; flex-direction: column; gap: 6px;">
-              <div style="display: flex; align-items: center; justify-content: space-between;">
-                <span class="badge badge-green" style="font-size: 11px;">技術課題 01</span>
-                <span style="font-size: 18px;">🔒</span>
-              </div>
-              <h3 style="font-size: 15px; color: var(--brand-ink); line-height: 1.35;">1. トランザクション整合性</h3>
-              <div style="font-size: 12px; font-weight: 700; color: var(--brand-deep);">発券 ＋ 注文 ＋ 在庫引当 ＋ 決済連動</div>
-              <p style="font-size: 12.5px; color: var(--ink-soft); line-height: 1.5;">
-                チケット発行・注文明細・在庫引当を単一のACIDトランザクション内で不可分に処理。行ロックで過剰引当を防止。
-              </p>
-            </div>
-            
-            <!-- Shape Illustration 1 -->
-            <div style="flex: 1; min-height: 130px; max-height: 185px; width: 100%; display: flex; align-items: center; justify-content: center; background: #ffffff; border: 1px solid #e2eee7; border-radius: 12px; padding: 12px;">
-              <img src="../images/slide/06-shape-transaction.svg" alt="トランザクション図" style="width: 100%; height: 100%; object-fit: contain;">
-            </div>
-
-            <div style="background: rgba(6, 199, 85, 0.08); border: 1px dashed rgba(6, 199, 85, 0.35); border-radius: 8px; padding: 7px 10px; font-size: 11px; font-family: var(--font-family-code); color: var(--brand-ink); text-align: center;">
-              ACIDトランザクション • 行ロック • 制約
-            </div>
-          </div>
-
-          <!-- Card 2: Authorization Boundaries -->
-          <div class="feature-card accent-top" style="--card-accent: #3B82F6; padding: 18px 20px; display: flex; flex-direction: column; justify-content: space-between; gap: 12px;">
-            <div style="display: flex; flex-direction: column; gap: 6px;">
-              <div style="display: flex; align-items: center; justify-content: space-between;">
-                <span class="badge" style="background: #e0f2fe; color: #0369a1; border-color: rgba(3,105,161,0.2); font-size: 11px;">技術課題 02</span>
-                <span style="font-size: 18px;">🛡️</span>
-              </div>
-              <h3 style="font-size: 15px; color: #1e3a8a; line-height: 1.35;">2. 認可境界とスコープ分離</h3>
-              <div style="font-size: 12px; font-weight: 700; color: #1d4ed8;">事業者 (Org) ➔ 店舗 ➔ 担当キュー</div>
-              <p style="font-size: 12.5px; color: var(--ink-soft); line-height: 1.5;">
-                ブラウザからのIDを過信せず、認証セッションとDBから権限スコープを再導出。スタッフは担当キューのみ操作。
-              </p>
-            </div>
-
-            <!-- Shape Illustration 2 -->
-            <div style="flex: 1; min-height: 130px; max-height: 185px; width: 100%; display: flex; align-items: center; justify-content: center; background: #ffffff; border: 1px solid #dbeafe; border-radius: 12px; padding: 12px;">
-              <img src="../images/slide/06-shape-auth.svg" alt="認可境界図" style="width: 100%; height: 100%; object-fit: contain;">
-            </div>
-
-            <div style="background: rgba(59, 130, 246, 0.08); border: 1px dashed rgba(59, 130, 246, 0.35); border-radius: 8px; padding: 7px 10px; font-size: 11px; font-family: var(--font-family-code); color: #1e40af; text-align: center;">
-              ブラウザIDは選択肢、権限はサーバー判定
-            </div>
-          </div>
-
-          <!-- Card 3: Reliable Async Delivery -->
-          <div class="feature-card accent-top" style="--card-accent: #8B5CF6; padding: 18px 20px; display: flex; flex-direction: column; justify-content: space-between; gap: 12px;">
-            <div style="display: flex; flex-direction: column; gap: 6px;">
-              <div style="display: flex; align-items: center; justify-content: space-between;">
-                <span class="badge" style="background: #f3e8ff; color: #6b21a8; border-color: rgba(107,33,168,0.2); font-size: 11px;">技術課題 03</span>
-                <span style="font-size: 18px;">📬</span>
-              </div>
-              <h3 style="font-size: 15px; color: #4c1d95; line-height: 1.35;">3. 高信頼な非同期配信</h3>
-              <div style="font-size: 12px; font-weight: 700; color: #6d28d9;">永続化Outbox ➔ BullMQ ➔ LINE API</div>
-              <p style="font-size: 12.5px; color: var(--ink-soft); line-height: 1.5;">
-                業務確定と通知送信を分離。Outbox意図を永続化し、冪等キーを用いた指数バックオフ付きリトライにより安全に配信。
-              </p>
-            </div>
-
-            <!-- Shape Illustration 3 -->
-            <div style="flex: 1; min-height: 130px; max-height: 185px; width: 100%; display: flex; align-items: center; justify-content: center; background: #ffffff; border: 1px solid #ede9fe; border-radius: 12px; padding: 12px;">
-              <img src="../images/slide/06-shape-outbox.svg" alt="非同期配信図" style="width: 100%; height: 100%; object-fit: contain;">
-            </div>
-
-            <div style="background: rgba(139, 92, 246, 0.08); border: 1px dashed rgba(139, 92, 246, 0.35); border-radius: 8px; padding: 7px 10px; font-size: 11px; font-family: var(--font-family-code); color: #5b21b6; text-align: center;">
-              業務確定後の安全なリトライ＆重複防止
-            </div>
-          </div>
-
+        <div class="feature-shots">
+          <button type="button" data-shots="languageGallery" data-first="0">
+            <span><img src="../images/slide/tech/language-menu.png" alt=""></span>
+            <strong>多言語対応 <i>↗</i></strong><small>日本語・ベトナム語・英語を選べます。</small>
+          </button>
+          <button type="button" data-shots="scopeGallery" data-first="0">
+            <span><img src="../images/slide/tech/branch-management.png" alt=""></span>
+            <strong>店舗・窓口別のサービス <i>↗</i></strong><small>店舗ごとに窓口を設け、窓口ごとにサービスを設定できます。</small>
+          </button>
+          <button type="button" class="screen-zoom">
+            <span><img src="../images/slide/tech/business-hours.png" alt="営業時間と休業日"></span>
+            <strong>営業時間と休業日 <i>↗</i></strong><small>営業時間と休業日を設定し、時間外はオンライン受付を自動で停止します。</small>
+          </button>
         </div>
       `,
-      notes: `
-        <p><strong>⏱ 所要時間：1分45秒（08:00〜09:45）</strong></p>
-        <ul>
-          <li>トランザクション整合性（発券・注文・在庫引当のACID保証）</li>
-          <li>認可境界とスコープ分離（サーバー側での権限検証）</li>
-          <li>高信頼な非同期配信（永続化Outbox ＋ リトライ制御）</li>
-        </ul>
-      `
+      notes: `<p>日本語、ベトナム語、英語に対応しています。店舗ごとに窓口を設け、窓口ごとにサービスを設定できます。お店は営業時間と休業日を設定できます。例えば、月曜日が定休日なら、その日はオンライン受付が自動で止まります。それでは、皆さんもスマートフォンで受付をしてみてください。</p>`
     },
     {
       id: "slide-10",
-      tag: "障害耐性と信頼性",
-      headerBadge: "障害耐性",
-      title: "ハッピーパスだけでは終わらせない設計",
-      subtitle: "障害発生時にも業務状態を守り、安全に機能縮退（Graceful Degradation）する仕組み",
+      tag: "体験デモ",
+      headerBadge: "LIVE DEMO",
+      title: "QRコードを読み取ってLINEで受付",
+      subtitle: "うどん慎 · 東京本店",
       bodyHtml: `
-        <div class="content-text" style="gap: 12px;">
-          <!-- Core Statement Highlight -->
-          <div style="background: linear-gradient(135deg, #0b4b2d, #08713d); color: #ffffff; border-radius: 12px; padding: 12px 18px; box-shadow: var(--shadow-sm); font-size: 14px; font-weight: 750;">
-            “障害時は機能縮退にとどめ、業務データを絶対に破壊しない”
-          </div>
-
-          <!-- 6 Spacious Bullet Cards Grid (2 columns x 3 rows) -->
-          <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 10px;">
-            <div class="feature-card" style="padding: 10px 14px; gap: 3px;">
-              <div style="font-weight: 750; font-size: 12.5px; color: var(--brand-deep);">🐘 PostgreSQL (ACID保証)</div>
-              <p style="font-size: 11.5px; color: var(--ink-soft); line-height: 1.4;">業務状態の唯一の確定元として厳格保護</p>
-            </div>
-            <div class="feature-card" style="padding: 10px 14px; gap: 3px;">
-              <div style="font-weight: 750; font-size: 12.5px; color: var(--brand-deep);">⚡ SSE リアルタイム無効化</div>
-              <p style="font-size: 11.5px; color: var(--ink-soft); line-height: 1.4;">更新トリガー通知 ＋ REST最新取得</p>
-            </div>
-            <div class="feature-card" style="padding: 10px 14px; gap: 3px;">
-              <div style="font-weight: 750; font-size: 12.5px; color: var(--brand-deep);">🔄 REST自動フォールバック</div>
-              <p style="font-size: 11.5px; color: var(--ink-soft); line-height: 1.4;">SSE切断時は短周期ポーリングへ自動移行</p>
-            </div>
-            <div class="feature-card" style="padding: 10px 14px; gap: 3px;">
-              <div style="font-weight: 750; font-size: 12.5px; color: var(--brand-deep);">📬 LINE通信障害の隔離</div>
-              <p style="font-size: 11.5px; color: var(--ink-soft); line-height: 1.4;">外部APIエラーで店頭の受付・発券を止めない設計</p>
-            </div>
-            <div class="feature-card" style="padding: 10px 14px; gap: 3px;">
-              <div style="font-weight: 750; font-size: 12.5px; color: var(--brand-deep);">🔒 サーバー決済検証</div>
-              <p style="font-size: 11.5px; color: var(--ink-soft); line-height: 1.4;">クライアント単独の決済完了宣言不許可</p>
-            </div>
-            <div class="feature-card" style="padding: 10px 14px; gap: 3px;">
-              <div style="font-weight: 750; font-size: 12.5px; color: var(--brand-deep);">🧪 自動検証＆リハーサル</div>
-              <p style="font-size: 11.5px; color: var(--ink-soft); line-height: 1.4;">CI / E2E / マイグレーション / 復旧検証</p>
-            </div>
-          </div>
-        </div>
-        <div class="media-container" style="flex-direction: column; align-items: center;">
-          <div class="browser-frame">
-            <div class="browser-content">
-              <img src="../images/slide/07-reliability-monitoring.png" alt="スタッフ受付ワークスペース">
-            </div>
-          </div>
-          <div style="margin-top: 8px; font-size: 11px; color: var(--text-muted); text-align: center;">
-            ※ リアルタイム更新・自動ポーリング復旧・障害分離の運用画面
+        <div class="demo-join">
+          <button type="button" id="qr-card-trigger"><img src="../images/slide/live-demo-qr.svg" alt="LINE QR"><span>QRコードを拡大 ↗</span></button>
+          <div><ol><li>QRコードを読み取り、LINEを開く。</li><li>窓口とメニューを選んで受付。</li><li>チケットを開いてLINEの通知を待つ。</li></ol>
+            <p>デモ決済のため、実際の請求はありません。</p>
           </div>
         </div>
       `,
-      notes: `
-        <p><strong>⏱ 所要時間：1分15秒（09:45〜11:00）</strong></p>
-        <ul>
-          <li>障害時は機能縮退にとどめ、業務データを保護</li>
-          <li>SSE切断時のREST自動ポーリング＆LINE通信障害の隔離</li>
-          <li>サーバー側決済検証とCI／E2E／復旧検証体制</li>
-        </ul>
-      `
-    },
-    {
-      id: "slide-11",
-      tag: "ライブデモ",
-      headerBadge: "ライブデモ",
-      title: "SCAN TO JOIN",
-      subtitle: "スマホのカメラまたはLINEでQRコードを読み取り、実際の順番待ちに参加してください",
-      bodyHtml: `
-        <!-- Giant Clean QR Card (Left Side) -->
-        <div class="interactive-trigger" id="qr-card-trigger" title="クリックでQRコードを最大化表示" style="display: flex; flex-direction: column; align-items: center; justify-content: center; background: #ffffff; border: 2px solid var(--line-green); border-radius: 22px; padding: 18px 24px; width: fit-content; margin: 0 auto; box-shadow: var(--shadow-md); cursor: pointer;">
-          <div style="display: flex; align-items: center; justify-content: space-between; width: 100%; gap: 16px; margin-bottom: 10px;">
-            <span style="font-weight: 800; font-size: 13px; color: #08713d; text-transform: uppercase; letter-spacing: 0.04em;">📍 東京本店 (うどん慎)</span>
-            <span class="badge badge-green" style="font-size: 10px;">🔍 拡大表示</span>
-          </div>
-          
-          <!-- Crisp High-Contrast Vector QR SVG -->
-          <div style="background: #FFFFFF; padding: 16px; border-radius: 16px; width: 312px; height: 312px; display: flex; align-items: center; justify-content: center; box-shadow: inset 0 0 0 1px #e2e8f0;">
-            <img src="../images/slide/live-demo-qr.svg" alt="Live Demo QR Code" style="width: 100%; height: 100%; object-fit: contain;">
-          </div>
-        </div>
-
-        <!-- 5 Steps & Live Instructions (Right Side) -->
-        <div class="content-text" style="gap: 12px;">
-          <div class="feature-card accent-left" style="--card-accent: var(--line-green); padding: 16px 20px 16px 22px; gap: 8px;">
-            <div style="font-weight: 800; font-size: 13px; color: var(--brand-ink); text-transform: uppercase; letter-spacing: 0.04em;">
-              5ステップ体験フロー
-            </div>
-            <ol style="margin: 0; padding-left: 18px; display: flex; flex-direction: column; gap: 4px; font-size: 13px; color: var(--ink-soft); line-height: 1.4;">
-              <li><strong>QRスキャン:</strong> スマホカメラまたはLINEのQRリーダーで読取</li>
-              <li><strong>LINEで開く:</strong> LIFFアプリを開き、LINEログイン</li>
-              <li><strong>受付番号選択:</strong> 受付（窓口）および体験用メニューを選択</li>
-              <li><strong>受付確定:</strong> 受付を確定し、デジタルチケットを発行</li>
-              <li><strong>呼出通知待機:</strong> LINEで呼出メッセージを受信</li>
-            </ol>
-          </div>
-
-          <!-- Flow badge -->
-          <div style="background: #0b4b2d; color: #86efac; border-radius: 10px; padding: 8px 12px; font-size: 11px; font-weight: 700; text-align: center; font-family: var(--font-family-code);">
-            QR → LIFF → 受付 → 呼出 → LINE通知
-          </div>
-
-          <!-- Real money disclaimer -->
-          <div style="background: #fef2f2; border: 1px solid #fca5a5; border-radius: 10px; padding: 7px 12px; font-size: 11px; color: #991b1b; text-align: center; font-weight: 600;">
-            💡 本デモでは実際の金銭請求は一切発生しません。
-          </div>
-        </div>
-      `,
-      notes: `
-        <p><strong>⏱ 所要時間：4分00秒（11:00〜15:00）</strong></p>
-        <ul>
-          <li>参加者によるQRスキャン・LIFF受付の体験</li>
-          <li>スタッフ画面での呼出・対応・完了とLINE通知の実演</li>
-          <li>山田さん・大村さんへの謝辞、振り返りと結び</li>
-        </ul>
-      `
+      notes: `<p>約4分。QRコードを拡大し、参加者の受付後にスタッフ画面で呼び出しから完了までを紹介します。</p>`
     }
   ]
 };

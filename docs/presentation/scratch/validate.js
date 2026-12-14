@@ -15,12 +15,12 @@ const configVi = global.window.PRESENTATION_CONFIG_VI;
 console.log('--- Japanese Config Validation ---');
 console.log('Meta Title:', configJa.meta.title);
 console.log('Total Slides:', configJa.slides.length);
-if (configJa.slides.length !== 11) throw new Error(`JA config has ${configJa.slides.length} slides, expected 11`);
+if (configJa.slides.length !== 10) throw new Error(`JA config has ${configJa.slides.length} slides, expected 10`);
 
 console.log('\n--- Vietnamese Config Validation ---');
 console.log('Meta Title:', configVi.meta.title);
 console.log('Total Slides:', configVi.slides.length);
-if (configVi.slides.length !== 11) throw new Error(`VI config has ${configVi.slides.length} slides, expected 11`);
+if (configVi.slides.length !== 10) throw new Error(`VI config has ${configVi.slides.length} slides, expected 10`);
 
 // Validate images in slide body, journey modal, and scope gallery
 [configJa, configVi].forEach((cfg) => {
@@ -50,7 +50,7 @@ if (configVi.slides.length !== 11) throw new Error(`VI config has ${configVi.sli
     if (!exists) throw new Error(`Missing problem gallery image: ${imgItem.img}`);
   });
 
-  cfg.scopeGallery.images.forEach((imgItem, idx) => {
+  [...cfg.scopeGallery.images, ...cfg.languageGallery.images].forEach((imgItem, idx) => {
     const fullPath = path.resolve('docs/presentation', imgItem.img);
     const exists = fs.existsSync(fullPath);
     console.log(`  Scope Image ${idx + 1} (${imgItem.title}) -> ${imgItem.img} => ${exists ? 'EXISTS' : 'MISSING'}`);
@@ -61,9 +61,9 @@ if (configVi.slides.length !== 11) throw new Error(`VI config has ${configVi.sli
 // Check the LIFF URL is only exposed as the zoom modal's copy target.
 const demoUrl = 'https://liff.line.me/2010516188-KAcYkLTh/qr/70f7e730ae944f1635b18a51c5408b563969';
 [configJa, configVi].forEach((cfg) => {
-  const slide11 = cfg.slides[10];
-  if (slide11.bodyHtml.includes(demoUrl)) {
-    throw new Error('Slide 11 still contains the LIFF URL');
+  const slide10 = cfg.slides[9];
+  if (slide10.bodyHtml.includes(demoUrl)) {
+    throw new Error('Slide 10 still contains the LIFF URL');
   }
 });
 ['index.html', 'index.vi.html'].forEach((file) => {
@@ -82,12 +82,10 @@ const demoUrl = 'https://liff.line.me/2010516188-KAcYkLTh/qr/70f7e730ae944f1635b
   }
 });
 
-// Check Slide 10 uses 07-reliability-monitoring.png
-[configJa, configVi].forEach((cfg) => {
-  const slide10 = cfg.slides[9];
-  if (!slide10.bodyHtml.includes('07-reliability-monitoring.png')) {
-    throw new Error('Slide 10 does not use 07-reliability-monitoring.png');
-  }
-});
-
-console.log('\n>>> ALL DARK THEME, SHAPE DIAGRAMS, QR LINK, AND VALIDATION CHECKS PASSED 100%! <<<');
+for (const cfg of [configJa, configVi]) {
+  cfg.slides.forEach((slide, i) => {
+    if (slide.id !== 'slide-' + (i + 1)) throw new Error('Invalid slide sequence');
+  });
+  if (!cfg.slides[9].bodyHtml.includes('live-demo-qr.svg')) throw new Error('Missing demo QR');
+}
+console.log('Both presentations and all slide assets validated.');

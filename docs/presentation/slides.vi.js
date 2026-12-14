@@ -37,15 +37,42 @@ window.PRESENTATION_CONFIG_VI = {
       { title: "3. Khó khăn khi gọi số & quản lý hàng dài (Áp lực vận hành)", img: "../images/slide/slide-02/waiting-3.jpg" }
     ]
   },
+  languageGallery: {
+    "title": "日本語",
+    "closeBtn": "✕ Đóng (Esc)",
+    "images": [
+      { "title": "Chọn ngôn ngữ", "img": "../images/slide/tech/language-menu.png" },
+      {
+        "title": "日本語",
+        "img": "../images/slide/tech/locale-ja.png"
+      },
+      {
+        "title": "Tiếng Việt",
+        "img": "../images/slide/tech/locale-vi.png"
+      },
+      {
+        "title": "English",
+        "img": "../images/slide/tech/locale-en.png"
+      }
+    ]
+  },
   scopeGallery: {
-    title: "🖥️ Bộ ảnh giao diện & Quản trị hệ thống",
-    closeBtn: "✕ Đóng (Esc)",
-    images: [
-      { title: "1. Trang chủ hệ thống (Landing Page)", img: "../images/slide/01-landing-page.png" },
-      { title: "2. Danh mục sản phẩm & Dịch vụ (Owner Catalog)", img: "../images/slide/slide-04/13-owner-product-catalog.png" },
-      { title: "3. Quản lý Chi nhánh & Hàng đợi (Branch Manager)", img: "../images/slide/slide-04/19-branch-manager-dashboard.png" },
-      { title: "4. Quản lý Tồn kho & Đặt trước (Stock Management)", img: "../images/slide/slide-04/QR-Code.png" },
-      { title: "5. Không gian làm việc của nhân viên (Staff Workspace)", img: "../images/slide/slide-04/40-staff-workspace-desktop.png" }
+    "title": "Chi nhánh",
+    "closeBtn": "✕ Đóng (Esc)",
+    "images": [
+      { "title": "Quản lý chi nhánh", "img": "../images/slide/tech/branch-management.png" },
+      {
+        "title": "Chi nhánh",
+        "img": "../images/guide/15-owner-branches.png"
+      },
+      {
+        "title": "Quầy tiếp nhận",
+        "img": "../images/guide/22-queue-list.png"
+      },
+      {
+        "title": "Dịch vụ theo quầy",
+        "img": "../images/guide/24-queue-product-assignment.png"
+      }
     ]
   },
   slides: [
@@ -196,10 +223,13 @@ window.PRESENTATION_CONFIG_VI = {
       tag: "Lợi ích",
       headerBadge: "BENEFITS",
       title: "Khách chủ động hơn, quán bớt việc điều phối",
-      subtitle: "Minh họa bằng AI",
+      subtitle: "",
       bodyHtml: `
         <figure class="queue-story queue-value">
-          <img src="../images/slide/queue-benefits.png" alt="Khách uống cà phê trong lúc chờ và nhân viên phục vụ tại quầy">
+          <div class="benefit-photos">
+            <img src="../images/slide/cherry-blossom-family.png" alt="Gia đình chụp ảnh dưới tán hoa anh đào">
+            <img src="../images/slide/menya-ueda.jpg" alt="Phục vụ mì ramen tại quầy ở Menya Ueda">
+          </div>
           <figcaption><div><strong>Khách hàng</strong><h3>Dùng thời gian chờ theo ý mình</h3><p>Biết khi nào cần quay lại mà không phải đứng trước cửa.</p></div><div><strong>Cửa hàng</strong><h3>Dành thêm thời gian cho khách tại quầy</h3><p>Lối vào bớt đông, nhân viên đỡ phải gọi số nhiều lần.</p></div></figcaption>
         </figure>
       `,
@@ -207,367 +237,79 @@ window.PRESENTATION_CONFIG_VI = {
     },
     {
       id: "slide-7",
-      tag: "Phạm vi sản phẩm",
-      headerBadge: "Domain Scope",
-      title: "Không chỉ là một màn hình lấy số",
-      subtitle: "Một customer flow đơn giản kéo theo nhiều domain phía sau",
+      tag: "Giao diện",
+      headerBadge: "FRONTEND",
+      title: "Bên trong LINE Smart Queue Assistant có gì?",
+      subtitle: "",
       bodyHtml: `
-        <div class="content-text" style="gap: 12px;">
-          <div style="display: grid; grid-template-columns: repeat(2, 1fr); gap: 8px;">
-            <div class="feature-card" style="padding: 9px 12px; gap: 2px;">
-              <h3 style="font-size: 13px; color: var(--brand-deep);">👤 LINE / LIFF Identity</h3>
-              <p style="font-size: 11px; line-height: 1.35;">Xác thực danh tính &amp; mapping profile</p>
-            </div>
-            <div class="feature-card" style="padding: 9px 12px; gap: 2px;">
-              <h3 style="font-size: 13px; color: var(--brand-deep);">🏢 Multi-tenant Org</h3>
-              <p style="font-size: 11px; line-height: 1.35;">Phân tách dữ liệu doanh nghiệp an toàn</p>
-            </div>
-            <div class="feature-card" style="padding: 9px 12px; gap: 2px;">
-              <h3 style="font-size: 13px; color: var(--brand-deep);">📍 Branch &amp; Multi-Queue</h3>
-              <p style="font-size: 11px; line-height: 1.35;">1 QR chi nhánh, nhiều hàng đợi song song</p>
-            </div>
-            <div class="feature-card" style="padding: 9px 12px; gap: 2px;">
-              <h3 style="font-size: 13px; color: var(--brand-deep);">📦 Orders &amp; Booking</h3>
-              <p style="font-size: 11px; line-height: 1.35;">Gắn kết Ticket với giỏ hàng &amp; dịch vụ</p>
-            </div>
-            <div class="feature-card" style="padding: 9px 12px; gap: 2px;">
-              <h3 style="font-size: 13px; color: var(--brand-deep);">🏷️ Inventory &amp; Stock</h3>
-              <p style="font-size: 11px; line-height: 1.35;">Khóa &amp; reserve finite stock trong transaction</p>
-            </div>
-            <div class="feature-card" style="padding: 9px 12px; gap: 2px;">
-              <h3 style="font-size: 13px; color: var(--brand-deep);">💳 Demo Payment</h3>
-              <p style="font-size: 11px; line-height: 1.35;">Mô phỏng checkout, webhook &amp; refund</p>
-            </div>
-            <div class="feature-card" style="padding: 9px 12px; gap: 2px;">
-              <h3 style="font-size: 13px; color: var(--brand-deep);">🧑‍💼 Staff Operations</h3>
-              <p style="font-size: 11px; line-height: 1.35;">Call / Serve / Complete scoped theo Queue</p>
-            </div>
-            <div class="feature-card" style="padding: 9px 12px; gap: 2px;">
-              <h3 style="font-size: 13px; color: var(--brand-deep);">💬 LINE Messaging</h3>
-              <p style="font-size: 11px; line-height: 1.35;">Tự động gửi push notifications &amp; rich template</p>
-            </div>
-            <div class="feature-card" style="padding: 9px 12px; gap: 2px;">
-              <h3 style="font-size: 13px; color: var(--brand-deep);">⚡ Realtime Updates</h3>
-              <p style="font-size: 11px; line-height: 1.35;">SSE invalidation kết hợp REST snapshot</p>
-            </div>
-            <div class="feature-card" style="padding: 9px 12px; gap: 2px;">
-              <h3 style="font-size: 13px; color: var(--brand-deep);">🌐 JA / VI / EN</h3>
-              <p style="font-size: 11px; line-height: 1.35;">Đa ngôn ngữ xuyên suốt các giao diện</p>
-            </div>
-          </div>
-        </div>
-        <div class="media-container">
-          <div class="browser-frame interactive-trigger" id="scope-gallery-trigger" title="Bấm để xem 5 ảnh giao diện quản trị">
-            <div class="browser-content">
-              <img src="../images/slide/slide-04/owner-organization-dashboard.png" alt="Tổng quan hệ thống">
-            </div>
-          </div>
+        <div class="tech-view">
+          <ul>
+            <li><img src="../images/slide/tech/line.svg" alt=""><div><h2>LINE LIFF</h2><p>Mở ứng dụng ngay trong LINE sau khi quét QR.</p></div></li>
+            <li><img src="../images/slide/tech/react.svg" alt=""><div><h2>React</h2><p>Thư viện tạo giao diện cho khách và nhân viên.</p></div></li>
+            <li><img src="../images/slide/tech/typescript.svg" alt=""><div><h2>TypeScript</h2><p>Ngôn ngữ dùng cho cả giao diện và máy chủ.</p></div></li>
+          </ul>
+          <div class="tech-shots tech-phones"><button type="button" class="screen-zoom"><img src="../images/guide/31-customer-catalog-mobile.png" alt="Chọn món"></button><button type="button" class="screen-zoom"><img src="../images/slide/slide-03/Nhan-thong-bao-tren-line.png" alt="Thông báo LINE"></button></div>
         </div>
       `,
-      notes: `
-        <p><strong>⏱ Thời lượng: 1 phút 15 giây (05:30–06:45)</strong></p>
-        <ul>
-          <li>10 domain nghiệp vụ phía sau (đặt món, giữ tồn kho, thanh toán demo, 3 ngôn ngữ...)</li>
-          <li>Các màn hình quản trị &amp; vận hành (Owner / Branch Manager / Staff)</li>
-        </ul>
-      `
+      notes: `<p>Vậy bên trong LINE Smart Queue Assistant có gì? Em xin bắt đầu từ chiếc điện thoại của khách. LIFF giúp khách mở ứng dụng ngay trong LINE mà không cần cài thêm. Em dùng React để xây dựng màn hình cho khách và nhân viên. TypeScript là ngôn ngữ em dùng cho cả giao diện và máy chủ.</p>`
     },
     {
       id: "slide-8",
-      tag: "Kiến trúc hệ thống",
-      headerBadge: "System Architecture",
-      title: "Simple product flow, serious backend boundaries",
-      subtitle: "TypeScript Modular Monolith kết hợp PostgreSQL Authoritative State và Asynchronous Outbox Delivery",
+      tag: "Máy chủ và dữ liệu",
+      headerBadge: "BACKEND",
+      title: "Khi khách lấy số, hệ thống xử lý thế nào?",
+      subtitle: "",
       bodyHtml: `
-        <div style="display: grid; grid-template-columns: 1.4fr 1fr; gap: 20px; width: 100%; align-items: stretch;">
-          
-          <!-- Left: Structure & Pipeline Cards -->
-          <div style="display: flex; flex-direction: column; justify-content: space-between; gap: 8px;">
-            <!-- Tier 1: Client -->
-            <div class="feature-card accent-left" style="padding: 14px 18px 14px 20px; gap: 4px; --card-accent: #38bdf8;">
-              <div style="display: flex; align-items: center; justify-content: space-between;">
-                <strong style="color: var(--brand-ink); font-size: 14px;">📱 💻 Client Tier (React SPA)</strong>
-                <span class="badge" style="font-size: 10px;">Client Tier</span>
-              </div>
-              <p style="font-size: 12px; color: var(--ink-soft); line-height: 1.4;">LINE LIFF (Mobile) ＋ Web App (Desktop)</p>
-            </div>
-
-            <!-- Connector 1 -->
-            <div style="text-align: center; color: var(--brand-deep); font-size: 11px; font-family: var(--font-family-code); font-weight: 700;">
-              ↓ HTTPS (REST APIs ＋ Server-Sent Events / SSE) ↓
-            </div>
-
-            <!-- Tier 2: Monolith API -->
-            <div class="feature-card accent-left" style="padding: 14px 18px 14px 20px; gap: 4px; --card-accent: var(--line-green);">
-              <div style="display: flex; align-items: center; justify-content: space-between;">
-                <strong style="color: var(--brand-deep); font-size: 14px;">⚙️ Express API (Modular Monolith)</strong>
-                <span class="badge badge-green" style="font-size: 10px;">Backend Core</span>
-              </div>
-              <p style="font-size: 12px; color: var(--ink-soft); line-height: 1.4;">ACID Transaction • Auth Guards • Durable Outbox Writer</p>
-            </div>
-
-            <!-- Connector 2 -->
-            <div style="text-align: center; color: var(--brand-deep); font-size: 11px; font-family: var(--font-family-code); font-weight: 700;">
-              ↓ Commit Database &amp; Outbox Intent ｜ Async Dispatch ↓
-            </div>
-
-            <!-- Tier 3: Storage & Delivery -->
-            <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 10px;">
-              <div class="feature-card accent-left" style="padding: 12px 14px 12px 16px; gap: 4px; --card-accent: #6366f1;">
-                <strong style="color: #3730a3; font-size: 13px;">🐘 PostgreSQL</strong>
-                <p style="font-size: 11px; color: #4338ca; line-height: 1.35;">Source of Truth (Queues, Orders, Outbox)</p>
-              </div>
-              <div class="feature-card accent-left" style="padding: 12px 14px 12px 16px; gap: 4px; --card-accent: #10b981;">
-                <strong style="color: #065f46; font-size: 13px;">⚡ LINE Worker</strong>
-                <p style="font-size: 11px; color: #047857; line-height: 1.35;">BullMQ ➔ LINE Messaging API</p>
-              </div>
-            </div>
-          </div>
-
-          <!-- Right: Architecture Geometric Shape Diagram & Principles -->
-          <div style="display: flex; flex-direction: column; justify-content: space-between; gap: 8px;">
-            <!-- Shape Illustration Block -->
-            <div class="architecture-diagram">
-              <img src="../images/slide/05-arch-shapes.svg" alt="Sơ đồ gồm Web, LIFF, Express API, PostgreSQL và LINE Worker">
-            </div>
-
-            <!-- Redis Coordination Card -->
-            <div class="feature-card accent-left" style="padding: 10px 14px 10px 16px; gap: 2px; --card-accent: #ef4444;">
-              <strong style="color: #b91c1c; font-size: 12.5px;">🔴 Redis Coordination Layer</strong>
-              <p style="font-size: 11px; color: var(--ink-soft); line-height: 1.35;">BullMQ Job Queue • SSE Pub/Sub • Short Cache</p>
-            </div>
-
-            <!-- Principle 1 -->
-            <div style="background: #eaf8ef; border: 1px solid #bbf7d0; border-radius: 10px; padding: 8px 12px;">
-              <div style="font-size: 9px; font-weight: 800; color: #08713d; text-transform: uppercase;">Source of Truth</div>
-              <div style="font-size: 12px; font-weight: 700; color: var(--brand-ink); margin-top: 1px;">PostgreSQL = Dữ liệu nghiệp vụ tin cậy</div>
-            </div>
-
-            <!-- Principle 2 -->
-            <div style="background: #f1f5f9; border: 1px solid #cbd5e1; border-radius: 10px; padding: 8px 12px;">
-              <div style="font-size: 9px; font-weight: 800; color: #475569; text-transform: uppercase;">Coordination Layer</div>
-              <div style="font-size: 12px; font-weight: 700; color: #1e293b; margin-top: 1px;">Redis / BullMQ / SSE = Điều phối &amp; gửi async</div>
-            </div>
-          </div>
-
+        <div class="tech-view">
+          <ul>
+            <li><img src="../images/slide/tech/express.svg" alt=""><div><h2>Node.js + Express</h2><p>Express là framework xử lý yêu cầu lấy số trên Node.js.</p></div></li>
+            <li><img src="../images/slide/tech/postgresql.svg" alt=""><div><h2>PostgreSQL</h2><p>Cơ sở dữ liệu lưu vé, đơn và tồn kho cùng lúc.</p></div></li>
+            <li><img src="../images/slide/tech/redis.svg" alt=""><div><h2>Redis + BullMQ</h2><p>Gửi tin LINE và thử lại nếu gặp lỗi tạm thời.</p></div></li>
+          </ul>
+          <div class="tech-shots tech-desktop"><button type="button" class="screen-zoom"><img src="../images/guide/42-ticket-called.png" alt="Nhân viên xem lượt đang gọi"></button></div>
         </div>
       `,
-      notes: `
-        <p><strong>⏱ Thời lượng: 1 phút 15 giây (06:45–08:00)</strong></p>
-        <ul>
-          <li>Tầng Client (React SPA: LINE LIFF + Web quản trị)</li>
-          <li>Tầng Backend &amp; dữ liệu chuẩn (Express TypeScript + PostgreSQL)</li>
-          <li>Tầng điều phối &amp; gửi thông báo async (Redis + BullMQ + LINE Worker)</li>
-        </ul>
-      `
+      notes: `<p>Khi khách xác nhận, máy chủ dùng Node.js và Express để kiểm tra yêu cầu. PostgreSQL lưu vé, đơn hàng và giữ món cùng lúc. Ví dụ, nếu chỉ còn một phần udon, hai khách không thể cùng đặt thành công. Redis và BullMQ giúp gửi tin LINE riêng, nên quầy có thể tiếp tục phục vụ trong lúc chờ gửi tin.</p>`
     },
     {
       id: "slide-9",
-      tag: "3 Bài toán kỹ thuật",
-      headerBadge: "Core Engineering",
-      title: "3 bài toán kỹ thuật em tập trung nhất",
-      subtitle: "Đảm bảo tính toàn vẹn dữ liệu, ranh giới phân quyền và độ tin cậy khi gửi tin nhắn",
+      tag: "Tính năng bổ sung",
+      headerBadge: "FEATURES",
+      title: "Ba tính năng hỗ trợ vận hành",
+      subtitle: "Bấm vào ảnh để xem từng màn hình.",
       bodyHtml: `
-        <div style="display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; width: 100%; height: 100%;">
-          
-          <!-- Card 1: Transactional Correctness -->
-          <div class="feature-card accent-top" style="--card-accent: var(--line-green); padding: 18px 20px; display: flex; flex-direction: column; justify-content: space-between; gap: 12px;">
-            <div style="display: flex; flex-direction: column; gap: 6px;">
-              <div style="display: flex; align-items: center; justify-content: space-between;">
-                <span class="badge badge-green" style="font-size: 11px;">Challenge 01</span>
-                <span style="font-size: 18px;">🔒</span>
-              </div>
-              <h3 style="font-size: 15px; color: var(--brand-ink); line-height: 1.35;">1. Transactional Correctness</h3>
-              <div style="font-size: 12px; font-weight: 700; color: var(--brand-deep);">Order + Ticket + Stock + Payment</div>
-              <p style="font-size: 12.5px; color: var(--ink-soft); line-height: 1.5;">
-                Gom nhóm quá trình cấp Ticket, Order Items và Stock Reservation trong một Atomic Transaction duy nhất.
-              </p>
-            </div>
-
-            <!-- Shape Illustration 1 -->
-            <div style="flex: 1; min-height: 130px; max-height: 185px; width: 100%; display: flex; align-items: center; justify-content: center; background: #ffffff; border: 1px solid #e2eee7; border-radius: 12px; padding: 12px;">
-              <img src="../images/slide/06-shape-transaction.svg" alt="Transactional Correctness" style="width: 100%; height: 100%; object-fit: contain;">
-            </div>
-
-            <div style="background: rgba(6, 199, 85, 0.08); border: 1px dashed rgba(6, 199, 85, 0.35); border-radius: 8px; padding: 7px 10px; font-size: 11px; font-family: var(--font-family-code); color: var(--brand-ink); text-align: center;">
-              Atomic Transaction • Row Locks • Constraints
-            </div>
-          </div>
-
-          <!-- Card 2: Authorization Boundaries -->
-          <div class="feature-card accent-top" style="--card-accent: #3B82F6; padding: 18px 20px; display: flex; flex-direction: column; justify-content: space-between; gap: 12px;">
-            <div style="display: flex; flex-direction: column; gap: 6px;">
-              <div style="display: flex; align-items: center; justify-content: space-between;">
-                <span class="badge" style="background: #e0f2fe; color: #0369a1; border-color: rgba(3,105,161,0.2); font-size: 11px;">Challenge 02</span>
-                <span style="font-size: 18px;">🛡️</span>
-              </div>
-              <h3 style="font-size: 15px; color: #1e3a8a; line-height: 1.35;">2. Authorization Boundaries</h3>
-              <div style="font-size: 12px; font-weight: 700; color: #1d4ed8;">Org ➔ Branch ➔ Queue Scope</div>
-              <p style="font-size: 12.5px; color: var(--ink-soft); line-height: 1.5;">
-                Backend độc lập derive quyền từ session identity và database. Staff chỉ thao tác đúng Queue được gán.
-              </p>
-            </div>
-
-            <!-- Shape Illustration 2 -->
-            <div style="flex: 1; min-height: 130px; max-height: 185px; width: 100%; display: flex; align-items: center; justify-content: center; background: #ffffff; border: 1px solid #dbeafe; border-radius: 12px; padding: 12px;">
-              <img src="../images/slide/06-shape-auth-en.svg" alt="Authorization Boundaries" style="width: 100%; height: 100%; object-fit: contain;">
-            </div>
-
-            <div style="background: rgba(59, 130, 246, 0.08); border: 1px dashed rgba(59, 130, 246, 0.35); border-radius: 8px; padding: 7px 10px; font-size: 11px; font-family: var(--font-family-code); color: #1e40af; text-align: center;">
-              Browser IDs are selectors, never authority
-            </div>
-          </div>
-
-          <!-- Card 3: Reliable Async Delivery -->
-          <div class="feature-card accent-top" style="--card-accent: #8B5CF6; padding: 18px 20px; display: flex; flex-direction: column; justify-content: space-between; gap: 12px;">
-            <div style="display: flex; flex-direction: column; gap: 6px;">
-              <div style="display: flex; align-items: center; justify-content: space-between;">
-                <span class="badge" style="background: #f3e8ff; color: #6b21a8; border-color: rgba(107,33,168,0.2); font-size: 11px;">Challenge 03</span>
-                <span style="font-size: 18px;">📬</span>
-              </div>
-              <h3 style="font-size: 15px; color: #4c1d95; line-height: 1.35;">3. Reliable Async Delivery</h3>
-              <div style="font-size: 12px; font-weight: 700; color: #6d28d9;">PostgreSQL Outbox ➔ Worker ➔ LINE</div>
-              <p style="font-size: 12.5px; color: var(--ink-soft); line-height: 1.5;">
-                Tách biệt commit nghiệp vụ và gửi notification. Outbox intent được lưu durable, retry tự động với idempotent key.
-              </p>
-            </div>
-
-            <!-- Shape Illustration 3 -->
-            <div style="flex: 1; min-height: 130px; max-height: 185px; width: 100%; display: flex; align-items: center; justify-content: center; background: #ffffff; border: 1px solid #ede9fe; border-radius: 12px; padding: 12px;">
-              <img src="../images/slide/06-shape-outbox-en.svg" alt="Reliable Async Delivery" style="width: 100%; height: 100%; object-fit: contain;">
-            </div>
-
-            <div style="background: rgba(139, 92, 246, 0.08); border: 1px dashed rgba(139, 92, 246, 0.35); border-radius: 8px; padding: 7px 10px; font-size: 11px; font-family: var(--font-family-code); color: #5b21b6; text-align: center;">
-              Durable Outbox &amp; Idempotent Event Delivery
-            </div>
-          </div>
-
+        <div class="feature-shots">
+          <button type="button" data-shots="languageGallery" data-first="0">
+            <span><img src="../images/slide/tech/language-menu.png" alt=""></span>
+            <strong>Đa ngôn ngữ <i>↗</i></strong><small>Khách có thể chọn tiếng Nhật, tiếng Việt hoặc tiếng Anh.</small>
+          </button>
+          <button type="button" data-shots="scopeGallery" data-first="0">
+            <span><img src="../images/slide/tech/branch-management.png" alt=""></span>
+            <strong>Phân cấp dịch vụ <i>↗</i></strong><small>Doanh nghiệp quản lý chi nhánh và chọn dịch vụ cho từng quầy.</small>
+          </button>
+          <button type="button" class="screen-zoom">
+            <span><img src="../images/slide/tech/business-hours.png" alt="Giờ mở cửa và ngày nghỉ"></span>
+            <strong>Giờ mở cửa và ngày nghỉ <i>↗</i></strong><small>Quán đặt giờ mở cửa và ngày nghỉ để tự động ngừng nhận lượt ngoài giờ.</small>
+          </button>
         </div>
       `,
-      notes: `
-        <p><strong>⏱ Thời lượng: 1 phút 45 giây (08:00–09:45)</strong></p>
-        <ul>
-          <li>Transactional Correctness (gom cấp mã, đơn hàng &amp; tồn kho trong 1 ACID transaction)</li>
-          <li>Authorization Boundaries (server tự kiểm tra phân quyền Org → Branch → Queue)</li>
-          <li>Reliable Async Delivery (Outbox bền vững + retry theo idempotent key)</li>
-        </ul>
-      `
+      notes: `<p>Khách có thể chọn tiếng Nhật, Việt hoặc Anh. Mỗi doanh nghiệp có thể quản lý nhiều chi nhánh, mỗi chi nhánh có các quầy và danh sách dịch vụ riêng. Quán có thể đặt giờ mở cửa và ngày nghỉ. Ví dụ, nếu quán nghỉ thứ Hai, hệ thống sẽ không nhận lượt trực tuyến vào ngày đó. Bây giờ, em mời mọi người thử lấy số trên điện thoại.</p>`
     },
     {
       id: "slide-10",
-      tag: "Độ tin cậy & An toàn",
-      headerBadge: "Failure Safety",
-      title: "Không chỉ chạy được happy path",
-      subtitle: "Thiết kế hệ thống suy thoái êm ái (graceful degradation) khi có sự cố",
-      bodyHtml: `
-        <div class="content-text" style="gap: 12px;">
-          <!-- Core Statement Highlight -->
-          <div style="background: linear-gradient(135deg, #0b4b2d, #08713d); color: #ffffff; border-radius: 12px; padding: 12px 18px; box-shadow: var(--shadow-sm); font-size: 14px; font-weight: 750;">
-            “Failure should degrade features — not corrupt business state.”
-          </div>
-
-          <!-- 6 Spacious Bullet Cards Grid (2 columns x 3 rows) -->
-          <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 10px;">
-            <div class="feature-card" style="padding: 10px 14px; gap: 3px;">
-              <div style="font-weight: 750; font-size: 12.5px; color: var(--brand-deep);">🐘 PostgreSQL (ACID Authority)</div>
-              <p style="font-size: 11.5px; color: var(--ink-soft); line-height: 1.4;">Trạng thái nghiệp vụ được bảo vệ bởi ACID DB</p>
-            </div>
-            <div class="feature-card" style="padding: 10px 14px; gap: 3px;">
-              <div style="font-weight: 750; font-size: 12.5px; color: var(--brand-deep);">⚡ SSE Invalidation Hint</div>
-              <p style="font-size: 11.5px; color: var(--ink-soft); line-height: 1.4;">Client nhận event chỉ để kích hoạt REST refetch</p>
-            </div>
-            <div class="feature-card" style="padding: 10px 14px; gap: 3px;">
-              <div style="font-weight: 750; font-size: 12.5px; color: var(--brand-deep);">🔄 REST Polling Fallback</div>
-              <p style="font-size: 11.5px; color: var(--ink-soft); line-height: 1.4;">Tự động chuyển sang polling khi SSE gián đoạn</p>
-            </div>
-            <div class="feature-card" style="padding: 10px 14px; gap: 3px;">
-              <div style="font-weight: 750; font-size: 12.5px; color: var(--brand-deep);">📬 LINE Failure Isolation</div>
-              <p style="font-size: 11.5px; color: var(--ink-soft); line-height: 1.4;">Lỗi 3rd-party không rollback queue tại quầy</p>
-            </div>
-            <div class="feature-card" style="padding: 10px 14px; gap: 3px;">
-              <div style="font-weight: 750; font-size: 12.5px; color: var(--brand-deep);">🔒 Server Payment Verification</div>
-              <p style="font-size: 11.5px; color: var(--ink-soft); line-height: 1.4;">Browser không thể tự khai báo paid thành công</p>
-            </div>
-            <div class="feature-card" style="padding: 10px 14px; gap: 3px;">
-              <div style="font-weight: 750; font-size: 12.5px; color: var(--brand-deep);">🧪 CI / E2E / Migration / Backup</div>
-              <p style="font-size: 11.5px; color: var(--ink-soft); line-height: 1.4;">Bộ test tự động và diễn tập phục hồi dữ liệu</p>
-            </div>
-          </div>
-        </div>
-        <div class="media-container" style="flex-direction: column; align-items: center;">
-          <div class="browser-frame">
-            <div class="browser-content">
-              <img src="../images/slide/07-reliability-monitoring.png" alt="Staff Workspace vận hành hàng đợi">
-            </div>
-          </div>
-          <div style="margin-top: 8px; font-size: 11px; color: var(--text-muted); text-align: center;">
-            ※ Giao diện vận hành với cơ chế realtime SSE, fallback polling và cách ly lỗi
-          </div>
-        </div>
-      `,
-      notes: `
-        <p><strong>⏱ Thời lượng: 1 phút 15 giây (09:45–11:00)</strong></p>
-        <ul>
-          <li>Nguyên tắc suy thoái êm ái (Graceful Degradation), bảo vệ dữ liệu nghiệp vụ</li>
-          <li>Fallback sang REST polling khi mất SSE &amp; cách ly lỗi LINE API</li>
-          <li>Xác minh thanh toán phía server và quy trình kiểm thử CI/E2E</li>
-        </ul>
-      `
-    },
-    {
-      id: "slide-11",
-      tag: "Live Demo",
+      tag: "Trải nghiệm trực tiếp",
       headerBadge: "LIVE DEMO",
-      title: "SCAN TO JOIN",
-      subtitle: "Quét mã bằng camera hoặc LINE để tham gia hàng đợi thực tế ngay trên điện thoại",
+      title: "Quét mã để lấy số trên LINE",
+      subtitle: "うどん慎 · 東京本店",
       bodyHtml: `
-        <!-- Giant Clean QR Card (Left Side) -->
-        <div class="interactive-trigger" id="qr-card-trigger" title="Bấm để phóng to mã QR toàn màn hình" style="display: flex; flex-direction: column; align-items: center; justify-content: center; background: #ffffff; border: 2px solid var(--line-green); border-radius: 22px; padding: 18px 24px; width: fit-content; margin: 0 auto; box-shadow: var(--shadow-md); cursor: pointer;">
-          <div style="display: flex; align-items: center; justify-content: space-between; width: 100%; gap: 16px; margin-bottom: 10px;">
-            <span style="font-weight: 800; font-size: 13px; color: #08713d; text-transform: uppercase; letter-spacing: 0.04em;">📍 うどん慎</span>
-            <span class="badge badge-green" style="font-size: 10px;">🔍 Phóng to QR</span>
-          </div>
-          
-          <!-- Crisp High-Contrast Vector QR SVG -->
-          <div style="background: #FFFFFF; padding: 16px; border-radius: 16px; width: 312px; height: 312px; display: flex; align-items: center; justify-content: center; box-shadow: inset 0 0 0 1px #e2e8f0;">
-            <img src="../images/slide/live-demo-qr.svg" alt="Live Demo QR Code" style="width: 100%; height: 100%; object-fit: contain;">
-          </div>
-        </div>
-
-        <!-- 5 Steps & Live Instructions (Right Side) -->
-        <div class="content-text" style="gap: 12px;">
-          <div class="feature-card accent-left" style="--card-accent: var(--line-green); padding: 16px 20px 16px 22px; gap: 8px;">
-            <div style="font-weight: 800; font-size: 13px; color: var(--brand-ink); text-transform: uppercase; letter-spacing: 0.04em;">
-              5 Bước trải nghiệm Live Flow
-            </div>
-            <ol style="margin: 0; padding-left: 18px; display: flex; flex-direction: column; gap: 4px; font-size: 13px; color: var(--ink-soft); line-height: 1.4;">
-              <li><strong>Scan QR:</strong> Dùng Camera điện thoại hoặc Quét mã LINE</li>
-              <li><strong>Open in LINE:</strong> Mở ứng dụng LIFF và đăng nhập</li>
-              <li><strong>Select Queue:</strong> Chọn Hàng đợi và sản phẩm/dịch vụ demo</li>
-              <li><strong>Submit Booking:</strong> Xác nhận đặt lịch và nhận Ticket điện tử</li>
-              <li><strong>Chờ thông báo tới lượt:</strong> Nhận tin nhắn gọi số qua LINE</li>
-            </ol>
-          </div>
-
-          <!-- Flow badge -->
-          <div style="background: #0b4b2d; color: #86efac; border-radius: 10px; padding: 8px 12px; font-size: 11px; font-weight: 700; text-align: center; font-family: var(--font-family-code);">
-            QR → LIFF → Booking → Staff → LINE Notification
-          </div>
-
-          <!-- Real money disclaimer -->
-          <div style="background: #fef2f2; border: 1px solid #fca5a5; border-radius: 10px; padding: 7px 12px; font-size: 11px; color: #991b1b; text-align: center; font-weight: 600;">
-            💡 Demo không thực hiện thanh toán tiền thật. (No real money charged)
+        <div class="demo-join">
+          <button type="button" id="qr-card-trigger"><img src="../images/slide/live-demo-qr.svg" alt="LINE QR"><span>Phóng to mã QR ↗</span></button>
+          <div><ol><li>Quét QR và mở LINE.</li><li>Chọn quầy, chọn món rồi lấy số.</li><li>Giữ vé và chờ thông báo LINE.</li></ol>
+            <p>Thanh toán thử, không thu tiền thật.</p>
           </div>
         </div>
       `,
-      notes: `
-        <p><strong>⏱ Thời lượng: 4 phút 00 giây (11:00–15:00)</strong></p>
-        <ul>
-          <li>Mọi người quét QR và trải nghiệm đặt lượt trên LINE LIFF</li>
-          <li>Thực hành gọi số, phục vụ, hoàn tất trên màn hình nhân viên &amp; nhận tin nhắn LINE</li>
-          <li>Lời cảm ơn anh Yamada, anh Omura, bài học rút ra và kết thúc</li>
-        </ul>
-      `
+      notes: `<p>Dành khoảng 4 phút. Phóng to QR, mời mọi người lấy số rồi chuyển sang màn hình nhân viên để phục vụ và hoàn tất đơn.</p>`
     }
   ]
 };

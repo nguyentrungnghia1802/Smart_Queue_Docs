@@ -52,57 +52,25 @@ Các dòng in nghiêng trong ngoặc vuông là chỉ dẫn thao tác.
 
 > Với khách, hai mươi phút ấy có thể dành để đi dạo hoặc uống cà phê. Với quán, khi khách có thể theo dõi lượt từ xa, trước cửa sẽ bớt đông và nhân viên đỡ phải gọi số nhiều lần. Họ có thêm thời gian phục vụ người đang ở quầy.
 
-## Slide 7 · Các chức năng chính và giao diện vận hành
+## Slide 7 · Bên trong LINE Smart Queue Assistant có gì?
 
-*Khoảng 30–45 giây*
+*Khoảng 25–30 giây*
 
-*[Chỉ vào các ô bên trái.]*
+> Vậy bên trong LINE Smart Queue Assistant có gì? Em xin bắt đầu từ chiếc điện thoại của khách. LIFF giúp khách mở ứng dụng ngay trong LINE mà không cần cài thêm. Em dùng React để xây dựng màn hình cho khách và nhân viên. TypeScript là ngôn ngữ em dùng cho cả giao diện và máy chủ.
 
-> Mỗi mã tiếp nhận gắn với một đơn hàng. Hệ thống giữ số lượng món đã đặt.
->
-> Giao diện có ba ngôn ngữ và hỗ trợ thanh toán demo.
+## Slide 8 · Khi khách lấy số, hệ thống xử lý thế nào?
 
-*[Bấm vào ảnh bên phải và lướt qua các trang.]*
+*Khoảng 25–30 giây*
 
-> Chủ doanh nghiệp quản lý danh mục món. Quản lý chi nhánh theo dõi hoạt động và quản lý mã QR. Nhân viên mở mã tiếp nhận để xem đơn và trạng thái lượt.
+> Khi khách xác nhận, máy chủ dùng Node.js và Express để kiểm tra yêu cầu. PostgreSQL lưu vé, đơn hàng và giữ món cùng lúc. Ví dụ, nếu chỉ còn một phần udon, hai khách không thể cùng đặt thành công. Redis và BullMQ giúp gửi tin LINE riêng, nên quầy có thể tiếp tục phục vụ trong lúc chờ gửi tin.
 
-## Slide 8 · Kiến trúc hệ thống
+## Slide 9 · Ba tính năng hỗ trợ vận hành
 
-*Khoảng 30–45 giây*
+*Khoảng 25–30 giây*
 
-*[Đi theo sơ đồ từ giao diện xuống backend, rồi sang nhánh gửi thông báo LINE.]*
+> Khách có thể chọn tiếng Nhật, Việt hoặc Anh. Mỗi doanh nghiệp có thể quản lý nhiều chi nhánh, mỗi chi nhánh có các quầy và danh sách dịch vụ riêng. Quán có thể đặt giờ mở cửa và ngày nghỉ. Ví dụ, nếu quán nghỉ thứ Hai, hệ thống sẽ không nhận lượt trực tuyến vào ngày đó. Bây giờ, em mời mọi người thử lấy số trên điện thoại.
 
-> Giao diện dùng **React**. Khách mở qua LINE LIFF. Nhân viên và quản lý dùng trình duyệt.
->
-> Backend dùng **Express và TypeScript**. Dữ liệu được lưu trong **PostgreSQL**.
->
-> **Redis và BullMQ** chuyển yêu cầu gửi tin LINE cho một tiến trình riêng.
-
-## Slide 9 · Ba bài toán kỹ thuật chính
-
-*Khoảng 35–45 giây*
-
-*[Chỉ lần lượt vào ba khối trên slide.]*
-
-> **Thứ nhất, dữ liệu nhất quán.** Hệ thống cấp mã, tạo đơn và giữ tồn kho trong cùng một giao dịch. Nếu hai khách cùng đặt món cuối, chỉ một người đặt được.
->
-> **Thứ hai, phân quyền.** Máy chủ chỉ cho nhân viên xử lý lượt ở chi nhánh và quầy được giao.
->
-> **Thứ ba, thông báo.** Hệ thống lưu yêu cầu gửi tin trong **outbox**. Nếu LINE gặp lỗi tạm thời, hệ thống sẽ thử gửi lại.
-
-## Slide 10 · Hệ thống vận hành thế nào khi có sự cố?
-
-*Khoảng 30–40 giây*
-
-> Nếu mất cập nhật trực tiếp, ứng dụng tự lấy trạng thái từ máy chủ định kỳ.
->
-> Nếu tin LINE đến chậm, khách vẫn xem được vé. Nhân viên vẫn phục vụ bình thường.
->
-> Hệ thống chỉ ghi nhận đã thanh toán sau khi máy chủ xác minh.
->
-> Bây giờ, em mời mọi người thử lấy số trên điện thoại ạ.
-
-## Slide 11 · Demo trực tiếp
+## Slide 10 · Demo trực tiếp
 
 *Khoảng 4 phút*
 
