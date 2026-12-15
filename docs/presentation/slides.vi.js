@@ -126,11 +126,11 @@ window.PRESENTATION_CONFIG_VI = {
         </div>
       `,
       notes: `
-        <p><strong>⏱ Thời lượng: 1 phút 00 giây (00:00–01:00)</strong></p>
+        <p><strong>⏱ Thời lượng 35 giây (00:00–00:35)</strong></p>
         <ul>
-          <li>Chào hỏi và giới thiệu bản thân</li>
-          <li>Tổng quan LINE Smart Queue Assistant &amp; thông điệp sản phẩm</li>
-          <li>Chia sẻ link website</li>
+          <li>Chào và giới thiệu tên.</li>
+          <li>Giới thiệu LINE Smart Queue Assistant trong một câu.</li>
+          <li>Chia sẻ liên kết website qua khung chat.</li>
         </ul>
       `
     },
@@ -160,7 +160,13 @@ window.PRESENTATION_CONFIG_VI = {
         </div>
       `,
       notes: `
-        <p>Ở bệnh viện, lấy số xong, em muốn ra ngoài mua nước nhưng lại sợ lỡ lượt. Ở tiệm cắt tóc, em cứ nhìn xem còn mấy người phía trước. Còn khi đi ăn trưa, nhìn hàng dài trước quán, em tự hỏi liệu mình có kịp quay lại làm việc không. Nếu em quyết định sang quán khác thì sao?</p>
+        <p><strong>⏱ Thời lượng 1 phút 5 giây (00:35–01:40)</strong></p>
+        <ul>
+          <li>Bệnh viện — Lấy số rồi có dám rời chỗ không?</li>
+          <li>Tiệm cắt tóc — Còn bao nhiêu người phía trước?</li>
+          <li>Quán ăn — Liệu có kịp ăn trong giờ nghỉ trưa?</li>
+          <li>Nếu không biết phải chờ bao lâu, khách có thể đổi quán.</li>
+        </ul>
       `
     },
     {
@@ -183,7 +189,13 @@ window.PRESENTATION_CONFIG_VI = {
         </div>
       `,
       notes: `
-        <p>Ở Nagasaki, một quán ramen phải căng dây phân luồng vì hàng khách chờ chắn lối đi. Khi hàng quá dài, quán còn phải đề nghị khách thử quán khác. Vậy là dù có người muốn ăn, quán vẫn có thể mất khách. Nếu phải bố trí thêm người hướng dẫn, chi phí cũng tăng. Làm sao để khách biết lúc nào quay lại mà nhân viên vẫn tập trung phục vụ?</p>
+        <p><strong>⏱ Thời lượng 1 phút 5 giây (01:40–02:45)</strong></p>
+        <ul>
+          <li>Chỉ vào ảnh hàng chờ trước quán ramen ở Nagasaki.</li>
+          <li>Quán phải căng dây phân luồng để giữ lối đi.</li>
+          <li>Hàng quá dài, quán có thể phải giới thiệu khách sang nơi khác.</li>
+          <li>Điều phối cần thêm người và làm giảm thời gian phục vụ.</li>
+        </ul>
       `
     },
     {
@@ -202,7 +214,16 @@ window.PRESENTATION_CONFIG_VI = {
           </button>
         </div>
       `,
-      notes: `<p>Giải pháp em phát triển là LINE Smart Queue Assistant. Thay vì đứng thành hàng trước cửa, khách giữ chỗ trong hàng đợi trực tuyến ngay trên LINE. Em xin mở giao diện để mọi người xem. Khách quét mã QR, chọn quầy và món trong LIFF, rồi xác nhận để nhận vé điện tử. Khi đến lượt, LINE gửi thông báo nhắc khách quay lại. Từ tin nhắn, khách có thể mở lại vé và xem trạng thái đơn.</p>`
+      notes: `
+        <p><strong>⏱ Thời lượng 1 phút 40 giây (02:45–04:25)</strong></p>
+        <ul>
+          <li>Chuyển hàng người trước cửa thành hàng đợi trực tuyến.</li>
+          <li>Bấm vào ảnh, dùng phím → để hiện lần lượt bốn màn hình.</li>
+          <li>Quét QR mở LIFF, chọn quầy và món.</li>
+          <li>Xác nhận lấy số và nhận vé điện tử.</li>
+          <li>Mở vé từ tin LINE, xem đơn hoàn tất rồi nhấn Esc.</li>
+        </ul>
+      `
     },
     {
       id: "slide-5",
@@ -216,7 +237,15 @@ window.PRESENTATION_CONFIG_VI = {
           <figcaption><div><h3><b>1</b>Quét QR tại quầy</h3><p>Xem số người phía trước và thời gian chờ dự kiến.</p></div><div><h3><b>2</b>Lấy số trên LIFF</h3><p>Xác nhận tham gia hàng đợi và nhận vé điện tử.</p></div><div><h3><b>3</b>Đi chụp ảnh gần quán</h3><p>Vẫn theo dõi được lượt trên điện thoại.</p></div><div><h3><b>4</b>LINE báo đến lượt</h3><p>Quay lại quầy và mở vé từ tin nhắn.</p></div></figcaption>
         </figure>
       `,
-      notes: `<p>Giả sử mình vừa đến một quán udon. Quét mã ở cửa, mình thấy còn năm người phía trước và dự kiến chờ khoảng hai mươi phút. Mình quyết định lấy số. Trong lúc chờ, mình đi chụp vài tấm ảnh gần đó. Khi LINE báo đến lượt, mình quay lại quầy và đưa vé cho nhân viên.</p>`
+      notes: `
+        <p><strong>⏱ Thời lượng 1 phút 10 giây (04:25–05:35)</strong></p>
+        <ul>
+          <li>Đến quán udon, quét QR ở cửa.</li>
+          <li>Ví dụ còn 5 người phía trước, dự kiến chờ 20 phút.</li>
+          <li>Lấy số rồi đi chụp ảnh gần quán.</li>
+          <li>LINE báo đến lượt, quay lại quầy và xuất trình vé.</li>
+        </ul>
+      `
     },
     {
       id: "slide-6",
@@ -233,7 +262,14 @@ window.PRESENTATION_CONFIG_VI = {
           <figcaption><div><strong>Khách hàng</strong><h3>Dùng thời gian chờ theo ý mình</h3><p>Biết khi nào cần quay lại mà không phải đứng trước cửa.</p></div><div><strong>Cửa hàng</strong><h3>Dành thêm thời gian cho khách tại quầy</h3><p>Lối vào bớt đông, nhân viên đỡ phải gọi số nhiều lần.</p></div></figcaption>
         </figure>
       `,
-      notes: `<p>Với khách, hai mươi phút ấy có thể dành để đi dạo hoặc uống cà phê. Với quán, khi khách có thể theo dõi lượt từ xa, trước cửa sẽ bớt đông và nhân viên đỡ phải gọi số nhiều lần. Họ có thêm thời gian phục vụ người đang ở quầy.</p>`
+      notes: `
+        <p><strong>⏱ Thời lượng 50 giây (05:35–06:25)</strong></p>
+        <ul>
+          <li>Khách có thể đi dạo, ngắm hoa trong lúc chờ.</li>
+          <li>Quán bớt đông ở cửa, nhân viên đỡ phải gọi số nhiều lần.</li>
+          <li>Nhân viên có thêm thời gian phục vụ khách tại quầy.</li>
+        </ul>
+      `
     },
     {
       id: "slide-7",
@@ -251,7 +287,14 @@ window.PRESENTATION_CONFIG_VI = {
           <div class="tech-shots tech-phones"><button type="button" class="screen-zoom"><img src="../images/guide/31-customer-catalog-mobile.png" alt="Chọn món"></button><button type="button" class="screen-zoom"><img src="../images/slide/slide-03/Nhan-thong-bao-tren-line.png" alt="Thông báo LINE"></button></div>
         </div>
       `,
-      notes: `<p>Vậy bên trong LINE Smart Queue Assistant có gì? Em xin bắt đầu từ chiếc điện thoại của khách. LIFF giúp khách mở ứng dụng ngay trong LINE mà không cần cài thêm. Em dùng React để xây dựng màn hình cho khách và nhân viên. TypeScript là ngôn ngữ em dùng cho cả giao diện và máy chủ.</p>`
+      notes: `
+        <p><strong>⏱ Thời lượng 1 phút (06:25–07:25)</strong></p>
+        <ul>
+          <li>LIFF mở ứng dụng trong LINE, khách không cần cài thêm.</li>
+          <li>React tạo giao diện cho khách và nhân viên.</li>
+          <li>TypeScript dùng chung cho giao diện và máy chủ.</li>
+        </ul>
+      `
     },
     {
       id: "slide-8",
@@ -269,7 +312,15 @@ window.PRESENTATION_CONFIG_VI = {
           <div class="tech-shots tech-desktop"><button type="button" class="screen-zoom"><img src="../images/guide/42-ticket-called.png" alt="Nhân viên xem lượt đang gọi"></button></div>
         </div>
       `,
-      notes: `<p>Khi khách xác nhận, máy chủ dùng Node.js và Express để kiểm tra yêu cầu. PostgreSQL lưu vé, đơn hàng và giữ món cùng lúc. Ví dụ, nếu chỉ còn một phần udon, hai khách không thể cùng đặt thành công. Redis và BullMQ giúp gửi tin LINE riêng, nên quầy có thể tiếp tục phục vụ trong lúc chờ gửi tin.</p>`
+      notes: `
+        <p><strong>⏱ Thời lượng 1 phút 15 giây (07:25–08:40)</strong></p>
+        <ul>
+          <li>Node.js và Express kiểm tra yêu cầu lấy số.</li>
+          <li>PostgreSQL lưu vé, đơn hàng và giữ món trong một giao dịch.</li>
+          <li>Ví dụ hai khách đặt phần udon cuối, chỉ một người đặt được.</li>
+          <li>Redis và BullMQ xử lý gửi tin LINE riêng, thử lại khi lỗi tạm thời.</li>
+        </ul>
+      `
     },
     {
       id: "slide-9",
@@ -293,7 +344,15 @@ window.PRESENTATION_CONFIG_VI = {
           </button>
         </div>
       `,
-      notes: `<p>Khách có thể chọn tiếng Nhật, Việt hoặc Anh. Mỗi doanh nghiệp có thể quản lý nhiều chi nhánh, mỗi chi nhánh có các quầy và danh sách dịch vụ riêng. Quán có thể đặt giờ mở cửa và ngày nghỉ. Ví dụ, nếu quán nghỉ thứ Hai, hệ thống sẽ không nhận lượt trực tuyến vào ngày đó. Bây giờ, em mời mọi người thử lấy số trên điện thoại.</p>`
+      notes: `
+        <p><strong>⏱ Thời lượng 50 giây (08:40–09:30)</strong></p>
+        <ul>
+          <li>Mở ảnh chuyển ngôn ngữ Nhật, Việt và Anh.</li>
+          <li>Giới thiệu chi nhánh, quầy và dịch vụ từng quầy.</li>
+          <li>Đặt giờ mở cửa và ngày nghỉ để ngừng nhận lượt ngoài giờ.</li>
+          <li>Mời mọi người chuẩn bị điện thoại.</li>
+        </ul>
+      `
     },
     {
       id: "slide-10",
@@ -309,7 +368,16 @@ window.PRESENTATION_CONFIG_VI = {
           </div>
         </div>
       `,
-      notes: `<p>Dành khoảng 4 phút. Phóng to QR, mời mọi người lấy số rồi chuyển sang màn hình nhân viên để phục vụ và hoàn tất đơn.</p>`
+      notes: `
+        <p><strong>⏱ Thời lượng 5 phút 30 giây (09:30–15:00)</strong></p>
+        <ul>
+          <li>09:30–10:30 · Phóng to QR, hướng dẫn mở LINE.</li>
+          <li>10:30–12:00 · Mời chọn quầy và món, chờ mọi người nhận mã. Nhắc thanh toán thử không thu tiền.</li>
+          <li>12:00–13:30 · Sang màn hình nhân viên, đối chiếu mã và đơn. Kiểm tra lượt đang gọi và hỏi khách đã nhận tin LINE chưa.</li>
+          <li>13:30–14:30 · Bắt đầu phục vụ, xác nhận thanh toán thử và hoàn tất đơn.</li>
+          <li>14:30–15:00 · Nhắc lại lợi ích chủ động thời gian chờ. Cảm ơn người hỗ trợ và người tham gia.</li>
+        </ul>
+      `
     }
   ]
 };
