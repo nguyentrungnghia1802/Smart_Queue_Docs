@@ -143,14 +143,14 @@ window.PRESENTATION_CONFIG_VI = {
       bodyHtml: `
         <div class="waiting-scenes">
           <figure>
-            <img src="../images/slide/slide-02-context/kitakyushu-waiting.png" alt="Bệnh viện · Kitakyushu">
-            <figcaption><strong>Bệnh viện · Kitakyushu</strong>Lấy số rồi, mình có thể ra ngoài một lát không?</figcaption>
-            <a class="photo-source" href="https://www.city.kitakyushu.lg.jp/files/001149077.pdf#page=3" target="_blank" rel="noopener noreferrer">TP. Kitakyushu · tr. 15 ↗</a>
+            <img src="../images/slide/slide-02-context/obihiro-waiting.jpg" alt="Phòng chờ khám · Obihiro">
+            <figcaption><strong>Phòng chờ khám · Obihiro</strong>Lấy số rồi, mình có thể ra ngoài một lát không?</figcaption>
+            <a class="photo-source" href="https://oishasan-net.com/tp_detail.php?id=90" target="_blank" rel="noopener noreferrer">お医者さんネット ↗</a>
           </figure>
           <figure>
-            <img src="../images/slide/slide-02-context/qb-tokyo-nikkan.jpg" alt="Tiệm cắt tóc QB House · Tokyo">
-            <figcaption><strong>Tiệm cắt tóc QB House · Tokyo</strong>Còn mấy người nữa mới đến lượt mình?</figcaption>
-            <a class="photo-source" href="https://www.nikkansports.com/general/nikkan/news/202004070000385.html" target="_blank" rel="noopener noreferrer">Nikkan Sports · 04/2020 ↗</a>
+            <img src="../images/slide/slide-02-context/qb-house-line.jpg" alt="Tiệm cắt tóc QB House">
+            <figcaption><strong>Tiệm cắt tóc QB House</strong>Còn mấy người nữa mới đến lượt mình?</figcaption>
+            <a class="photo-source" href="https://ameblo.jp/kabigonbe/entry-12602591506.html" target="_blank" rel="noopener noreferrer">Ameba Blog · カビゴン ↗</a>
           </figure>
           <figure>
             <img src="../images/slide/slide-02-context/udon-shin-dfd.jpg" alt="Udon Shin · Tokyo">

@@ -143,14 +143,14 @@ window.PRESENTATION_CONFIG_JA = {
       bodyHtml: `
         <div class="waiting-scenes">
           <figure>
-            <img src="../images/slide/slide-02-context/kitakyushu-waiting.png" alt="病院・北九州市">
-            <figcaption><strong>病院・北九州市</strong>番号札を取ったけど、少し外に出ても大丈夫かな？</figcaption>
-            <a class="photo-source" href="https://www.city.kitakyushu.lg.jp/files/001149077.pdf#page=3" target="_blank" rel="noopener noreferrer">北九州市資料・15頁 ↗</a>
+            <img src="../images/slide/slide-02-context/obihiro-waiting.jpg" alt="帯広市休日夜間急病センター">
+            <figcaption><strong>帯広市休日夜間急病センター</strong>番号札を取ったけど、少し外に出ても大丈夫かな？</figcaption>
+            <a class="photo-source" href="https://oishasan-net.com/tp_detail.php?id=90" target="_blank" rel="noopener noreferrer">お医者さんネット ↗</a>
           </figure>
           <figure>
-            <img src="../images/slide/slide-02-context/qb-tokyo-nikkan.jpg" alt="QBハウス・東京">
-            <figcaption><strong>QBハウス・東京</strong>あと何人待てばいいのかな？</figcaption>
-            <a class="photo-source" href="https://www.nikkansports.com/general/nikkan/news/202004070000385.html" target="_blank" rel="noopener noreferrer">日刊スポーツ・2020年4月 ↗</a>
+            <img src="../images/slide/slide-02-context/qb-house-line.jpg" alt="QBハウス">
+            <figcaption><strong>QBハウス</strong>あと何人待てばいいのかな？</figcaption>
+            <a class="photo-source" href="https://ameblo.jp/kabigonbe/entry-12602591506.html" target="_blank" rel="noopener noreferrer">Amebaブログ・カビゴン ↗</a>
           </figure>
           <figure>
             <img src="../images/slide/slide-02-context/udon-shin-dfd.jpg" alt="うどん慎・東京">
