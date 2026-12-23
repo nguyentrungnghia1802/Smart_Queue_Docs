@@ -260,6 +260,7 @@ document.addEventListener('DOMContentLoaded', () => {
 
     if (notesContent) {
       notesContent.innerHTML = notesText;
+      notesDrawer.scrollTop = 0;
     }
 
     if (presenterWindow && !presenterWindow.closed) {
@@ -731,6 +732,8 @@ document.addEventListener('DOMContentLoaded', () => {
             .meta { color: #94a3b8; font-size: 14px; margin-bottom: 16px; }
             .notes { background: #1e293b; border-radius: 8px; padding: 16px; font-size: 17px; line-height: 1.6; border-left: 4px solid #06c755; }
             .notes p { margin: 0 0 10px 0; }
+            .notes .cue { color: #bae6fd; font-size: 15px; }
+            .notes summary { cursor: pointer; color: #86efac; }
             .notes strong { color: #86efac; }
             .notes ul { margin: 0; padding-left: 20px; display: flex; flex-direction: column; gap: 8px; }
           </style>
@@ -746,6 +749,7 @@ document.addEventListener('DOMContentLoaded', () => {
                 document.getElementById('p-total').textContent = e.data.totalSlides;
                 document.getElementById('p-title').textContent = e.data.title;
                 document.getElementById('p-notes').innerHTML = e.data.notes;
+                window.scrollTo(0, 0);
               }
             });
           </script>

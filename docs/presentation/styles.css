@@ -585,6 +585,9 @@ select {
   margin-bottom: 10px;
 }
 
+#presenter-notes-content .cue { color: #b4e4fc; font-size: 13px; }
+#presenter-notes-content summary { cursor: pointer; color: #86efac; margin-bottom: 8px; }
+
 #presenter-notes-content strong {
   color: #86efac;
 }
