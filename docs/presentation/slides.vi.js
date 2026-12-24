@@ -158,7 +158,7 @@ window.PRESENTATION_CONFIG_VI = {
           </figure>
           <figure>
             <img src="../images/slide/slide-02-context/udon-shin-dfd.jpg" alt="Udon Shin · Tokyo">
-            <figcaption><strong>Udon Shin · Tokyo</strong>Nếu xếp hàng bây giờ, mình có kịp ăn trưa không?</figcaption>
+            <figcaption><strong>Udon Shin · Tokyo</strong>Đi du lịch mà phải xếp hàng lâu thế này sao?</figcaption>
             <a class="photo-source" href="https://danielfooddiary.com/2025/10/12/udonshin/" target="_blank" rel="noopener noreferrer">DanielFoodDiary ↗</a>
           </figure>
         </div>
@@ -167,12 +167,12 @@ window.PRESENTATION_CONFIG_VI = {
         <p><strong>⏱ Thời lượng 50 giây (00:35–01:25)</strong></p>
         <p class="cue"><em>[Chỉ lần lượt ba ảnh từ trái sang phải.]</em></p>
         <p class="speech">Mọi người đã bao giờ lấy số ở bệnh viện rồi muốn ra ngoài mua nước, nhưng lại sợ lỡ lượt chưa ạ?</p>
-        <p class="speech">Ở tiệm cắt tóc, em thường nhìn quanh xem còn mấy người trước mình. Còn khi đi ăn trưa, thấy hàng dài như trong ảnh cuối, em lại nghĩ liệu mình có kịp quay lại làm việc không.</p>
+        <p class="speech">Ở tiệm cắt tóc, em thường nhìn quanh xem còn mấy người trước mình. Còn khi đi du lịch, em cũng không muốn lãng phí thời gian xếp hàng quá lâu như trong ảnh cuối.</p>
         <p class="speech">Nếu biết chỉ cần chờ mười phút, có lẽ em sẽ ở lại. Còn nếu không biết phải chờ bao lâu, em có thể chọn quán khác.</p>
         <details><summary>Tóm tắt</summary><ul>
           <li>Bệnh viện — Lấy số rồi có dám rời chỗ không?</li>
           <li>Tiệm cắt tóc — Còn bao nhiêu người phía trước?</li>
-          <li>Quán ăn — Liệu có kịp ăn trong giờ nghỉ trưa?</li>
+          <li>Quán ăn — Không muốn mất thời gian xếp hàng khi đi du lịch.</li>
           <li>Nếu không biết phải chờ bao lâu, khách có thể đổi quán.</li>
         </ul></details>
       `
@@ -289,8 +289,8 @@ window.PRESENTATION_CONFIG_VI = {
       notes: `
         <p><strong>⏱ Thời lượng 35 giây (04:25–05:00)</strong></p>
         <p class="cue"><em>[Chỉ ảnh gia đình ngắm hoa rồi chuyển sang ảnh nhân viên phục vụ mì.]</em></p>
-        <p class="speech">Vẫn là hai mươi phút chờ ấy, nhưng giờ gia đình mình có thể cùng nhau ngắm hoa, chụp ảnh. Mình biết khi nào cần quay lại.</p>
-        <p class="speech">Về phía quán, lối vào bớt đông. Nhân viên cũng đỡ phải gọi đi gọi lại một số, nên có thêm thời gian phục vụ người đang ở quầy.</p>
+        <p class="speech">Trong 20 phút chờ, khách có thể ngắm hoa, chụp ảnh cùng gia đình. LINE sẽ báo khi đến lượt.</p>
+        <p class="speech">Cửa quán bớt đông. Nhân viên đỡ phải gọi số nhiều lần nên có thể tập trung phục vụ khách.</p>
         <details><summary>Tóm tắt</summary><ul>
           <li>Khách có thể đi dạo, ngắm hoa trong lúc chờ.</li>
           <li>Quán bớt đông ở cửa, nhân viên đỡ phải gọi số nhiều lần.</li>
@@ -316,8 +316,8 @@ window.PRESENTATION_CONFIG_VI = {
       `,
       notes: `
         <p><strong>⏱ Thời lượng 40 giây (05:00–05:40)</strong></p>
-        <p class="speech">Vậy bên trong ứng dụng có gì? Em xin bắt đầu từ hai màn hình bên phải. Sau khi quét mã, khách có thể chọn món ngay trong LINE nhờ LIFF. Khách đã dùng LINE thì không cần cài thêm ứng dụng.</p>
-        <p class="speech">Em dùng React để làm màn hình cho khách và nhân viên. Còn TypeScript là ngôn ngữ em dùng để viết cả phần mọi người nhìn thấy lẫn phần xử lý trên máy chủ.</p>
+        <p class="speech">Nhờ LIFF, khách quét mã QR và chọn món ngay trong LINE, không cần cài thêm ứng dụng.</p>
+        <p class="speech">Em dùng React để làm giao diện cho khách và nhân viên. Cả giao diện và máy chủ đều dùng TypeScript.</p>
         <details><summary>Tóm tắt</summary><ul>
           <li>LIFF mở ứng dụng trong LINE, khách không cần cài thêm.</li>
           <li>React tạo giao diện cho khách và nhân viên.</li>
@@ -343,9 +343,9 @@ window.PRESENTATION_CONFIG_VI = {
       `,
       notes: `
         <p><strong>⏱ Thời lượng 55 giây (05:40–06:35)</strong></p>
-        <p class="speech">Ví dụ, quán chỉ còn một phần udon mà hai người cùng bấm đặt. Làm sao để quán không nhận cả hai đơn?</p>
-        <p class="speech">Trước hết, máy chủ dùng Node.js và Express để kiểm tra yêu cầu. Em dùng PostgreSQL để lưu mã tiếp nhận, ghi đơn và giữ phần ăn cùng lúc. Nhờ vậy, chỉ một người đặt được phần cuối. Người còn lại sẽ biết món đã hết.</p>
-        <p class="speech">Em dùng Redis và BullMQ để tách việc gửi tin LINE khỏi việc nhận đơn. Nếu tạm thời chưa gửi được, hệ thống sẽ thử lại. Trong lúc đó, nhân viên vẫn có thể phục vụ khách.</p>
+        <p class="speech">Nếu hai khách cùng đặt phần udon cuối cùng thì sao ạ?</p>
+        <p class="speech">Node.js và Express kiểm tra đơn. PostgreSQL ghi nhận vé, đơn hàng và số món còn lại cùng lúc. Vì vậy, chỉ một khách đặt được phần cuối.</p>
+        <p class="speech">Redis và BullMQ giúp gửi tin LINE riêng. Nếu gặp lỗi tạm thời, hệ thống thử lại và quầy vẫn phục vụ bình thường.</p>
         <details><summary>Tóm tắt</summary><ul>
           <li>Node.js và Express kiểm tra yêu cầu lấy số.</li>
           <li>PostgreSQL lưu vé, đơn hàng và giữ món trong một giao dịch.</li>
@@ -379,9 +379,9 @@ window.PRESENTATION_CONFIG_VI = {
       notes: `
         <p><strong>⏱ Thời lượng 55 giây (06:35–07:30)</strong></p>
         <p class="cue"><em>[Mở từng ảnh từ trái sang phải. Ở ảnh giữa, nhấn → để xem các quầy và dịch vụ. Nhấn Esc để đóng từng ảnh.]</em></p>
-        <p class="speech">Ngoài việc lấy số, em xin giới thiệu thêm ba tính năng. Đầu tiên, khách có thể chọn tiếng Nhật, tiếng Việt hoặc tiếng Anh ngay trên màn hình này.</p>
-        <p class="speech">Tiếp theo, chủ cửa hàng có thể quản lý từng chi nhánh. Mỗi quầy trong chi nhánh có thể có danh sách dịch vụ riêng.</p>
-        <p class="speech">Cuối cùng, quán có thể đặt giờ mở cửa và ngày nghỉ. Chẳng hạn, nếu quán nghỉ thứ Hai, hôm đó hệ thống sẽ tự ngừng nhận lượt. Bây giờ em mời mọi người chuẩn bị điện thoại để thử ạ.</p>
+        <p class="speech">Khách có thể chọn tiếng Nhật, tiếng Việt hoặc tiếng Anh.</p>
+        <p class="speech">Mỗi chi nhánh có thể đặt dịch vụ riêng cho từng quầy.</p>
+        <p class="speech">Quán cài giờ mở cửa và ngày nghỉ. Ngoài giờ, hệ thống tự ngừng nhận lượt. Giờ em mời mọi người lấy điện thoại ra thử ạ.</p>
         <details><summary>Tóm tắt</summary><ul>
           <li>Mở ảnh chuyển ngôn ngữ Nhật, Việt và Anh.</li>
           <li>Giới thiệu chi nhánh, quầy và dịch vụ từng quầy.</li>
@@ -415,21 +415,22 @@ window.PRESENTATION_CONFIG_VI = {
         <p class="cue"><em>[Chờ khoảng 40 giây. Đến 09:30, chuyển sang tab nhân viên đã đăng nhập.]</em></p>
         <p><strong>09:30–10:35 · Gọi khách</strong></p>
         <p class="cue"><em>[Mở lượt đang được gọi trước khi chỉ vào mã. Nếu chưa có lượt, dùng ảnh ở slide 4 và 8 để minh họa, bỏ qua phần hỏi người giữ vé.]</em></p>
-        <p class="speech">Đây là màn hình nhân viên. Quầy đang gọi mã này. Nhìn vào đây, nhân viên biết ngay khách vừa lấy số nào và đã đặt món gì.</p>
-        <p class="cue"><em>[Đọc mã thực tế trên màn hình. Chỉ hỏi người có mã đó.]</em></p>
-        <p class="speech">Khi quầy sẵn sàng, hệ thống tự gọi lượt tiếp theo. Anh chị có mã vừa gọi đã nhận được tin nhắn LINE chưa ạ?</p>
+        <p class="speech">Đây là màn hình nhân viên. Ở đây, em có thể xem mã tiếp nhận và món khách đã đặt.</p>
+        <p class="cue"><em>[Đọc mã tiếp nhận. Thay ______ bằng tên trên vé khi gọi khách.]</em></p>
+        <p class="speech">Khi quầy sẵn sàng, hệ thống tự gọi lượt tiếp theo. Anh/chị ______ đã nhận được thông báo trên LINE chưa ạ?</p>
         <p class="cue"><em>[Chờ trả lời. Nếu tin đến chậm, mời khách xem trạng thái trên vé rồi tiếp tục.]</em></p>
         <p><strong>10:35–11:30 · Phục vụ và hoàn tất</strong></p>
-        <p class="speech">Giả sử khách vừa quay lại quầy. Em bấm “Bắt đầu phục vụ”, xác nhận thanh toán thử rồi hoàn tất đơn. Anh chị có mã vừa gọi xem giúp em, vé đã chuyển sang “Hoàn thành” chưa ạ?</p>
-        <p class="cue"><em>[Thao tác trên một đơn. Đến 11:30 chuyển sang lời kết.]</em></p>
+        <p class="speech">Giả sử anh/chị ______ vừa quay lại quầy. Em bấm “Bắt đầu phục vụ”, xác nhận thanh toán thử rồi hoàn tất đơn. Anh/chị xem giúp em, vé đã chuyển sang “Hoàn thành” chưa ạ? Bây giờ em sẽ lần lượt xác nhận đơn cho tất cả mọi người còn lại ạ.</p>
+        <p class="cue"><em>[Xác nhận các đơn còn lại. Đến 11:30 chuyển sang lời kết.]</em></p>
         <p><strong>11:30–12:00 · Lời kết</strong></p>
-        <p class="speech">Điều em muốn mang lại là để khách có thể rời quầy mà vẫn giữ được lượt, còn nhân viên có thêm thời gian phục vụ. Em xin cảm ơn anh Yamada và anh Omura đã hỗ trợ em trong suốt dự án. Cảm ơn mọi người đã lắng nghe và cùng em trải nghiệm ạ!</p>
+        <p class="speech">Em xin chân thành cảm ơn anh Omura và anh Yamada đã giúp đỡ em rất nhiều trong quá trình thực hiện dự án này.</p>
+        <p class="speech">Phần trình bày của em xin kết thúc tại đây. Em xin cảm ơn mọi người đã lắng nghe.</p>
         <details><summary>Tóm tắt</summary><ul>
           <li>07:30–08:10 · Phóng to QR, hướng dẫn mở LINE.</li>
           <li>08:10–09:30 · Mời chọn quầy và món, chờ mọi người nhận mã. Nhắc thanh toán thử không thu tiền.</li>
           <li>09:30–10:35 · Sang màn hình nhân viên, đối chiếu mã và đơn. Kiểm tra lượt đang gọi và hỏi khách đã nhận tin LINE chưa.</li>
           <li>10:35–11:30 · Bắt đầu phục vụ, xác nhận thanh toán thử và hoàn tất đơn.</li>
-          <li>11:30–12:00 · Nhắc lại lợi ích chủ động thời gian chờ. Cảm ơn người hỗ trợ và người tham gia.</li>
+          <li>11:30–12:00 · Cảm ơn anh Omura và anh Yamada, sau đó kết thúc bài trình bày.</li>
         </ul></details>
       `
     }
